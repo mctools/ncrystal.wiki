@@ -1,0 +1,6 @@
+@EXFORVAL
+NCCONFIG::W_sg229.ncmat
+PDFNAME::W_sg229.ncmat.pdf
+EXFORSUBENT::22045007  COLOUR::blue  MARKER::o
+EXFORSUBENT::11634007  COLOUR::cyan  MARKER::<
+COMMENT::Resonances in the eV region are not modelled.

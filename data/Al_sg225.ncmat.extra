@@ -1,0 +1,18 @@
+@EXFORVAL
+NCCONFIG::Al_sg225.ncmat;temp=100
+NCCONFIG::Al_sg225.ncmat;temp=300
+NCCONFIG::Al_sg225.ncmat;temp=800
+PDFNAME::Al_sg225.ncmat.pdf
+EXFORSUBENT::11782004  COLOUR::blue  MARKER::s
+
+@EXFORVAL
+XLIMT_LOW::1e-7
+NCCONFIG::Al_sg225.ncmat
+PDFNAME::Al_sg225.ncmat_ultcold.pdf
+EXFORSUBENT::21017004  COLOUR::cyan  MARKER::>
+EXFORSUBENT::11468002  COLOUR::black  MARKER::o
+
+@EXFORVAL
+NCCONFIG::Al_sg225.ncmat;skipbragg=1
+PDFNAME::Al_sg225.ncmat_sglcry.pdf
+EXFORSUBENT::30528002  COLOUR::green  MARKER::<

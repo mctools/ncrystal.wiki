@@ -1,0 +1,6 @@
+@EXFORVAL
+NCCONFIG::Mg_sg194.ncmat;temp=101
+NCCONFIG::Mg_sg194.ncmat;temp=298
+NCCONFIG::Mg_sg194.ncmat;temp=781
+PDFNAME::Mg_sg194_Magnesium.ncmat.pdf
+EXFORSUBENT::11782003  COLOUR::blue  MARKER::o

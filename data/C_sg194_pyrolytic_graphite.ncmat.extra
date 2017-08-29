@@ -1,0 +1,10 @@
+@EXFORVAL
+NCCONFIG::C_sg194_pyrolytic_graphite.ncmat
+PDFNAME::C_sg194_pyrolytic_graphite.ncmat.pdf
+EXFORSUBENT::11359002  COLOUR::blue  MARKER::s
+EXFORSUBENT::21149003  COLOUR::black  MARKER::>
+
+@EXFORVAL
+NCCONFIG::C_sg194_pyrolytic_graphite.ncmat;dcutoff=0.05;mosaicity=3deg;orientationprimary=@crystal_hkl:0,0,1@lab:0,0,1;orientationsecondary=@crystal_hkl:1,1,0@lab:0,1,0
+PDFNAME::C_sg194_pyrolytic_graphite.ncmat_sglcry.pdf
+EXFORSUBENT::13761003  COLOUR::green  MARKER::<
