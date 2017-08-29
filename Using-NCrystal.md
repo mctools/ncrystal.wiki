@@ -15,7 +15,7 @@ using whatever tool or interface is most suited for their needs:
 * From the command-line using the `ncrystal_inspectfile` command. Run
   `ncrystal_inspectfile --help for more instructions.
 * From a simulation tool which already has NCrystal interfaces. Currently this
-  means [Geant4](https://geant.cern.ch/) ([see example](fixme)) and [McStas](http://mcstas.org/) (see
+  means [Geant4](https://geant4.cern.ch/) ([see example](fixme)) and [McStas](http://mcstas.org/) (see
   instructions in [README](fixme) file).
 
 A very important feature is that NCrystal provides a uniform string-based
