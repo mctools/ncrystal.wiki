@@ -39,7 +39,7 @@ of your installation:
  ```ncrystal_inspectfile --test```
 
 For something a bit more visual, you can also try to run `ncrystal_inspectfile
-Al_sg225_Aluminium.ncmat` to visualise cross-sections and scatterings of
+Al_sg225.ncmat` to visualise cross-sections and scatterings of
 polycrystalline aluminium.
 
 # Uniform material configuration syntax
@@ -77,23 +77,23 @@ this short introduction).
 
 Here are some example of configuration strings and their results:
 
-* `"Al_sg225_Aluminum.ncmat"`
+* `"Al_sg225.ncmat"`
 
-    Polycrystalline aluminium at default temperature of room temperature (20C=293.15K), with a (hopefully) sensible tradeoff between precision and CPU/memory requirements. The file `Al_sg225_Aluminum.ncmat` will be found if it resides in the current working directory, if it is in a directory pointed at with the environment variable `NCRYSTAL_DATADIR`, or if it was installed with NCrystal (like files from the [[data library|Data-library]] are by default).
+    Polycrystalline aluminium at default temperature of room temperature (20C=293.15K), with a (hopefully) sensible tradeoff between precision and CPU/memory requirements. The file `Al_sg225.ncmat` will be found if it resides in the current working directory, if it is in a directory pointed at with the environment variable `NCRYSTAL_DATADIR`, or if it was installed with NCrystal (like files from the [[data library|Data-library]] are by default).
 
-* `"/some/path/Al_sg225_Aluminum.ncmat"`
+* `"/some/path/Al_sg225.ncmat"`
 
     Same, but specifying the file location via an absolute path.
 
-* `"Al_sg225_Aluminum.ncmat;temp=-100C"`, `"Al_sg225_Aluminum.ncmat;temp=173.15K"`, `"Al_sg225_Aluminum.ncmat;temp=173.15"`
+* `"Al_sg225.ncmat;temp=-100C"`, `"Al_sg225.ncmat;temp=173.15K"`, `"Al_sg225.ncmat;temp=173.15"`
 
     Also polycrystalline aluminium, but now with a temperature of -100C=173.15K, here specified in three different ways (note that the default unit is kelvin).
 
-* `"Ni_sg225_Nickel.ncmat;temp=50C,packingfactor=0.5"`
+* `"Ni_sg225.ncmat;temp=50C,packingfactor=0.5"`
 
     Loosely (50%) packed powdered nickel at 50C.
 
-* `"Ge_sg227_Germanium.ncmat;mosaicity=40.0arcsec;orientationprimary=@crystal_hkl:5,1,1@lab:0,0,1;orientationsecondary=@crystal_hkl:0,-1,1@lab:0,1,0"`
+* `"Ge_sg227.ncmat;mosaicity=40.0arcsec;orientationprimary=@crystal_hkl:5,1,1@lab:0,0,1;orientationsecondary=@crystal_hkl:0,-1,1@lab:0,1,0"`
 
    Single crystalline mosaic Germanium, which might be used in a monochromators or analyzers in a neutron instrument. The configuration of single crystals necessarily gets slightly more complicated, due to the need to specify the orientation of the crystal. This is done here by specifying that the normal of the (h,k,l)=(5,1,1) plane should point along the z-axis in the laboratory system, and the normal of the (h,k,l)=(0,-1,1) plane should point along the y-axis. By default, it results in an error if the angle between the specified directions in the crystal frame and the specified laboratory frame are not essentially identical. For simplicity, it is possible to increase this tolerance, when one is only interested in exact alignment of the primary direction (e.g. when one is only concerned with the primary reflection plane of a monochromator): specifying `orientationtolerance=180deg` will relax the condition on the secondary direction maximally.
 
