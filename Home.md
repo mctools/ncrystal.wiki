@@ -1,7 +1,4 @@
-
-**INCOMPLETE DRAFT, WORK IN PROGRESS!!**
-
-Welcome to the NCrystal wiki!
+**Welcome to the NCrystal wiki!**
 
 NCrystal is a library and associated tools which enables calculations for Monte
 Carlo simulations of thermal neutrons in crystals, focusing initially on
