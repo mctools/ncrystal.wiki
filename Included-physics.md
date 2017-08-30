@@ -11,7 +11,7 @@ The physics in the next major release of NCrystal focus on the detailed treatmen
 
 
 
-[1] V.F. Sears, Acta Cryst., A53, 35-45, 1997.
-[2] A. Maradudin and A. Fein, Phys. Rev., vol. 128, 2589–2608, 1962.
-[3] A. Sjölander, Ark. Fys., vol. 14, 315–371, 1958.
-[4] V.F. Sears, Acta Cryst., A47, 441-446, 1991.
+[1] V.F. Sears, Acta Cryst., A53, 35-45, 1997. <br />
+[2] A. Maradudin and A. Fein, Phys. Rev., vol. 128, 2589–2608, 1962. <br />
+[3] A. Sjölander, Ark. Fys., vol. 14, 315–371, 1958. <br />
+[4] V.F. Sears, Acta Cryst., A47, 441-446, 1991. <br />
