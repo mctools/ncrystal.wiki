@@ -3,7 +3,7 @@ NCrystal 1 treats the valid Bragg diffractions on each reflection planes explici
 
 ## Inelastic scattering 
 
-The SimpleBkgd component calculates the sum of the total inelastic and the incoherent elastic cross sections. The employed theoretical approximations include harmonic approximation [2], incoherent approximation [3] and Debye approximation [4]. Based on this component, a methodology has been developed to extrapolate the total scattering cross section from solely the experimental atomic mean square displacements at a finite temperature. The sensitivity of this methodology to the experimental and numerical uncertainties has not been systematically studied. However, this methodology shows promising performance (see [Data library](../Data-library) ).   
+The SimpleBkgd component calculates the sum of the total inelastic and the incoherent elastic cross sections. The employed theoretical approximations include harmonic approximation [2], incoherent approximation [3] and Debye approximation [4]. The parameters for the inelastic scattering cross section in a lattice are effectively reduced to the Debye temperature and material temperature. Based on this component, a methodology has been developed to extrapolate the total scattering cross section from solely the experimental atomic mean square displacements at a finite temperature. The sensitivity of this methodology to the experimental and numerical uncertainties has not been systematically studied. However, this methodology shows very promising performance (see [Data library](../Data-library) ).   
 
 ## The next major release
 
