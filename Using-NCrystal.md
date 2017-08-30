@@ -11,12 +11,12 @@ Intended to be as highly embeddable and widely useful as possible, NCrystal
 facilitates a variety of interfaces, so users might access its capabilities
 using whatever tool or interface is most suited for their needs:
 
-* From C, C++ or Python code (see examples: [C](https://github.com/mctools/ncrystal/blob/develop/examples/ncrystal_example_c.c), [C++](https://github.com/mctools/ncrystal/blob/develop/examples/ncrystal_example_cpp.cc), [Python](https://github.com/mctools/ncrystal/blob/develop/examples/ncrystal_example_py)).
+* From C, C++ or Python code (see examples: [C](https://github.com/mctools/ncrystal/blob/master/examples/ncrystal_example_c.c), [C++](https://github.com/mctools/ncrystal/blob/master/examples/ncrystal_example_cpp.cc), [Python](https://github.com/mctools/ncrystal/blob/master/examples/ncrystal_example_py)).
 * From the command-line using the `ncrystal_inspectfile` command. Run
   `ncrystal_inspectfile --help for more instructions.
 * From a simulation tool which already has NCrystal interfaces. Currently this
-  means [Geant4](https://geant4.cern.ch/) ([see example](https://github.com/mctools/ncrystal/blob/develop/examples/ncrystal_example_g4sim.cc)) and [McStas](http://mcstas.org/) (see
-  instructions in [README](https://github.com/mctools/ncrystal/blob/develop/README) file).
+  means [Geant4](https://geant4.cern.ch/) ([see example](https://github.com/mctools/ncrystal/blob/master/examples/ncrystal_example_g4sim.cc)) and [McStas](http://mcstas.org/) (see
+  instructions in [README](https://github.com/mctools/ncrystal/blob/master/README) file).
 
 A very important feature is that NCrystal provides a uniform string-based
 configuration syntax (see below), shared by all of the above interfaces. That
@@ -103,5 +103,5 @@ Here are some example of configuration strings and their results:
 
 ## Full list of available parameters
 For now, the full list of available parameters and their meaning is documented
-with comments in the C++ header file [NCMatCfg.hh](https://github.com/mctools/ncrystal/blob/develop/ncrystal_core/include/NCrystal/NCMatCfg.hh), to which users are
+with comments in the C++ header file [NCMatCfg.hh](https://github.com/mctools/ncrystal/blob/master/ncrystal_core/include/NCrystal/NCMatCfg.hh), to which users are
 referred for more information.
