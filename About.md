@@ -11,10 +11,5 @@ NCrystal exists):
 
 This work was supported in part by the European Union’s Horizon 2020 research and innovation programme under grant agreement No 676548 (the BrightnESS project).
 
-fixme:icon
-
-
-
-
-<a name="footnote1" href="#footnote1">[1]</a>: *Some optional components, allowing support for `.nxs`, `.laz` and `.lau` files in addition to the native `.ncmat` files, are available under a [different license](fixme) due to included third party code.* Refer to the [NOTICE](fixme), [README](fixme) and [LICENSE](fixme) files of the distribution for more details.
+<a name="footnote1" href="#footnote1">[1]</a>: *Some optional components, allowing support for `.nxs`, `.laz` and `.lau` files in addition to the native `.ncmat` files, are available under a [different license](https://github.com/mctools/ncrystal/blob/develop/ncrystal_extra/LICENSE) due to included third party code.* Refer to the [NOTICE](https://github.com/mctools/ncrystal/blob/develop/NOTICE), [README](https://github.com/mctools/ncrystal/blob/develop/README) and [LICENSE](https://github.com/mctools/ncrystal/blob/develop/LICENSE) files of the distribution for more details.
 
