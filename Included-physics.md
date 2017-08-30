@@ -10,7 +10,7 @@ The SimpleBkgd component calculates the sum of the total inelastic and the incoh
 The physics in the next major release of NCrystal focus on the detailed treatment for the inelastic scattering and the lifting of a few approximations. The scattering is expected to be sampled directly from the scattering kernels generated either computationally or experimentally, which will not only improve the description of cross-sections, but also introduce proper scattering angles and energy transfer for inelastic components.
 
 ### NCrystal supported file formats
-In addition to the native .ncmat format, NCrystal currently supports the .nxs, .lau and .laz formats via one of its add-ons.
+In addition to the native .ncmat format, NCrystal currently supports the .nxs, .lau and .laz formats via an optional component.
 
 [1] V.F. Sears, Acta Cryst., A53, 35-45, 1997. <br />
 [2] A. Maradudin and A. Fein, Phys. Rev., vol. 128, 2589–2608, 1962. <br />
