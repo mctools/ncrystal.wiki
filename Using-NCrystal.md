@@ -93,7 +93,7 @@ Here are some example of configuration strings and their results:
 
     Loosely (50%) packed powdered nickel at 50C.
 
-* `"Ge_sg227.ncmat;mosaicity=40.0arcsec;orientationprimary=@crystal_hkl:5,1,1@lab:0,0,1;orientationsecondary=@crystal_hkl:0,-1,1@lab:0,1,0"`
+* `"Ge_sg227.ncmat;mosaicity=20.0arcmin;orientationprimary=@crystal_hkl:5,1,1@lab:0,0,1;orientationsecondary=@crystal_hkl:0,-1,1@lab:0,1,0"`
 
    Single crystalline mosaic Germanium, which might be used in a monochromators or analyzers in a neutron instrument. The configuration of single crystals necessarily gets slightly more complicated, due to the need to specify the orientation of the crystal. This is done here by specifying that the normal of the (h,k,l)=(5,1,1) plane should point along the z-axis in the laboratory system, and the normal of the (h,k,l)=(0,-1,1) plane should point along the y-axis. By default, it results in an error if the angle between the specified directions in the crystal frame and the specified laboratory frame are not essentially identical. For simplicity, it is possible to increase this tolerance, when one is only interested in exact alignment of the primary direction (e.g. when one is only concerned with the primary reflection plane of a monochromator): specifying `orientationtolerance=180deg` will relax the condition on the secondary direction maximally.
 
