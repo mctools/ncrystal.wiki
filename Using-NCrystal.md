@@ -29,8 +29,7 @@ investigate a setup interactively with Python
 
 # Setting up
 
-Assuming you (or someone else) have already [[installed
-NCrystal|Get-NCrystal.md]], you should source the `setup.sh` script found among
+Assuming you (or someone else) have already [[installed NCrystal|Get-NCrystal]], you should source the `setup.sh` script found among
 the installed files in order to use it (you might put a line like
 `. /somewhere/myncrystal/setup.sh` in your `.bashrc` file to have this done
 always. You can then run the following command in order to verify the validity
