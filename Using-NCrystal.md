@@ -53,8 +53,8 @@ First and foremost one must provide the name of a crystallographic data-file in
 a supported format (always .ncmat, optionally also .nxs, .laz or .lau), which
 contains basic crystalline information about the crystal structure - either as
 basic unit cell parameters (lattice dimensions and angles, contained atoms,
-etc.) or possible more extensive derived data structures (like HKL lists with
-precalculated structure factores or even 2D scattering kernels for, etc.). After
+etc.) or possibly more extensive derived data structures (like HKL lists with
+precalculated structure factors or even 2D scattering kernels for, etc.). After
 that comes a list of options pertaining to the particular configuration in which
 the crystal structure is to be used. This could for instance be the material
 temperature, packing factor (for polycrystalline powders), orientation and
@@ -64,8 +64,8 @@ To pick a data file, most users will probably want to start by visiting the
 NCrystal [[data library|Data-library]], which contains a large number of data
 files written and validated by the NCrystal developers, and includes plots and
 printouts of relevant information, validation against experimental data,
-etc. Once a file has been chosen, it can be either be downloaded, or (given that
-the file might already be included with your NCrystal installation), just it's
+etc. Once a file has been chosen, it can either be downloaded, or (given that
+the file might already be included with your NCrystal installation), just its
 name noted.
 
 (NB: It is of course also possible for advanced users to set up materials in C++
@@ -94,7 +94,7 @@ Here are some example of configuration strings and their results:
 
 * `"Ge_sg227.ncmat;mosaicity=20.0arcmin;orientationprimary=@crystal_hkl:5,1,1@lab:0,0,1;orientationsecondary=@crystal_hkl:0,-1,1@lab:0,1,0"`
 
-   Single crystalline mosaic Germanium, which might be used in a monochromators or analyzers in a neutron instrument. The configuration of single crystals necessarily gets slightly more complicated, due to the need to specify the orientation of the crystal. This is done here by specifying that the normal of the (h,k,l)=(5,1,1) plane should point along the z-axis in the laboratory system, and the normal of the (h,k,l)=(0,-1,1) plane should point along the y-axis. By default, it results in an error if the angle between the specified directions in the crystal frame and the specified laboratory frame are not essentially identical. For simplicity, it is possible to increase this tolerance, when one is only interested in exact alignment of the primary direction (e.g. when one is only concerned with the primary reflection plane of a monochromator): specifying `orientationtolerance=180deg` will relax the condition on the secondary direction maximally.
+   Single crystalline mosaic Germanium, which might be used in monochromators or analysers in a neutron instrument. The configuration of single crystals necessarily gets slightly more complicated, due to the need to specify the orientation of the crystal. This is done here by specifying that the normal of the (h,k,l)=(5,1,1) plane should point along the z-axis in the laboratory system, and the normal of the (h,k,l)=(0,-1,1) plane should point along the y-axis. By default, it results in an error if the angle between the specified directions in the crystal frame and the specified laboratory frame are not essentially identical. For simplicity, it is possible to increase this tolerance, when one is only interested in exact alignment of the primary direction (e.g. when one is only concerned with the primary reflection plane of a monochromator): specifying `orientationtolerance=180deg` will relax the condition on the secondary direction maximally.
 
 * `"Al2O3_sg167_Corundum.ncmat;skipbragg=1"`
 
