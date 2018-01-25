@@ -4,7 +4,7 @@ user-configuration choices and appropriate crystallographic [[data files|Data-li
 (see below), can provide information and simulations relevant
 to thermal neutron transport through crystals. For instance, this means that
 NCrystal provides interaction cross sections as well as the capability to
-generate randomized scatterings, for example in the form of appropriately
+generate randomised scatterings, for example in the form of appropriately
 selected energy transfers or scattering angles/output directions.
 
 Intended to be as highly embeddable and widely useful as possible, NCrystal
