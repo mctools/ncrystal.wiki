@@ -98,7 +98,7 @@ Here are some example of configuration strings and their results:
 
 * `"Al2O3_sg167_Corundum.ncmat;skipbragg=1"`
 
-    With a slight theoretical cost of realism, the `skipbragg` parameter can be used to easily and efficiently simulate single crystalline beam filters, by simply assuming that the crystal is oriented so that the incoming neutrons never fulfil the Bragg condition for any planes - or by assuming the the crystal is "perfect" in the sense of it having 0 mosaicity, which amounts to the same result. The result is a material in which only the non-Bragg (i.e. inelastic or incoherent) components of the cross-section play a role.
+    With a slight theoretical cost of realism, the `skipbragg` parameter can be used to easily and efficiently simulate single crystalline beam filters, by simply assuming that the crystal is oriented so that the incoming neutrons never fulfil the Bragg condition for any planes - or by assuming the crystal is "perfect" in the sense of it having 0 mosaicity, which amounts to the same result. The result is a material in which only the non-Bragg (i.e. inelastic or incoherent) components of the cross-section play a role.
 
 ## Full list of available parameters
 For now, the full list of available parameters and their meaning is documented
