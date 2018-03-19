@@ -74,7 +74,7 @@ this short introduction).
 
 ## Examples of configuration strings
 
-Here are some example of configuration strings and their results:
+Here are some examples of configuration strings and their results:
 
 * `"Al_sg225.ncmat"`
 
@@ -88,17 +88,17 @@ Here are some example of configuration strings and their results:
 
     Also polycrystalline aluminium, but now with a temperature of -100C=173.15K, here specified in three different ways (note that the default unit is kelvin).
 
-* `"Ni_sg225.ncmat;temp=50C,packingfactor=0.5"`
+* `"Ni_sg225.ncmat;temp=50C,packfact=0.5"`
 
     Loosely (50%) packed powdered nickel at 50C.
 
-* `"Ge_sg227.ncmat;mosaicity=20.0arcmin;orientationprimary=@crystal_hkl:5,1,1@lab:0,0,1;orientationsecondary=@crystal_hkl:0,-1,1@lab:0,1,0"`
+* `"Ge_sg227.ncmat;mos=20.0arcmin;dir1=@crys_hkl:5,1,1@lab:0,0,1;dir2=@crys_hkl:0,-1,1@lab:0,1,0"`
 
-   Single crystalline mosaic Germanium, which might be used in monochromators or analysers in a neutron instrument. The configuration of single crystals necessarily gets slightly more complicated, due to the need to specify the orientation of the crystal. This is done here by specifying that the normal of the (h,k,l)=(5,1,1) plane should point along the z-axis in the laboratory system, and the normal of the (h,k,l)=(0,-1,1) plane should point along the y-axis. By default, it results in an error if the angle between the specified directions in the crystal frame and the specified laboratory frame are not essentially identical. For simplicity, it is possible to increase this tolerance, when one is only interested in exact alignment of the primary direction (e.g. when one is only concerned with the primary reflection plane of a monochromator): specifying `orientationtolerance=180deg` will relax the condition on the secondary direction maximally.
+   Single crystalline mosaic Germanium, which might be used in monochromators or analysers in a neutron instrument. The configuration of single crystals necessarily gets slightly more complicated, due to the need to specify the orientation of the crystal. This is done here by specifying that the normal of the (h,k,l)=(5,1,1) plane should point along the z-axis in the laboratory system, and the normal of the (h,k,l)=(0,-1,1) plane should point along the y-axis. By default, it results in an error if the angle between the specified directions in the crystal frame and the specified laboratory frame are not essentially identical. For simplicity, it is possible to increase this tolerance, when one is only interested in exact alignment of the primary direction (e.g. when one is only concerned with the primary reflection plane of a monochromator): specifying `dirtol=180deg` will relax the condition on the secondary direction maximally.
 
-* `"Al2O3_sg167_Corundum.ncmat;skipbragg=1"`
+* `"Al2O3_sg167_Corundum.ncmat;bragg=0"`
 
-    With a slight theoretical cost of realism, the `skipbragg` parameter can be used to easily and efficiently simulate single crystalline beam filters, by simply assuming that the crystal is oriented so that the incoming neutrons never fulfil the Bragg condition for any planes - or by assuming the crystal is "perfect" in the sense of it having 0 mosaicity, which amounts to the same result. The result is a material in which only the non-Bragg (i.e. inelastic or incoherent) components of the cross-section play a role.
+    With a slight theoretical cost of realism, the `bragg` parameter set to `0` or `false` can be used to easily and efficiently simulate single crystalline beam filters, by simply assuming that the crystal is oriented so that the incoming neutrons never fulfil the Bragg condition for any planes - or by assuming the crystal is "perfect" in the sense of it having 0 mosaicity, which amounts to the same result. The result is a material in which only the non-Bragg (i.e. inelastic or incoherent) components of the cross-section play a role.
 
 ## Full list of available parameters
 For now, the full list of available parameters and their meaning is documented
