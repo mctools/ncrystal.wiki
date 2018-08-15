@@ -8,7 +8,13 @@ Unit cell volume [Aa^3] : 47.2401
 Atoms / unit cell       : 4
 ---------------------------------------------------------
 Atoms per unit cell (total 4):
-     4 Z=29 atoms [T_Debye=315.112K]
+     4 Cu atoms [T_Debye=315.112K, MSD=0.00697556Aa]
+---------------------------------------------------------
+Wyckoff positions:
+      Cu            0            0            0
+      Cu            0          0.5          0.5
+      Cu          0.5            0          0.5
+      Cu          0.5          0.5            0
 ---------------------------------------------------------
    Density : 8.93484 g/cm3
 ---------------------------------------------------------
@@ -17,16 +23,6 @@ Atoms per unit cell (total 4):
 Neutron cross-sections:
    Absorption at 2200m/s : 3.78 barn
    Free scattering       : 7.78633 barn
----------------------------------------------------------
-Provides non-bragg cross-section calculations. A few values are:
-   lambda[Aa]  sigma_scat[barn]
-          0.5           6.15893
-            1           3.32615
-        1.798           1.50721
-          2.5           1.11837
-            5          0.996525
-           10           1.20786
-           20           1.75731
 ---------------------------------------------------------
 HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]

@@ -1,6 +1,6 @@
 @EXFORVAL
 NCCONFIG::Sn_sg141.ncmat
-NCCONFIG::Sn_sg141.ncmat;skipbragg=1
+NCCONFIG::Sn_sg141.ncmat;bragg=0
 
 PDFNAME::Sn_sg141.ncmat.pdf
 EXFORSUBENT::22451016  COLOUR::green  MARKER::d

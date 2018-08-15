@@ -8,7 +8,11 @@ Unit cell volume [Aa^3] : 176.087
 Atoms / unit cell       : 2
 ---------------------------------------------------------
 Atoms per unit cell (total 2):
-     2 Z=37 atoms [T_Debye=355.07K]
+     2 Rb atoms [T_Debye=355.07K, MSD=0.00411818Aa]
+---------------------------------------------------------
+Wyckoff positions:
+      Rb            0            0            0
+      Rb          0.5          0.5          0.5
 ---------------------------------------------------------
    Density : 1.61196 g/cm3
 ---------------------------------------------------------
@@ -17,16 +21,6 @@ Atoms per unit cell (total 2):
 Neutron cross-sections:
    Absorption at 2200m/s : 0.38 barn
    Free scattering       : 6.64138 barn
----------------------------------------------------------
-Provides non-bragg cross-section calculations. A few values are:
-   lambda[Aa]  sigma_scat[barn]
-          0.5           4.38659
-            1           2.01373
-        1.798          0.965477
-          2.5          0.780147
-            5          0.728887
-           10          0.843285
-           20           1.13335
 ---------------------------------------------------------
 HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]

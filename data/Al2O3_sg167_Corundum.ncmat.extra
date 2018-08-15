@@ -1,5 +1,5 @@
 @EXFORVAL
-NCCONFIG::Al2O3_sg167_Corundum.ncmat;skipbragg=1
+NCCONFIG::Al2O3_sg167_Corundum.ncmat;bragg=0
 NCMULTFACTOR::5
 PDFNAME::Al2O3_sg167_Corundum.ncmat_sglcry.pdf
 EXFORSUBENT::13761006  COLOUR::green  MARKER::d

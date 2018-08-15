@@ -1,6 +1,6 @@
 @EXFORVAL
 NCCONFIG::Pd_sg225.ncmat
-NCCONFIG::Pd_sg225.ncmat;skipbragg=1
+NCCONFIG::Pd_sg225.ncmat;bragg=0
 PDFNAME::Pd_sg225.ncmat.pdf
 EXFORSUBENT::11926003  COLOUR::blue  MARKER::o
 EXFORSUBENT::31092002  COLOUR::green  MARKER::s

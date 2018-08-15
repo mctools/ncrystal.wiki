@@ -8,8 +8,19 @@ Unit cell volume [Aa^3] : 113.257
 Atoms / unit cell       : 9
 ---------------------------------------------------------
 Atoms per unit cell (total 9):
-     6 Z=8 atoms [T_Debye=461.091K]
-     3 Z=14 atoms [T_Debye=466.554K]
+     6 O atoms [T_Debye=461.091K, MSD=0.0133831Aa]
+     3 Si atoms [T_Debye=466.554K, MSD=0.00745729Aa]
+---------------------------------------------------------
+Wyckoff positions:
+       O       0.1453       0.7321     0.547567
+       O       0.2679       0.4132     0.214233
+       O       0.4132       0.2679     0.785767
+       O       0.5868       0.8547       0.8809
+       O       0.7321       0.1453     0.452433
+       O       0.8547       0.5868       0.1191
+      Si            0       0.4696     0.333333
+      Si       0.4696            0     0.666667
+      Si       0.5304       0.5304            0
 ---------------------------------------------------------
    Density : 2.64282 g/cm3
 ---------------------------------------------------------
@@ -18,16 +29,6 @@ Atoms per unit cell (total 9):
 Neutron cross-sections:
    Absorption at 2200m/s : 0.0571267 barn
    Free scattering       : 3.17189 barn
----------------------------------------------------------
-Provides non-bragg cross-section calculations. A few values are:
-   lambda[Aa]  sigma_scat[barn]
-          0.5           2.67582
-            1           1.58414
-        1.798          0.600367
-          2.5          0.416035
-            5          0.391437
-           10          0.617797
-           20           1.15888
 ---------------------------------------------------------
 HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]

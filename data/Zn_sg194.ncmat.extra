@@ -4,6 +4,6 @@ PDFNAME::Zn_sg194.ncmat.pdf
 EXFORSUBENT::11732005  COLOUR::green  MARKER::o
 EXFORSUBENT::30547002  COLOUR::blue  MARKER::o
 @EXFORVAL
-NCCONFIG::Zn_sg194.ncmat;skipbragg=1
+NCCONFIG::Zn_sg194.ncmat;bragg=0
 PDFNAME::Zn_sg194.ncmat_sglcry.pdf
 EXFORSUBENT::30528005  COLOUR::black  MARKER::>

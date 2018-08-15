@@ -8,7 +8,17 @@ Unit cell volume [Aa^3] : 181.067
 Atoms / unit cell       : 8
 ---------------------------------------------------------
 Atoms per unit cell (total 8):
-     8 Z=32 atoms [T_Debye=281.437K]
+     8 Ge atoms [T_Debye=281.437K, MSD=0.00760282Aa]
+---------------------------------------------------------
+Wyckoff positions:
+      Ge            0            0            0
+      Ge            0          0.5          0.5
+      Ge         0.25         0.25         0.25
+      Ge         0.25         0.75         0.75
+      Ge          0.5            0          0.5
+      Ge          0.5          0.5            0
+      Ge         0.75         0.25         0.75
+      Ge         0.75         0.75         0.25
 ---------------------------------------------------------
    Density : 5.32937 g/cm3
 ---------------------------------------------------------
@@ -17,16 +27,6 @@ Atoms per unit cell (total 8):
 Neutron cross-sections:
    Absorption at 2200m/s : 2.2 barn
    Free scattering       : 8.36483 barn
----------------------------------------------------------
-Provides non-bragg cross-section calculations. A few values are:
-   lambda[Aa]  sigma_scat[barn]
-          0.5           6.57232
-            1           3.41604
-        1.798           1.36307
-          2.5          0.842296
-            5          0.632951
-           10          0.807467
-           20           1.31203
 ---------------------------------------------------------
 HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
