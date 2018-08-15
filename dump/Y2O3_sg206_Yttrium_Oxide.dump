@@ -11,7 +11,7 @@ Atoms per unit cell (total 80):
      48 O atoms [T_Debye=841.616K, MSD=0.00456387Aa]
      32 Y atoms [T_Debye=335.199K, MSD=0.0044238Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
        O        0.108        0.145         0.63
        O        0.108        0.355         0.13
        O        0.108        0.645         0.37

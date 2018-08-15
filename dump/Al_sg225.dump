@@ -10,7 +10,7 @@ Atoms / unit cell       : 4
 Atoms per unit cell (total 4):
      4 Al atoms [T_Debye=410.347K, MSD=0.00989129Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Al            0            0            0
       Al            0          0.5          0.5
       Al          0.5            0          0.5

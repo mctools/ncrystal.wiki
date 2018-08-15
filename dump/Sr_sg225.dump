@@ -10,7 +10,7 @@ Atoms / unit cell       : 4
 Atoms per unit cell (total 4):
      4 Sr atoms [T_Debye=100.88K, MSD=0.048Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Sr            0            0          0.5
       Sr            0          0.5            0
       Sr          0.5            0            0

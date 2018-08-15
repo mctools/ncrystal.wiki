@@ -10,7 +10,7 @@ Atoms / unit cell       : 2
 Atoms per unit cell (total 2):
      2 Ti atoms [T_Debye=378.315K, MSD=0.00651053Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Ti     0.333333     0.666667         0.25
       Ti     0.666667     0.333333         0.75
 ---------------------------------------------------------

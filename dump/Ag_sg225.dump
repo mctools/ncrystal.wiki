@@ -10,7 +10,7 @@ Atoms / unit cell       : 4
 Atoms per unit cell (total 4):
      4 Ag atoms [T_Debye=207.619K, MSD=0.00930212Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Ag            0            0            0
       Ag            0          0.5          0.5
       Ag          0.5            0          0.5

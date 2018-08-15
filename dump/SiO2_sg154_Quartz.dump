@@ -11,7 +11,7 @@ Atoms per unit cell (total 9):
      6 O atoms [T_Debye=461.091K, MSD=0.0133831Aa]
      3 Si atoms [T_Debye=466.554K, MSD=0.00745729Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
        O       0.1453       0.7321     0.547567
        O       0.2679       0.4132     0.214233
        O       0.4132       0.2679     0.785767

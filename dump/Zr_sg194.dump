@@ -10,7 +10,7 @@ Atoms / unit cell       : 2
 Atoms per unit cell (total 2):
      2 Zr atoms [T_Debye=257.463K, MSD=0.00720495Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Zr     0.333333     0.666667         0.25
       Zr     0.666667     0.333333         0.75
 ---------------------------------------------------------

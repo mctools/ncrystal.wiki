@@ -11,7 +11,7 @@ Atoms per unit cell (total 30):
      18 O atoms [T_Debye=1050.56K, MSD=0.00318654Aa]
      12 Al atoms [T_Debye=852.402K, MSD=0.00264929Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
        O           -0      0.30625         0.25
        O            0      0.69375         0.75
        O    0.0270833     0.360417     0.916667

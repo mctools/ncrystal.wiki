@@ -10,7 +10,7 @@ Atoms / unit cell       : 4
 Atoms per unit cell (total 4):
      4 Cu atoms [T_Debye=315.112K, MSD=0.00697556Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Cu            0            0            0
       Cu            0          0.5          0.5
       Cu          0.5            0          0.5

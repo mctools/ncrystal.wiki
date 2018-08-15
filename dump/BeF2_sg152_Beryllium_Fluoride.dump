@@ -11,7 +11,7 @@ Atoms per unit cell (total 9):
      3 Be atoms [T_Debye=549.881K, MSD=0.0171347Aa]
      6 F atoms [T_Debye=286.898K, MSD=0.0279998Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Be            0         0.47     0.666667
       Be         0.47            0     0.333333
       Be         0.53         0.53            0

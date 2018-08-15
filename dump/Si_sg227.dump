@@ -10,7 +10,7 @@ Atoms / unit cell       : 8
 Atoms per unit cell (total 8):
      8 Si atoms [T_Debye=517.663K, MSD=0.00614477Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Si            0            0          0.5
       Si            0          0.5            0
       Si         0.25         0.25         0.75

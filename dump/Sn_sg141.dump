@@ -10,7 +10,7 @@ Atoms / unit cell       : 4
 Atoms per unit cell (total 4):
      4 Sn atoms [T_Debye=158.883K, MSD=0.0143518Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Sn            0            0            0
       Sn            0          0.5         0.25
       Sn          0.5            0         0.75

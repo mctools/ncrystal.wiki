@@ -11,7 +11,7 @@ Atoms per unit cell (total 6):
      2 O atoms [T_Debye=385.664K, MSD=0.0187745Aa]
      4 Cu atoms [T_Debye=189.192K, MSD=0.0189719Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
        O            0            0            0
        O          0.5          0.5          0.5
       Cu         0.25         0.25         0.25

@@ -10,7 +10,7 @@ Atoms / unit cell       : 4
 Atoms per unit cell (total 4):
      4 Pd atoms [T_Debye=269.537K, MSD=0.00564636Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Pd            0            0            0
       Pd            0          0.5          0.5
       Pd          0.5            0          0.5

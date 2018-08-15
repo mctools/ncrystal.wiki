@@ -10,7 +10,7 @@ Atoms / unit cell       : 4
 Atoms per unit cell (total 4):
      4 Ni atoms [T_Debye=412.13K, MSD=0.00450975Aa]
 ---------------------------------------------------------
-Wyckoff positions:
+Atomic coordinates:
       Ni            0            0            0
       Ni            0          0.5          0.5
       Ni          0.5            0          0.5
