@@ -1,0 +1,8 @@
+#!/usr/bin/bash
+
+#using imagemagick 
+for fn in *.pdf; do
+    echo $fn
+    convert $fn "${fn%.*}.png"
+done
+
