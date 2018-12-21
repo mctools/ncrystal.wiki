@@ -8,7 +8,7 @@ Unit cell volume [Aa^3] : 50.0042
 Atoms / unit cell       : 2
 ---------------------------------------------------------
 Atoms per unit cell (total 2):
-     2 Sc atoms [T_Debye=322.159K, MSD=0.0094464Aa]
+     2 Sc atoms [T_Debye=322.159K, MSD=0.0094464Aa^2]
 ---------------------------------------------------------
 Atomic coordinates:
       Sc     0.333333     0.666667         0.25
@@ -22,7 +22,7 @@ Neutron cross-sections:
    Absorption at 2200m/s : 27.5 barn
    Free scattering       : 21.9045 barn
 ---------------------------------------------------------
-HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
+HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
   0   1   0    2.86568            6         1.3991
   0   0   2    2.63665            2        5.55052

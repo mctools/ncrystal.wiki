@@ -8,7 +8,7 @@ Unit cell volume [Aa^3] : 68.2274
 Atoms / unit cell       : 4
 ---------------------------------------------------------
 Atoms per unit cell (total 4):
-     4 Ag atoms [T_Debye=207.619K, MSD=0.00930211Aa]
+     4 Ag atoms [T_Debye=207.619K, MSD=0.00930211Aa^2]
 ---------------------------------------------------------
 Atomic coordinates:
       Ag            0            0            0
@@ -24,7 +24,7 @@ Neutron cross-sections:
    Absorption at 2200m/s : 63.3 barn
    Free scattering       : 4.89506 barn
 ---------------------------------------------------------
-HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
+HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
   1  -1  -1    2.35917            8        5.25293
   0   0   2     2.0431            6        5.13866

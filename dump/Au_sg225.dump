@@ -8,7 +8,7 @@ Unit cell volume [Aa^3] : 67.83
 Atoms / unit cell       : 4
 ---------------------------------------------------------
 Atoms per unit cell (total 4):
-     4 Au atoms [T_Debye=166.808K, MSD=0.0078538Aa]
+     4 Au atoms [T_Debye=166.808K, MSD=0.0078538Aa^2]
 ---------------------------------------------------------
 Atomic coordinates:
       Au            0            0            0
@@ -24,7 +24,7 @@ Neutron cross-sections:
    Absorption at 2200m/s : 98.65 barn
    Free scattering       : 8.18859 barn
 ---------------------------------------------------------
-HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
+HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
   1  -1  -1    2.35458            8        9.44247
   0   0   2    2.03912            6        9.26808
@@ -274,4 +274,5 @@ HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
   1 -27  -1    0.15084          288    1.20536e-05
   4 -24 -12   0.150326           48    1.09809e-05
   1 -27  -3   0.150021          120    1.03836e-05
+  0   8 -26   0.149919          192    1.01918e-05
 ---------------------------------------------------------

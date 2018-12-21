@@ -8,7 +8,7 @@ Unit cell volume [Aa^3] : 24.6422
 Atoms / unit cell       : 2
 ---------------------------------------------------------
 Atoms per unit cell (total 2):
-     2 Fe atoms [T_Debye=334.609K, MSD=0.00706672Aa]
+     2 Fe atoms [T_Debye=334.609K, MSD=0.00706672Aa^2]
 ---------------------------------------------------------
 Atomic coordinates:
       Fe            0            0            0
@@ -22,7 +22,7 @@ Neutron cross-sections:
    Absorption at 2200m/s : 2.56 barn
    Free scattering       : 11.2134 barn
 ---------------------------------------------------------
-HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
+HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
   0   1  -1    2.05768           12        3.34432
   0   0   2      1.455            6        3.13106
@@ -198,4 +198,9 @@ HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
   4 -16 -10   0.150876           48    1.69974e-05
   1 -18  -7   0.150473          336    1.59135e-05
   4 -18  -6   0.150072           96    1.48987e-05
+  1 -19  -4   0.149674          192    1.39487e-05
+  3 -18  -7   0.148889           96    1.22265e-05
+  8 -16  -8     0.1485           24    1.14469e-05
+  0   5 -19   0.148115          240    1.07169e-05
+  0   8 -18   0.147733           48    1.00336e-05
 ---------------------------------------------------------

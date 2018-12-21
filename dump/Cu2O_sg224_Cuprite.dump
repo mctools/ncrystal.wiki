@@ -8,8 +8,8 @@ Unit cell volume [Aa^3] : 77.7725
 Atoms / unit cell       : 6
 ---------------------------------------------------------
 Atoms per unit cell (total 6):
-     2 O atoms [T_Debye=385.668K, MSD=0.0187741Aa]
-     4 Cu atoms [T_Debye=189.192K, MSD=0.0189719Aa]
+     2 O atoms [T_Debye=385.668K, MSD=0.0187741Aa^2]
+     4 Cu atoms [T_Debye=189.192K, MSD=0.0189719Aa^2]
 ---------------------------------------------------------
 Atomic coordinates:
        O            0            0            0
@@ -27,7 +27,7 @@ Neutron cross-sections:
    Absorption at 2200m/s : 2.52006 barn
    Free scattering       : 6.43997 barn
 ---------------------------------------------------------
-HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
+HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
   0   1  -1    3.01829           12         1.2426
   1  -1  -1    2.46442            8        8.42503

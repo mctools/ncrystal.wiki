@@ -8,7 +8,7 @@ Unit cell volume [Aa^3] : 35.3164
 Atoms / unit cell       : 2
 ---------------------------------------------------------
 Atoms per unit cell (total 2):
-     2 Ti atoms [T_Debye=378.319K, MSD=0.0065104Aa]
+     2 Ti atoms [T_Debye=378.319K, MSD=0.0065104Aa^2]
 ---------------------------------------------------------
 Atomic coordinates:
       Ti     0.333333     0.666667         0.25
@@ -22,7 +22,7 @@ Neutron cross-sections:
    Absorption at 2200m/s : 6.09 barn
    Free scattering       : 4.12162 barn
 ---------------------------------------------------------
-HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
+HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
   0   1   0    2.55477            6       0.109184
   0   0   2      2.343            2       0.433497

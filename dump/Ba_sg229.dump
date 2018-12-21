@@ -8,7 +8,7 @@ Unit cell volume [Aa^3] : 126.884
 Atoms / unit cell       : 2
 ---------------------------------------------------------
 Atoms per unit cell (total 2):
-     2 Ba atoms [T_Debye=89.6063K, MSD=0.0387903Aa]
+     2 Ba atoms [T_Debye=89.6063K, MSD=0.0387903Aa^2]
 ---------------------------------------------------------
 Atomic coordinates:
       Ba            0            0            0
@@ -22,7 +22,7 @@ Neutron cross-sections:
    Absorption at 2200m/s : 1.1 barn
    Free scattering       : 3.33106 barn
 ---------------------------------------------------------
-HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
+HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
   0   1  -1    3.55321           12       0.910748
   0   0   2     2.5125            6       0.806717

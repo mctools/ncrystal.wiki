@@ -8,7 +8,7 @@ Unit cell volume [Aa^3] : 46.4738
 Atoms / unit cell       : 2
 ---------------------------------------------------------
 Atoms per unit cell (total 2):
-     2 Mg atoms [T_Debye=279.922K, MSD=0.022963Aa]
+     2 Mg atoms [T_Debye=279.922K, MSD=0.022963Aa^2]
 ---------------------------------------------------------
 Atomic coordinates:
       Mg     0.333333     0.666667         0.25
@@ -22,7 +22,7 @@ Neutron cross-sections:
    Absorption at 2200m/s : 0.063 barn
    Free scattering       : 3.42069 barn
 ---------------------------------------------------------
-HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
+HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
   0   1   0    2.77931            6       0.256915
   0   0   2    2.60516            2        1.01113

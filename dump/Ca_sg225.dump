@@ -8,7 +8,7 @@ Unit cell volume [Aa^3] : 173.368
 Atoms / unit cell       : 4
 ---------------------------------------------------------
 Atoms per unit cell (total 4):
-     4 Ca atoms [T_Debye=206.51K, MSD=0.0253024Aa]
+     4 Ca atoms [T_Debye=206.51K, MSD=0.0253024Aa^2]
 ---------------------------------------------------------
 Atomic coordinates:
       Ca            0            0            0
@@ -24,7 +24,7 @@ Neutron cross-sections:
    Absorption at 2200m/s : 0.43 barn
    Free scattering       : 2.68886 barn
 ---------------------------------------------------------
-HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
+HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
   1  -1  -1    3.21931            8        3.20965
   0   0   2      2.788            6        3.10817

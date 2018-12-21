@@ -8,7 +8,7 @@ Unit cell volume [Aa^3] : 66.4095
 Atoms / unit cell       : 4
 ---------------------------------------------------------
 Atoms per unit cell (total 4):
-     4 Al atoms [T_Debye=410.354K, MSD=0.00989097Aa]
+     4 Al atoms [T_Debye=410.354K, MSD=0.00989097Aa^2]
 ---------------------------------------------------------
 Atomic coordinates:
       Al            0            0            0
@@ -24,7 +24,7 @@ Neutron cross-sections:
    Absorption at 2200m/s : 0.231 barn
    Free scattering       : 1.39667 barn
 ---------------------------------------------------------
-HKL planes (d_lower = 0.15 Aa, d_upper = inf Aa):
+HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   H   K   L  d_hkl[Aa] Multiplicity FSquared[barn]
   1  -1  -1    2.33803            8        1.77208
   0   0   2    2.02479            6        1.73038
