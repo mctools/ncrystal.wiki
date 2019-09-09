@@ -21,5 +21,8 @@ important at neutron scattering facilities. For more information, visit the
 Supporting compilation with all C++ standards, the code has no third-party dependencies and is available under a highly liberal open source license (Apache 2.0).<sup>[1](#footnote1)</sup> It was developed in close collaboration by Xiao Xiao Cai ([DTU](http://www.dtu.dk/), [ESS](https://www.europeanspallationsource.se/))
 and Thomas Kittelmann ([ESS](https://www.europeanspallationsource.se/)) and was supported in part by the European Union’s Horizon 2020 research and innovation programme under grant agreement No 676548 (the BrightnESS project).
 
+More details about the NCrystal library and framework can be found in the detailed publication:
+
+X.-X. Cai and T. Kittelmann, NCrystal: A library for thermal neutron transport, Computer Physics Communications (2019), https://doi.org/10.1016/j.cpc.2019.07.015.
 
 <a name="footnote1" href="#footnote1">[1]</a>: *Some optional components, allowing support for `.nxs`, `.laz` and `.lau` files in addition to the native `.ncmat` files, are available under a different license due to included third party code.*
