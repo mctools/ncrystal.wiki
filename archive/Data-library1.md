@@ -1,7 +1,7 @@
 
 *WARNING: This page concerns historical NCrystal v0.9.18 (~=v1.0.0) and is kept here for reference only!! Most users will like to visit the [current Data-library page](Data-library) instead*
 
-_This page last updated with NCrystal release v0.9.18._ (NB: More recent page [here](Data-library).
+_This page created with NCrystal release v0.9.18._ (NB: More recent page [here](Data-library)).
 
 | Data file<br />(.ncmat) | Crystal properties  |  Cross section components | Validation | 
 | --- | :------: | --- | --- |
