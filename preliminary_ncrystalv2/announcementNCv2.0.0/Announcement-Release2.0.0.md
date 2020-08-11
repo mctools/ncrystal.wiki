@@ -1,5 +1,8 @@
 
 *WARNING THIS PAGE CONCERNS NCrystal v2.0.0 AND IS PRELIMINARY*
+<!-- fixme: update Data-library2->Data-library links and -->
+<!-- src="preliminary_ncrystalv2/..." -->
+
 
 # NCrystal v2.0.0 : Inelastic physics gets some love!
 
@@ -7,7 +10,7 @@ After several years of investigations and prototyping, followed by almost a year
 
 The main feature of this release is that it finally brings proper state-of-the-art inelastic physics to NCrystal. Additionally, also incoherent-elastic scattering was cleaned up and made self-consistent, so NCrystal v2.0.0 can truly be said to be the release in which NCrystal finally moves beyond its former focus on Bragg diffraction. Additionally and also for the first time, NCrystal can now support the modelling of certain non-crystalline materials (e.g. liquids).
 
-The actual changes to NCrystal took place in ~500 commits touching many hundreds of files, and are far too vast to list here. However, the present page attempts to provide a short summary of user-facing changes concerning physics capabilities, the materials [data library](Data-library), and the syntax of NCrystal configuration strings.
+The actual changes to NCrystal took place in ~500 commits touching many hundreds of files, and are far too vast to list here. However, the present page attempts to provide a short summary of user-facing changes concerning physics capabilities, the materials [data library](Data-library2), and the syntax of NCrystal configuration strings.
 
 # Table of Contents
 
@@ -29,11 +32,11 @@ Orange curve is kinematically accessible area for 1Å neutron.
 White dotted line is the maximum as a function of alpha for a free gas model.
 "/>
 
-It is under some assumptions (notably isotropic materials and the incoherent approximation - cf.  [[1, Section 2.4]](#references) and [[2]](#references)), possible to describe inelastic scattering in isotropic materials via a single two-dimensional scattering function (one for each element in a polyatomic material). Based on this, the highest quality inelastic neutron scattering is in most relevant applications (PHITS, OpenMC, MCNP, ...) implemented in terms of 2D grids of tabulated data. These so-called _scattering kernels_ are usually loaded from pre-evaluated neutron data libraries such as ENDF.
+It is under some assumptions (notably isotropic materials and the incoherent approximation - cf.  [[1, Section 2.4]](#references) and [[2]](#references)), possible to describe inelastic scattering in isotropic materials via a single two-dimensional scattering function (one for each element in a polyatomic material). Based on this, the highest quality inelastic neutron scattering is in most relevant applications with support for such physics (PHITS, OpenMC, MCNP, ...) implemented in terms of 2D grids of tabulated data. These so-called _scattering kernels_ are usually loaded from pre-evaluated neutron data libraries such as ENDF.
 
-Starting with this new release, all inelastic scattering in NCrystal is now also based on scattering kernels! Several options exists concerning the origin of these scattering kernels. Firstly, they can of course be directly embedded in the NCMAT files themselves (cf. [[NCMAT-format]]) which comes with a cost of increased file-size. Additionally, a given scattering kernel is valid at a specific temperature only, so in this case the NCMAT file in question can only be used for one particular temperature.
+Starting with this new release, all inelastic scattering in NCrystal is now also based on scattering kernels! Several options exists concerning the origin of these scattering kernels. Firstly, they can of course be directly embedded in the NCMAT files themselves (cf. [[NCMAT-format]]) which has the advantage of being able to use existing scattering kernels from other applications. However, such direct kernels comes with a cost of increased file-size. Additionally, a given scattering kernel is valid at a specific temperature only, so in this case the NCMAT file in question can only be used for one particular temperature.
 
-For the case of solid materials, there exists the possibility to instead have NCrystal generate the kernels on-the-fly (for any temperature) as will be discussed in the following sections. Other materials like liquids require the direct specification of a kernel (files for water and heavy water are now part of the standard [data library](Data-library), see details further down). For convenience, NCrystal now ships with a command-line utility, _ncrystal_endf2ncmat_, which can be used to convert scattering kernels in ENDF format to NCMAT format, and as a reference all scattering kernels from the [ENDF/B-VIII.0](https://www.nndc.bnl.gov/endf/b8.0/) release were converted and made available in the [ncrystal-extra repo](https://github.com/mctools/ncrystal-extra/tree/master/data/unvalidated) (note: these unvalidated files were mass-converted and might lack details such as crystal structure and corrected density).
+For the case of solid materials, there exists the superior possibility of instead having NCrystal generate the kernels on-the-fly (for any temperature), as will be discussed in more details in other sections below. Other materials like liquids require the direct specification of a kernel (files for water and heavy water are now part of the standard NCrystal [data library](Data-library2), see details further down). For convenience, NCrystal additionally ships with a command-line utility, _ncrystal_endf2ncmat_, which can be used to convert scattering kernels in ENDF format to NCMAT format. As a reference all scattering kernels from the [ENDF/B-VIII.0](https://www.nndc.bnl.gov/endf/b8.0/) release were converted and made available in the [ncrystal-extra repo](https://github.com/mctools/ncrystal-extra/tree/master/data/unvalidated) (note: these unvalidated files were mass-converted and might lack details such as crystal structure and corrected density, and are therefore not part of the official [data library](Data-library2)).
 
 ## What NCrystal does with a scattering kernel
 Depending on the choice of variables, the scattering function can either be denoted S(q,ꞷ) or S(ɑ,ꞵ). Here, q is the scalar momentum transfer of the neutron and ꞷ (or rather ℏꞷ) is the energy lost by the neutron in the scattering. The S(ɑ,ꞵ) formalism captures the same information, but using dimensionless variables ɑ=(ℏ/2mkT)×q² and ꞵ=-ℏꞷ/kT (m is the neutron mass, k Boltzmann's constant, and T the temperature). In order to extract total inelastic cross sections from a scattering kernel, or to sample the outcome of a given scattering, one must consider only the parts of phase-space kinematically accessible to a given incoming neutron (see for instance the plot above, in which the region accessible to a 1Å neutron is indicated in orange). Numerical integration then yields the cross section curve. As far as sampling is concerned, NCrystal employs a novel algorithm [[2]](#references) which has the advantage of being both more efficient and accurate than what has been traditionally used.
@@ -100,7 +103,7 @@ curve is not available).
 
 The NCMAT format has been more thoroughly documented (cf. [[NCMAT-format]]), and a new version, *NCMAT v2*, was introduced in order to support the new features (NCrystal continues to support existing *NCMAT v1* files of course).
 
-The [data library](Data-library) has been not only updated, but also expanded and now covers 51 different materials:
+The [data library](Data-library2) has been not only updated, but also expanded and now covers 51 different materials:
 
    * The 43 existing materials from NCrystal v1.0.0. So far, 18 of these have been updated with phonon DOS spectrums, in order to provide realistic inelastic physics. The remaining will be simulated with a Debye Model DOS spectrum, which although not as precise is still a large improvement over the behaviour in NCrystal v1.0.0.
    * Beryllium oxide has been added, with both crystal structure and phonon DOS curves.
