@@ -23,6 +23,6 @@ and Thomas Kittelmann ([ESS](https://www.europeanspallationsource.se/)) and was 
 
 More details about the NCrystal library and framework can be found in the detailed publication:
 
-X.-X. Cai and T. Kittelmann, NCrystal: A library for thermal neutron transport, Computer Physics Communications (2019), https://doi.org/10.1016/j.cpc.2019.07.015.
+X.-X. Cai and T. Kittelmann, NCrystal: A library for thermal neutron transport, Computer Physics Communications 246 (2020) 106851, https://doi.org/10.1016/j.cpc.2019.07.015
 
 <a name="footnote1" href="#footnote1">[1]</a>: *Some optional components, allowing support for `.nxs`, `.laz` and `.lau` files in addition to the native `.ncmat` files, are available under a different license due to included third party code.*

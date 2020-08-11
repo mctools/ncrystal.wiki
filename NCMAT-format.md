@@ -1,6 +1,4 @@
 
-*WARNING THIS PAGE CONCERNS NCrystal v2.0.0 AND IS PRELIMINARY*
-
 *NB: Please also check [here](https://github.com/mctools/ncrystal/blob/master/docs/ncmat_doc.md) for updates to this file.*
 
 Description of the NCMAT format
