@@ -23,7 +23,7 @@ The actual changes to NCrystal took place in ~500 commits touching many hundreds
 
 # The foundation: Scattering kernels
 
-<img align="right" style="width:50%" src="preliminary_ncrystalv2/announcementNCv2.0.0/nc2announcement_water_roomtemp_1aa_neutron_kernel.png"
+<img align="right" width="50%" src="preliminary_ncrystalv2/announcementNCv2.0.0/nc2announcement_water_roomtemp_1aa_neutron_kernel.png"
 title="Hydrogen S(α,β) kernel from LiquidWaterH2O_T293.6K.ncmat.
 Orange curve is kinematically accessible area for 1Å neutron.
 White dotted line is the maximum as a function of alpha for a free gas model.
