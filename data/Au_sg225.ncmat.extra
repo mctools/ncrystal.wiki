@@ -1,6 +1,0 @@
-@EXFORVAL
-NCCONFIG::Au_sg225.ncmat
-PDFNAME::Au_sg225.ncmat.pdf
-EXFORSUBENT::11198003  COLOUR::black  MARKER::<
-EXFORSUBENT::40109005  COLOUR::green  MARKER::s
-COMMENT::Resonances in the eV region are not modelled.
