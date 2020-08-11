@@ -1,4 +1,4 @@
-_FIXME: This page is not yet updated for NCrystal release v2.0.0 (see [[Announcement-Release2.0.0.md]]) and also does not mention the LCBragg model for layered crystals like pyrolythic graphite_
+_FIXME: This page is not yet updated for NCrystal release v2.0.0 (see [[Announcement-Release2.0.0]] for details!!) and also does not mention the LCBragg model for layered crystals like pyrolythic graphite_
 
 ## Bragg diffraction 
 
