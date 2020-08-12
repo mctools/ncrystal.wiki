@@ -5,7 +5,7 @@ The physics modelled by NCrystal will depend on both the input file and the valu
 
 NCrystal treats the valid Bragg diffractions on each reflection plane in a crystalline sample explicitly.
 
-First, at material initialisation time, NCrystal calculates the list of relevant reflection planes (a.k.a. _hkl_-planes) and their associated structure factors (when using [[NCMAT-files]] as input, other input sources might use pre-calculated lists of _hkl_-planes). The structure factor calculations are based on isotropic atomic displacements, with Debye-Waller factors (i.e. mean-squared-displacement values) derived from Debye temperatures.
+First, at material initialisation time, NCrystal calculates the list of relevant reflection planes (a.k.a. _hkl_-planes) and their associated structure factors (when using [[NCMAT files|NCMAT-format]] as input, other input sources might use pre-calculated lists of _hkl_-planes). The structure factor calculations are based on isotropic atomic displacements, with Debye-Waller factors (i.e. mean-squared-displacement values) derived from Debye temperatures.
 
 Depending on configuration, the material is then modelled either as a powder, a single crystal with ideal Gaussian mosaicity, or a layered single crystal also with Gaussian mosaicities (for e.g. pyrolythic graphite). Care is taken to implement everything in a mathematically consistent manner, so effects like back-scattering or rocking curve asymmetries in the case of high mosaicities _are_ included, and likewise the total scattering cross sections do not miss any contribution at short wavelengths.
 
