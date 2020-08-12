@@ -1,21 +1,24 @@
-_FIXME: This page is not yet updated for NCrystal release v2.0.0 (see [[Announcement-Release2.0.0]] for details!!) and also does not mention the LCBragg model for layered crystals like pyrolythic graphite_
 
-## Bragg diffraction 
+The physics modelled by NCrystal will depend on both the input file and the values of optional parameters in a given configuration string (more about configuration strings [[here|Using-NCrystal]]).
 
-NCrystal treats the valid Bragg diffractions on each reflection planes explicitly. The [SCBragg](https://github.com/mctools/ncrystal/blob/master/ncrystal_core/include/NCrystal/NCSCBragg.hh) component simulates the Bragg diffraction process in mosaic single crystals, of which the crystallite orientations and the d-spacing deviations can be described by Gaussians. This component is formulated to be valid even in the extreme case where the mosaicity is much larger than the take-off angle, so it is capable of simulating back-scattering geometries. It has been thoroughly tested against the solution of the Darwin equation [1]. The [PCBragg](https://github.com/mctools/ncrystal/blob/master/ncrystal_core/include/NCrystal/NCPCBragg.hh) component can be used to simulate ideal poly-crystals or loosely packed powders, where the crystallite distribution is isotropic.
+## Coherent elastic scattering : Bragg diffraction
 
-## Inelastic scattering 
+NCrystal treats the valid Bragg diffractions on each reflection plane in a crystalline sample explicitly.
 
-The [SimpleBkgd](https://github.com/mctools/ncrystal/blob/master/ncrystal_core/include/NCrystal/NCSimpleBkgd.hh) component calculates the sum of the total inelastic and the incoherent elastic cross sections. The employed theoretical approximations include harmonic approximation [2], incoherent approximation [3] and Debye approximation [4]. The parameters for the inelastic scattering cross section in a lattice are effectively reduced to the Debye temperature and material temperature. Based on this component, a methodology has been developed to extrapolate the total scattering cross section from solely the experimental atomic mean square displacements at a finite temperature. The sensitivity of this methodology to the experimental and numerical uncertainties has not been systematically studied. However, this methodology shows very promising performance (see [[Data library|Data-library]]). Implied by the employed incoherent approximation and Debye approximation, the small structures in the scattered energy and momentum distributions can not be reproduced by this component. To simplify its numerical implementation, the scattered angle is always sampled isotropically and an option is available to choose either not to change the scattered neutron energy at all, or instead to sample it from a temperature dependent Maxwellian (the default).
+First, at material initialisation time, NCrystal calculates the list of relevant reflection planes (a.k.a. _hkl_-planes) and their associated structure factors (when using [[NCMAT-files]] as input, other input sources might use pre-calculated lists of _hkl_-planes). The structure factor calculations are based on isotropic atomic displacements, with Debye-Waller factors (i.e. mean-squared-displacement values) derived from Debye temperatures.
 
-## The next major release
+Depending on configuration, the material is then modelled either as a powder, a single crystal with ideal Gaussian mosaicity, or a layered single crystal also with Gaussian mosaicities (for e.g. pyrolythic graphite). Care is taken to implement everything in a mathematically consistent manner, so effects like back-scattering or rocking curve asymmetries in the case of high mosaicities _are_ included, and likewise the total scattering cross sections do not miss any contribution at short wavelengths.
 
-The physics in the next major release of NCrystal focus on the detailed treatment for the inelastic scattering and the lifting of a few approximations. The scattering is expected to be sampled directly from the scattering kernels generated either computationally or experimentally, which will not only improve the description of cross-sections, but also introduce proper scattering angles and energy transfer for inelastic components.
+## Incoherent elastic scattering
 
-### NCrystal supported file formats
-In addition to the native .ncmat format, NCrystal currently supports the .nxs, .lau and .laz formats via an optional component.
+As of NCrystal v2.0.0, the cross-sections and angular dependencies of incoherent elastic scatterings are modelled in a consistent manner using the same Debye-Waller factor model as the one used for Bragg diffraction. Specifically, the incoherent elastic scattering is based on eq. 23 of [the NCrystal paper](https://doi.org/10.1016/j.cpc.2019.07.015).
 
-[1] V.F. Sears, Acta Cryst., A53, 35-45, 1997. <br />
-[2] A. Maradudin and A. Fein, Phys. Rev., vol. 128, 2589–2608, 1962. <br />
-[3] A. Sjölander, Ark. Fys., vol. 14, 315–371, 1958. <br />
-[4] V.F. Sears, Acta Cryst., A47, 441-446, 1991. <br />
+## Inelastic scattering
+
+As of NCrystal v2.0.0, inelastic scattering in NCrystal is implemented via _scattering kernels_ in the context of the incoherent approximation [3]. Such scattering kernels can be either provided directly in the .ncmat files (typically converted from preexiting kernels in e.g. ENDF format), or the .ncmat files might instead just contain smaller 1D phonon Density Of States (DOS) curves in which case NCrystal will expand them to full-blown scattering kernels at initialisation time (the cost of this is typically just a few milliseconds). Finally, in the absence of any relevant input data, NCrystal will fall-back to using a Debye Model phonon DOS curve, which is then also expanded to a full-blown scattering kernel at runtime.
+
+For more details and plots, refer to the [[Announcement-Release2.0.0]] page.
+
+## Absorption
+
+NCrystal is mostly concerned with scattering of thermal neutrons, but for usage in e.g. McStas where it is not possible to provide just parts of the cross section, simple absorption cross sections are also available. This is implemented in terms of a _1/v_ model, which is fortunately rather accurate at thermal neutron energies.

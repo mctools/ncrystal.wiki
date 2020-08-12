@@ -29,11 +29,7 @@ investigate a setup interactively with Python
 
 # Setting up
 
-Assuming you (or someone else) have already [[installed NCrystal|Get-NCrystal]], you should source the `setup.sh` script found among
-the installed files in order to use it (you might put a line like
-`. /somewhere/myncrystal/setup.sh` in your `.bashrc` file to have this done
-always. You can then run the following command in order to verify the validity
-of your installation:
+Assuming you (or someone else) have already [[installed NCrystal|Get-NCrystal]], you should source the `setup.sh` script found among the installed files in order to use it (you might put a line like `. /somewhere/myncrystal/setup.sh` in your `.bashrc` file to have this done always. You can then run the following command in order to verify the validity of your installation:
 
  ```ncrystal_inspectfile --test```
 
@@ -49,28 +45,11 @@ An NCrystal configuration string specifying a given crystalline material, usuall
 "<DataFileName>;opt1=val1;opt2=val2;...;optn=valn"
 ```
 
-First and foremost one must provide the name of a crystallographic data-file in
-a supported format (always .ncmat, optionally also .nxs, .laz or .lau), which
-contains basic crystalline information about the crystal structure - either as
-basic unit cell parameters (lattice dimensions and angles, contained atoms,
-etc.) or possibly more extensive derived data structures (like HKL lists with
-precalculated structure factors or even 2D scattering kernels for, etc.). After
-that comes a list of options pertaining to the particular configuration in which
-the crystal structure is to be used. This could for instance be the material
-temperature, packing factor (for polycrystalline powders), orientation and
-mosaicity (for single crystals).
+First and foremost one must provide the name of a crystallographic data-file in a supported format (always .ncmat, optionally also .nxs, .laz or .lau), which contains basic crystalline information about the crystal structure - either as basic unit cell parameters (lattice dimensions and angles, contained atoms, etc.) or possibly more extensive derived data structures (like HKL lists with precalculated structure factors or even 2D scattering kernels for, etc.). After that comes a list of options pertaining to the particular configuration in which the crystal structure is to be used. This could for instance be the material temperature, packing factor (for polycrystalline powders), orientation and mosaicity (for single crystals).
 
-To pick a data file, most users will probably want to start by visiting the
-NCrystal [[data library|Data-library]], which contains a large number of data
-files written and validated by the NCrystal developers, and includes plots and
-printouts of relevant information, validation against experimental data,
-etc. Once a file has been chosen, it can either be downloaded, or (given that
-the file might already be included with your NCrystal installation), just its
-name noted.
+To pick a data file, most users will probably want to start by visiting the NCrystal [[data library|Data-library]], which contains a large number of data files written and validated by the NCrystal developers, and includes plots and printouts of relevant information, validation against experimental data, etc. Once a file has been chosen, it can either be downloaded, or (given that the file might already be included with your NCrystal installation), just its name noted.
 
-(NB: It is of course also possible for advanced users to set up materials in C++
-using a traditional Object-Oriented interface, but that is beyond the scope of
-this short introduction).
+(NB: It is of course also possible for advanced users to set up materials in C++ using a traditional Object-Oriented interface, but that is beyond the scope of this short introduction).
 
 ## Examples of configuration strings
 
@@ -101,6 +80,8 @@ Here are some examples of configuration strings and their results:
     With a slight theoretical cost of realism, the `bragg` parameter set to `0` or `false` can be used to easily and efficiently simulate single crystalline beam filters, by simply assuming that the crystal is oriented so that the incoming neutrons never fulfil the Bragg condition for any planes - or by assuming the crystal is "perfect" in the sense of it having 0 mosaicity, which amounts to the same result. The result is a material in which only the non-Bragg (i.e. inelastic or incoherent) components of the cross-section play a role.
 
 ## Full list of available parameters
-For now, the full list of available parameters and their meaning is documented
-with comments in the C++ header file [NCMatCfg.hh](https://github.com/mctools/ncrystal/blob/master/ncrystal_core/include/NCrystal/NCMatCfg.hh), to which users are
-referred for more information.
+
+The [NCrystal paper](https://doi.org/10.1016/j.cpc.2019.07.015 (released with NCrystal v1.0.0) describes the configuration strings in details, but a few variables were introduced/changed in connection with the NCrystal v2.0.0 release, as discussed briefly on [[Announcement-Release2.0.0]].
+
+The reference documentation, with a full list of available parameters and their meaning, is for now embedded in comments in the C++ header file [NCMatCfg.hh](https://github.com/mctools/ncrystal/blob/master/ncrystal_core/include/NCrystal/NCMatCfg.hh), to which users are referred for more information.
+
