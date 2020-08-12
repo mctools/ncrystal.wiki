@@ -1,6 +1,4 @@
 
-*WARNING THIS PAGE CONCERNS NCrystal v2.0.0 AND IS PRELIMINARY*
-
 # NCrystal v2.0.0 : Inelastic physics gets some love!
 
 After several years of investigations and prototyping, followed by almost a year of intense full time work on the actual implementation and fine-tuning of algorithms and interfaces, the NCrystal developers are very proud and excited to finally being able to present the NCrystal v2.0.0 release!
