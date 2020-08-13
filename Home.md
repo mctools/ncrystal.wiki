@@ -8,7 +8,7 @@ NCrystal comes with a set of validated data files, including many materials impo
 
 Supporting compilation with C++11 or later standards, the code has no third-party dependencies and is available under a highly liberal open source license (Apache 2.0).<sup>[1](#footnote1)</sup> It was developed in close collaboration by Xiao Xiao Cai (formerly [DTU](http://www.dtu.dk/) and [ESS](https://www.europeanspallationsource.se/), now [CSNS](http://english.ihep.cas.cn/csns/)) and Thomas Kittelmann ([ESS](https://www.europeanspallationsource.se/)) and was supported in part by the European Union’s Horizon 2020 research and innovation programme under grant agreement No 676548 (the BrightnESS project).
 
-More details about the NCrystal library and framework can be found in the detailed publication:
+More details about the NCrystal library and framework can be found in the detailed publication (for citing details, see the [[About]] page)
 
  * X.-X. Cai and T. Kittelmann, NCrystal: A library for thermal neutron transport, Computer Physics Communications 246 (2020) 106851, https://doi.org/10.1016/j.cpc.2019.07.015
 

@@ -3,9 +3,13 @@ NCrystal is developed and maintained in close collaboration by Xiao Xiao Cai (fo
 
 Supporting compilation with all C++ standards, the code has no third-party dependencies and is available under a highly liberal open source license ([Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0 )).<sup>[1](#footnote1)</sup>
 
-A substantial effort went into developing NCrystal. If you use it for your work, we would appreciate it if you would use the following reference in your work (note, this reference will change slightly once the final publication details are available during the fall of 2019):
+A substantial effort went into developing NCrystal. If you use it for your work, we would appreciate it if you would use the following reference in your work:
 
-X.-X. Cai and T. Kittelmann, NCrystal: A library for thermal neutron transport, Computer Physics Communications 246 (2020) 106851, https://doi.org/10.1016/j.cpc.2019.07.015
+ * X.-X. Cai and T. Kittelmann, NCrystal: A library for thermal neutron transport, Computer Physics Communications 246 (2020) 106851, https://doi.org/10.1016/j.cpc.2019.07.015
+
+For work benefitting from our inelastic physics, we furthermore request that you additionally also use the following reference in your work: +
+
+ * X.-X. Cai, T. Kittelmann, et. al., "Rejection-based sampling of inelastic neutron scattering", Journal of Computational Physics 380 (2019) 400-407, https://doi.org/10.1016/j.jcp.2018.11.043
 
 This work was supported in part by the European Union’s Horizon 2020 research and innovation programme under grant agreement No 676548 (the BrightnESS project).
 
