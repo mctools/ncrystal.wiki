@@ -17,6 +17,7 @@ The actual changes to NCrystal took place in ~500 commits touching many hundreds
    * [Updates to materials data library and the NCMAT Format](#updates-to-materials-data-library-and-the-ncmat-format)
    * [Updates to material configuration strings](#updates-to-material-configuration-strings)
    * [Outlook](#outlook)
+   * [Citing and acknowledging NCrystal](#citing-and-acknowledging-ncrystal)
    * [References](#references)
 
 # The foundation: Scattering kernels
