@@ -12,6 +12,6 @@ More details about the NCrystal library and framework can be found in the detail
 
  * X.-X. Cai and T. Kittelmann, NCrystal: A library for thermal neutron transport, Computer Physics Communications 246 (2020) 106851, https://doi.org/10.1016/j.cpc.2019.07.015
 
-Note that the publication above concerns NCrystal v1.0.0. The NCrystal v2.0.0 release brought changes to inelastic physics and configuration strings, which are discussed on the [[Announcement-Release2.0.0]] page.
+Note that the publication above concerns NCrystal v1.0.0. The NCrystal v2.0.0 release brought changes to inelastic physics and configuration strings, which are discussed on the [[Announcement-Release2.0.0]] page. After that, NCrystal v2.1.0 brought additional features including flexible atomic definitions, discussed on the [[Announcement-Release2.1.0]] page.
 
 <a name="footnote1" href="#footnote1">[1]</a>: *For details refer to the files [NOTICE](https://github.com/mctools/ncrystal/blob/master/NOTICE) and [LICENSE](https://github.com/mctools/ncrystal/blob/master/LICENSE).*
