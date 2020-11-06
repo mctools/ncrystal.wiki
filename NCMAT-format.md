@@ -434,7 +434,7 @@ into the internal material Info objects, but the core NCrystal code will
 otherwise ignore them. This is primarily intended as a way to facilitate the
 development of new experimental physics models which might need additional
 data. Of course, if a such an experimental model matures (and is deemed to be of
-interest to a wider community), and makes it way into the core NCrystal code,
+interest to a wider community), and makes its way into the core NCrystal code,
 the NCMAT format should evolve further in order to include proper well defined
 sections for the new data.
 
@@ -442,7 +442,7 @@ sections for the new data.
 
 In addition to specifying atoms via their element names (H, He, Li, ...) in
 @DYNINFO, @DEBYETEMPERATURE, and @ATOMPOSITIONS sections, it is now also
-possible to specify atoms as specific isotopes by prefixing the nucleon number
+possible to specify atoms as specific isotopes by postfixing the nucleon number
 to the element name (H1, H2, He3, Li6, Gd157, ...). Two special aliases are
 provided: The name D is shorthand for H2 and T is shorthand for H3. This is not
 only handy, it also provides backwards compatibility with NCMAT content
@@ -502,7 +502,7 @@ encountered.
 In addition to specifying physics constants associated with elements and
 isotopes, the @ATOMDB section also allows the definition of mixtures of elements
 and isotopes. This allows both flexible isotopic compositions, but can also be
-used to model impurities where for instance a contaminant replace a primary
+used to model impurities where for instance a contaminant replaces a primary
 element on certain positions in a crystal lattice. Here is an example which
 specifies a particular enrichment of boron (95% B10):
 
@@ -513,7 +513,7 @@ specifies a particular enrichment of boron (95% B10):
 
 Obviously, the specified fractions must add up to 1. Next is an example which
 introduces trace amounts of chromium into the positions otherwise occupied by
-aluminium atoms (assuming the other sections of the NCMAT file defines a crystal
+aluminium atoms (assuming the other sections of the NCMAT file define a crystal
 involving aluminium atoms):
 
 ```
