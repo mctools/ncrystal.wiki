@@ -3,6 +3,8 @@
 
 The NCrystal developers are happy to announce the NCrystal v2.1.0 release. In addition to a slew of minor fixes and adjustments (see the [CHANGELOG](https://github.com/mctools/ncrystal/blob/master/CHANGELOG) for details), it brings a few new major features. Firstly, flexible atomic definitions can make your *materials* "dirty" (impure or enriched). Secondly, new developers can get their *hands* dirty with new examples and features. Finally, NCMAT data no longer needs to reside in actual physical files.
 
+*Note that the patch release NCrystal v2.1.1 is essentially identical to NCrystal v2.1.0 discussed here (the only difference is a small bugfix for a potential compilation issue).*
+
 ## Flexible atomic definitions
 
 First and foremost, NCrystal v2.1.0 introduces a high level of flexiblity in the definitions of the atoms in a material. Previously, only natural elements could be specified in NCMAT data, and the related physical constants (masses and neutron scattering lengths) were hard-coded inside NCrystal in an internal database.  This internal database has now been expanded to include data for 261 specific isotopes, in addition to 88 natural elements, and if desired these can freely be used for custom compositions using the new `@ATOMDB` section of NCMAT data (cf. [[NCMAT-format]]). For instance, here is how to enrich boron to 95% boron-10 content:
