@@ -14,7 +14,7 @@ export NCRYSTAL_PLUGIN_LIST="/path/to/somewhere/libNCPlugin_myplugin.so:$NCRYSTA
 
 ## Static (builtin) plugins
 
-Plugins can also be compiled directly into a given NCrystal installation. This is technically done by using the CMake configuration variable `-DBUILTIN_PLUGIN_LIST="<pluginlist>"`, where `<pluginlist> is a *semicolon* (`;`) separated list of plugin locations. Each plugin location can be either:
+Plugins can also be compiled directly into a given NCrystal installation. This is technically done by using the CMake configuration variable `-DBUILTIN_PLUGIN_LIST="<pluginlist>"`, where `<pluginlist>` is a *semicolon* (`;`) separated list of plugin locations. Each plugin location can be either:
 
 1. Local filesystem path to the root of a plugin repository (e.g. cloned from github, or perhaps downloaded as a tar-ball and unpacked).
 2. A git repository URL, optionally followed by `::<gitref>` where `<gitref>` is a git branch name, commit hash or tag (will default to `main` if not specified).
