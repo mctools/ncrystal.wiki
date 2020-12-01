@@ -39,4 +39,4 @@ cmake <other options here> -DBUILTIN_PLUGIN_LIST="jchadwick:CoolStuff::develop;/
 
 At the time of writing (Dec. 2020), there are no plugins available yet, which is of course not surprising since the plugin support is only introduced now :-)
 
-But it is the hope that people will be interested in developing plugins, and do so according to the official recommendations. If so, plugins should show up as forks of the ncplugin-template repo, which can be [browsed here](https://github.com/mctools/ncplugin-template/network/members).
+But it is the hope that people will be interested in developing plugins, and do so according to the official recommendations. If so, plugins should show up as forks of the ncplugin-template repo. The list of such forks can be [browsed here](https://github.com/mctools/ncplugin-template/network/members).
