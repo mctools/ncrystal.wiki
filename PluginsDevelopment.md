@@ -17,7 +17,7 @@ Once you picked a good name, you can go ahead and fork the [ncplugin-template](h
 The first thing you should do *immediately* after forking (and cloning) the plugin template is that you should edit two files in the repo: `ncplugin_name.txt` and `README.md`. The `ncplugin_name.txt` should contain your chosen plugin name, and the contents of the `README.md` file should be completely replaced with text like the following (of course replace `CohInelasESS` with the name of your plugin and feel free to already from the beginning add a bit more info than the minimum below about what the plugin will provide):
 
 ```markdown
-# The CohInelasESS plugin for  NCrystal
+# The CohInelasESS plugin for NCrystal
 
 This repository contains code for the NCrystal plugin named `CohInelasESS`.
 
@@ -25,6 +25,8 @@ It is currently under development and not ready for general usage.
 ```
 
 You should immediately go ahead and commit and push the changes you made to `ncplugin_name.txt` and `README.md` to your repo, because until you do so the repo contents will be a bit confusing to everyone else. Later, when your plugin has actually seen real development, you should go back and edit the `README.md` file again, removing the `It is currently under development...` text, and instead adding a small presentation of what the plugin provides, the current state of the plugin development, and any other relevant information.
+
+Next, you should change the description of the repo at GitHub (otherwise it will keep describing itself as an example repo). So navigate to your repo at GitHub and click the small settings ("gear") icon next to where it says "About" on the right side of the main page, and fill in something more appropriate such as "Repository containing the CohInelasESS plugin for NCrystal".
 
 A final important thing to do at this initial stage is to verify whether or not the license described in the `LICENSE` file, namely the Apache 2.0 license, is indeed the license under which your plugin code is intended to be distributed. If at all possible, we **strongly** recommend that your stick with this license, because then it will be straight-forward to integrate all or some of your code into the core NCrystal repository at any point in the future. A good reason for wanting to change the license could for instance be that the plugin is planned to be developed using code copied from existing projects under different license terms. If that is the case, make sure you update the `LICENSE` file in your repository accordingly (usually you can of course still keep any newly written code under the Apache 2.0 license, just make sure it is clear which files are under a separate license).
 
