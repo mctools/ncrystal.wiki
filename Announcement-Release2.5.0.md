@@ -83,7 +83,7 @@ auto info4 = NCrystal::createInfo("Al_sg225.ncmat");//Check all sources in order
 auto info5 = NCrystal::createInfo("/some/where/Al_sg225.ncmat");//Only consider a file at that absolute path
 ```
 
-Fine-tuning data sources are also possible. The full range of options is listed in [NCDataSources.hh](../blob/v2.5.0/ncrystal_core/include/NCrystal/NCDataSources.hh) for C++, ncrystal.h for C, or by the command "help(NCrystal)" in Python. Here are some examples from Python (assuming NCrystal has been imported with `import NCrystal as NC`):
+Fine-tuning data sources are also possible. The full range of options is listed in [NCDataSources.hh](../blob/v2.5.0/ncrystal_core/include/NCrystal/NCDataSources.hh) for C++, [ncrystal.h](../blob/v2.5.0/ncrystal_core/include/NCrystal/ncrystal.h) for C, or by the command "help(NCrystal)" in Python. Here are some examples from Python (assuming NCrystal has been imported with `import NCrystal as NC`):
 
 1. Add extra custom directory in the search path:
 ```Python
