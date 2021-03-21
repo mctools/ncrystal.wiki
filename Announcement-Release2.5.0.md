@@ -17,7 +17,7 @@ Table of Contents
 >      * [General multi-thread safety](#general-multi-thread-safety)
 >   * [Data source handling](#data-source-handling)
 >      * [What was wrong previously](#what-was-wrong-previously)
->      * [How is it solved: TextData objects and factory infrastructure](#how-is-it-solved-textdata-objects-and-factory-infrastructure)
+>      * [How is it now solved: TextData objects and factory infrastructure](#how-is-it-now-solved-textdata-objects-and-factory-infrastructure)
 >      * [New feature: Flexible data source control.](#new-feature-flexible-data-source-control)
 >      * [New feature: Anonymous data handling.](#new-feature-anonymous-data-handling)
 >      * [New feature: in-memory load of all supported formats.](#new-feature-in-memory-load-of-all-supported-formats)
