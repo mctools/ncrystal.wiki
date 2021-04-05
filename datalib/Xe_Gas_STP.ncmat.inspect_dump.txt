@@ -6,6 +6,9 @@ NumberDensity : 2.6868e-05 atoms/Aa3
 Composition:
                   100% Xe
 ---------------------------------------------------------
+Atom data:
+   Xe = Xe(cohSL=4.92fm cohXS=3.04187barn incXS=1.16133barn absXS=23.9barn mass=131.293u Z=54)
+---------------------------------------------------------
 Temperature : 293.15 kelvin
 ---------------------------------------------------------
 Dynamic info for Xe (100%):
@@ -13,5 +16,5 @@ Dynamic info for Xe (100%):
 ---------------------------------------------------------
 Neutron cross-sections:
    Absorption at 2200m/s : 23.9 barn
-   Free scattering       : 2.72213 barn
+   Free scattering       : 4.13935 barn
 ---------------------------------------------------------

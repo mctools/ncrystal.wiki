@@ -6,6 +6,9 @@ NumberDensity : 2.68679e-05 atoms/Aa3
 Composition:
                   100% He
 ---------------------------------------------------------
+Atom data:
+   He = He(cohSL=3.26548fm cohXS=1.34barn incXS=0barn absXS=0.00747barn mass=4.0026u Z=2)
+---------------------------------------------------------
 Temperature : 293.15 kelvin
 ---------------------------------------------------------
 Dynamic info for He (100%):
@@ -13,5 +16,5 @@ Dynamic info for He (100%):
 ---------------------------------------------------------
 Neutron cross-sections:
    Absorption at 2200m/s : 0.00747 barn
-   Free scattering       : 0.851991 barn
+   Free scattering       : 0.854857 barn
 ---------------------------------------------------------
