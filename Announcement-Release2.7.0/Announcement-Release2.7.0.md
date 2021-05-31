@@ -16,7 +16,7 @@ Table of Contents
    * [Tool for easy creation of NCMAT files for hydrogen-rich amorphous materials.](#tool-for-easy-creation-of-ncmat-files-for-hydrogen-rich-amorphous-materials)
    * [The 16 new amorphous materials](#the-16-new-amorphous-materials)
 * [Crystalline materials](#crystalline-materials)
-* [New tools for creation and verification of NCMAT files for crystalline materials](#new-tools-for-creation-and-verification-of-ncmat-files-for-crystalline-materials)
+   * [New tools for creation and verification of NCMAT files for crystalline materials](#new-tools-for-creation-and-verification-of-ncmat-files-for-crystalline-materials)
    * [Speedup](#speedup)
    * [The 64 new crystalline materials](#the-64-new-crystalline-materials)
 
@@ -26,7 +26,7 @@ Table of Contents
 
 NCrystal now support amorphous solid materials, which can be defined in the new "NCMAT v5" version of the NCMAT format, as described in detail on the [NCMAT-format](NCMAT-format) wiki page. In practice such amorphous materials will have dynamics specified via phonon VDOS curves (preferably) or Debye temperatures, and will get inelastic scattering via expansion to full scattering kernels and modelled under the incoherent approximation - just as is presently the case for crystalline materials. Additionally, Debye-Waller factors will be estimated based on the dynamics, and used to model elastic scattering. Again, coherent-elastic scattering is approximated via the incoherent-approximation, and although this approach is also used in long established applications like MCNP, PHITS and OpenMC, it is in principle not ideal for materials which are dominated by coherent scattering cross sections. A future NCrystal release might therefore revisit improved models for coherent-elastic scattering in amorphous materials. Materials dominated by incoherent scattering are of course not as impacted by this, and in particular hydrogen-rich materials should be very well modelled already. As an example, here is the total cross section curve of the new polyethylene material:
 
-<img align="center" width="50%" src="Announcement-Release2.7.0/Announcement-Release2.7.0_pe.png" title="Polyethylene added in v2.7.0"/>
+<img align="center" width="70%" src="Announcement-Release2.7.0/Announcement-Release2.7.0_pe.png" title="Polyethylene added in v2.7.0"/>
 
 ### Tool for easy creation of NCMAT files for hydrogen-rich amorphous materials.
 
@@ -38,19 +38,19 @@ Based on the material's density, (empirical) chemical formula, and the specifica
 
 With this script, all it takes to add a new hydrogen-rich material is to track down it's chemical formula, break down the hydrogen bonds, and supply the material density:
 
-<img align="center" width="50%" src="Announcement-Release2.7.0/Announcement-Release2.7.0_hfg2ncmat.png"
+<img align="center" width="70%" src="Announcement-Release2.7.0/Announcement-Release2.7.0_hfg2ncmat.png"
 title="Creating polystyrene material as NCMAT file with ncrystal_hfg2ncmat"/>
 
 ### The 16 new amorphous materials
 
 Of the 16 new amorphous materials, 14 are created with `ncrystal_hfg2ncmat` (the odd ones out are polyethylene and acrylic glass for which we had dedicated models available):
 
-<img align="center" width="50%" src="Announcement-Release2.7.0/Announcement-Release2.7.0_16newamorphousmaterials.png"
+<img align="center" width="70%" src="Announcement-Release2.7.0/Announcement-Release2.7.0_16newamorphousmaterials.png"
 title="The 16 new amorphous materials added in v2.7.0"/>
 
 ## Crystalline materials
 
-## New tools for creation and verification of NCMAT files for crystalline materials
+### New tools for creation and verification of NCMAT files for crystalline materials
 
 A command-line tool, `ncrystal_verifyatompos`, was added which can be used to verify that the list of @ATOMPOSITIONS in an crystalline NCMAT file is consistent with the symmetries implied by the indicated @SPACEGROUP number and deduce Wyckoff positions. Internally the script uses the [Atomic Simulation Environment (ASE)](https://wiki.fysik.dtu.dk/ase/) Python module to handle the symmetries.
 
