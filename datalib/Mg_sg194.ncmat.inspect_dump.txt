@@ -1,4 +1,6 @@
 ---------------------------------------------------------
+State of matter: Solid (crystalline)
+---------------------------------------------------------
 Space group number      : 194
 Lattice spacings   [Aa] : 3.20927 3.20927 5.21033
 Lattice angles    [deg] : 90 90 120

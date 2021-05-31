@@ -1,4 +1,6 @@
 ---------------------------------------------------------
+State of matter: Solid (crystalline)
+---------------------------------------------------------
 Space group number      : 141
 Lattice spacings   [Aa] : 5.8197 5.8197 3.17488
 Lattice angles    [deg] : 90 90 90

@@ -1,0 +1,32 @@
+---------------------------------------------------------
+Density : 1.10526 g/cm3
+---------------------------------------------------------
+NumberDensity : 0.0997033 atoms/Aa3
+---------------------------------------------------------
+Composition:
+              66.6667% D
+              33.3333% O
+---------------------------------------------------------
+Atom data:
+   D = H2(cohSL=6.671fm cohXS=5.59232barn incXS=2.05barn absXS=0.000519barn mass=2.0141u Z=1 A=2)
+   O = O(cohSL=5.803fm cohXS=4.2317barn incXS=0.0008barn absXS=0.00019barn mass=15.9993u Z=8)
+---------------------------------------------------------
+Temperature : 293.6 kelvin
+---------------------------------------------------------
+Dynamic info for D (66.6667%):
+   type: S(alpha,beta)
+   egrid: 0 -> 0 (3 points)
+   alpha-grid   : 2.0367e-06 -> 3140.71 (396 points)
+   beta-grid    : -396.092 -> 396.092 (791 points)
+   S(alpha,beta): 313236 points, S_max = 845300
+Dynamic info for O (33.3333%):
+   type: S(alpha,beta)
+   egrid: 0 -> 0 (3 points)
+   alpha-grid   : 1.0109e-06 -> 1558.86 (396 points)
+   beta-grid    : -396.092 -> 396.092 (791 points)
+   S(alpha,beta): 313236 points, S_max = 25811.7
+---------------------------------------------------------
+Neutron cross-sections:
+   Absorption at 2200m/s : 0.000409333 barn
+   Free scattering       : 3.51043 barn
+---------------------------------------------------------

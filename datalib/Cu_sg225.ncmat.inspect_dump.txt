@@ -1,4 +1,6 @@
 ---------------------------------------------------------
+State of matter: Solid (crystalline)
+---------------------------------------------------------
 Space group number      : 225
 Lattice spacings   [Aa] : 3.61496 3.61496 3.61496
 Lattice angles    [deg] : 90 90 90
