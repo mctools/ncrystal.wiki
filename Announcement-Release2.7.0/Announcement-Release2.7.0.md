@@ -59,7 +59,7 @@ Another new command-line tool, `ncrystal_onlinedb2ncmat`, allows direct creation
 
 ### Initialisation speedup
 
-As NCrystal initialises lists of HKL reflection planes on the fly based on the provided crystal structure, it is important that this initialisation code is very fast. The NCrystal v2.7.0 release managed to make this already optimised code 200% faster (i.e. a factor of 3 speedup)! This speedup was mostly achieved by using our own custom sin+cos implementations, which are much faster than the standard ones, but with no impact on precision! As a result, the heuristics picking a default dcutoff value were updated so that structures with more than 40 atoms per unit cell now defaults to `dcutoff=0.2` (angstrom), as opposed to `dcutoff=0.25` before (the default value for other materials remain `dcutoff=0.1`).
+As NCrystal initialises lists of HKL reflection planes on the fly based on the provided crystal structure, it is important that this initialisation code is very fast. The NCrystal v2.7.0 release manages to make this already optimised code 200% faster (i.e. a factor of 3 speedup)! This speedup is mostly achieved by using our own custom implementations of trigonometric cosine and sine functions, which are much faster than the standard ones, with no impact on precision! As a result, the heuristics picking a default dcutoff value were updated so that structures with more than 40 atoms per unit cell now defaults to `dcutoff=0.2` (angstrom), as opposed to `dcutoff=0.25` before (the default value for other materials remain `dcutoff=0.1`).
 
 ### The 64 new crystalline materials
 
