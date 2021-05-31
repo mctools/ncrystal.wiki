@@ -1,12 +1,12 @@
 # NCrystal v2.7.0 : Massive increase of material database (both amorphous and crystalline).
 
-With 80 new NCMAT files, the NCrystal v2.7.0 release brings the largest increase yet to the NCrystal data library, bringing it to a whooping total of 131 materials files! 64 of the 80 new files are  crystalline materials. The other 16 new materials are *amorphous* solids, which is a new material type supported with this new release.
+With 80 new NCMAT files, the NCrystal v2.7.0 release brings the largest increase yet to the NCrystal data library, bringing it to a whooping total of 131 materials! 64 of the 80 new files are  crystalline materials. The other 16 new materials are *amorphous* solids, which is a new material type supported with this new release.
 
 In addition to the new materials provided, several new command-line utilities for NCMAT file creation and validation are added, a few bugs fixed, and HKL-list initialisation speed was increased dramatically.
 
 The changes are discussed below. For a detailed list of changes, refer to the [CHANGELOG](https://github.com/mctools/ncrystal/blob/v2.7.0/CHANGELOG), and to view plots and other details concerning the 131 files in the data library, visit the [data library](Data-library) wiki page.
 
-In connection with this release, a special thanks goes to Kemal Ramic and Jose Ignacio Marguez Damian from the ESS Spallation Group, whose dedicated efforts has been crucial in the creation and validation of the new crystalline materials.
+In connection with this release, a special thanks goes to Kemal Ramic and Jose Ignacio Marguez Damian from the ESS Spallation Group, whose dedicated efforts has been crucial in the creation and validation of the new materials.
 
 Table of Contents
 =================
@@ -17,7 +17,7 @@ Table of Contents
    * [The 16 new amorphous materials](#the-16-new-amorphous-materials)
 * [Crystalline materials](#crystalline-materials)
    * [New tools for creation and verification of NCMAT files for crystalline materials](#new-tools-for-creation-and-verification-of-ncmat-files-for-crystalline-materials)
-   * [Speedup](#speedup)
+   * [Initialisation speedup](#initialisation-speedup)
    * [The 64 new crystalline materials](#the-64-new-crystalline-materials)
 
 ## Amorphous materials
@@ -34,7 +34,7 @@ A new command-line utility, `ncrystal_hfg2ncmat` is added, which can be used to 
 
 Based on the material's density, (empirical) chemical formula, and the specification of hydrogen bindings in terms of standard functional groups, an NCMAT file is generated. In this NCMAT file, non-hydrogen atoms are treated with a simplistic model (idealised Debye model of phonon vibrations, defaulting to a Debye temperature of 400K for all atoms), and the hydrogen atoms are treated with a proper phonon density of state (VDOS) curve, which is constructed based on the provided binding specifications. This is done using an idea (and VDOS curves from) the following recent publication:
 
-> "Thermal neutron cross sections of amino acids from average contributions of functional groups", G. Romanelli, et. al., J. Phys.: Condens. Matter, (2021). doi:10.1088/1361-648X/abfc13
+> ["Thermal neutron cross sections of amino acids from average contributions of functional groups", G. Romanelli, et. al., J. Phys.: Condens. Matter, (2021). doi:10.1088/1361-648X/abfc13](https://doi.org/10.1088/1361-648X/abfc13)
 
 With this script, all it takes to add a new hydrogen-rich material is to track down it's chemical formula, break down the hydrogen bonds, and supply the material density:
 
@@ -54,9 +54,10 @@ title="The 16 new amorphous materials added in v2.7.0"/>
 
 A command-line tool, `ncrystal_verifyatompos`, was added which can be used to verify that the list of @ATOMPOSITIONS in an crystalline NCMAT file is consistent with the symmetries implied by the indicated @SPACEGROUP number and deduce Wyckoff positions. Internally the script uses the [Atomic Simulation Environment (ASE)](https://wiki.fysik.dtu.dk/ase/) Python module to handle the symmetries.
 
-Another new command-line tool, `ncrystal_onlinedb2ncmat`, allows direct creation of NCMAT files for materials with crystal structure taken from online databases ([materialprojects.org](https://www.materialsproject.org/) or the [Crystallography Open Database](https://www.crystallography.net/cod/)). As the material dynamics are not typically part of such databases, the script will by produce NCMAT files in which dynamics are modelled via dummy Debye temperature values (which can of course be edited post-factum). But for convenience, the the script also has options for copying material dynamics from existing NCMAT files. Finally, the script can also be used to verify that NCMAT files containing comments containing specific links to entries in these databases, actually contain those structure (by overlaying Bragg cross section curves). Internally the script uses the [Python Materials Genomics (pymatgen)](https://pymatgen.org/) Python module to access the online databases.
+Another new command-line tool, `ncrystal_onlinedb2ncmat`, allows direct creation of NCMAT files for materials with crystal structure taken from online databases ([materialprojects.org](https://www.materialsproject.org/) or the [Crystallography Open Database](https://www.crystallography.net/cod/)). As the material dynamics are not typically part of such databases, the script will produce NCMAT files in which dynamics are modelled via dummy Debye temperature values (which can of course be edited post-factum). But for convenience, the script also has options for copying material dynamics from existing NCMAT files. Finally, the script can also be used to verify that NCMAT files containing comments containing specific links to entries in these databases, actually contain those structure (by overlaying Bragg cross section curves). Accordingly, the [data library](Data-library) page now contains validation plots showing the result of substituting the crystal structure with the one obtained from online DBs, which serves as another useful verification of the crystal structures. Internally the `ncrystal_onlinedb2ncmat` script uses the [Python Materials Genomics (pymatgen)](https://pymatgen.org/) Python module to access the online databases.
 
-### Speedup
+
+### Initialisation speedup
 
 As NCrystal initialises lists of HKL reflection planes on the fly based on the provided crystal structure, it is important that this initialisation code is very fast. The NCrystal v2.7.0 release managed to make this already optimised code 200% faster (i.e. a factor of 3 speedup)! This speedup was mostly achieved by using our own custom sin+cos implementations, which are much faster than the standard ones, but with no impact on precision! As a result, the heuristics picking a default dcutoff value were updated so that structures with more than 40 atoms per unit cell now defaults to `dcutoff=0.2` (angstrom), as opposed to `dcutoff=0.25` before (the default value for other materials remain `dcutoff=0.1`).
 
