@@ -3,6 +3,10 @@ _This page last updated with NCrystal release v2.6.0. (the historical NCrystal-v
 
 *NB: Please also check [here](https://github.com/mctools/ncrystal/tree/master/data) for the actual version-controlled data files.*
 
+If you do not find a given material below you can [request help creating such a file](https://github.com/mctools/ncrystal/issues/new?title=Request%20for%20new%20material).
+
+You might also find some additional (both validated and unvalidated/incomplete) materials in the [ncrystal-extra](https://github.com/mctools/ncrystal-extra/) repository.
+
 | Data file<br/>(.ncmat) | Properties  |  Plots & validation |
 | --- | --- | --- |
 | [Ag_sg225](./datalib/Ag_sg225.ncmat) | Structure: F&nbsp;m&nbsp;-3&nbsp;m&nbsp;(225)<br/>&rho; = 10.5 g/cm&sup3;<br/>&rho;<sub>n</sub> = 0.05863 atoms/Å&sup3;<br/><br/>Inelastic models:<br/>&nbsp;&nbsp;100% Ag: [VDOS](./datalib/Ag_sg225.ncmat.VDOS_Ag.pdf)<br/><br/>[Full info dump](./datalib/Ag_sg225.ncmat.inspect_dump.txt) | <a href="./datalib/Ag_sg225.ncmat.inspect.pdf"><img style="width:100%" src="./datalib/Ag_sg225.ncmat.inspect-page1.png" title="Output of running &quot;ncrystal_inspectfile -a --pdf&quot; on Ag_sg225.ncmat"/></a><br/><a href="./datalib/Ag_sg225_exforcmp.pdf"><img style="width:100%" src="./datalib/Ag_sg225_exforcmp.png" title="Validation against EXFOR 11762003"/></a><br/> |
