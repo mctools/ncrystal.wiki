@@ -1,4 +1,6 @@
 
+*WARNING: This page concerns historical NCrystal v2.6.0 and is kept here for reference only!! Most users will like to visit the [current Data-library page](Data-library) instead.*
+
 _This page last updated with NCrystal release v2.6.0. (the historical NCrystal-v2.0.0 library page is kept [here](Data-library_v2.0.0) for reference)_
 
 *NB: Please also check [here](https://github.com/mctools/ncrystal/tree/master/data) for the actual version-controlled data files.*
