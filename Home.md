@@ -16,4 +16,8 @@ More details about the NCrystal library and framework can be found in the detail
 
 Note that the first publication above concerns NCrystal v1.0.0. The NCrystal v2.0.0 release brought changes to inelastic physics and configuration strings, which are discussed on the [[Announcement-Release2.0.0]] page. After that, NCrystal v2.1.0 brought additional features including flexible atomic definitions, discussed on the [[Announcement-Release2.1.0]] page. Next, the most notable feature of the NCrystal v2.2.0 release, was the introduction of plugin support as discussed on the [[Plugins]] page. After that, the NCrystal v2.5.0 release brought a major technical upgrade concerning modern C++, multi-thread safety, and more as discussed on the [[Announcement-Release2.5.0]] page. Then, NCrystal [v2.6.0](https://github.com/mctools/ncrystal/releases/tag/v2.6.0) essentially obsoleted usage of Debye temperatures for materials with phonon density curves, and also saw the addition of such curves to almost all crystalline materials in the standard data library. Most recently, the NCrystal v2.7.0 release introduced support for amorphous materials and greatly increased the size of the materials data library as discussed on the [[Announcement-Release2.7.0/Announcement-Release2.7.0]] page.
 
+[[Announcement-Release2.7.0/Announcement-Release2.7.0.md]]
+
+[Announcement-Release2.7.0](Announcement-Release2.7.0/Announcement-Release2.7.0.md)
+
 <a name="footnote1" href="#footnote1">[1]</a>: *For details refer to the files [NOTICE](https://github.com/mctools/ncrystal/blob/master/NOTICE) and [LICENSE](https://github.com/mctools/ncrystal/blob/master/LICENSE).*
