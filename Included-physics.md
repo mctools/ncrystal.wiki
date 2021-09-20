@@ -1,7 +1,11 @@
 
 The physics modelled by NCrystal will depend on both the input file and the values of optional parameters in a given configuration string (more about configuration strings [[here|Using-NCrystal]]).
 
-## Coherent elastic scattering : Bragg diffraction
+## Elastic physics
+
+NCrystal includes both coherent and incoherent elastic physics, and all elastic models are discussed in great detail in the dedicated publication: https://doi.org/10.1016/j.cpc.2021.108082 .
+
+### Coherent elastic scattering : Bragg diffraction
 
 NCrystal treats the valid Bragg diffractions on each reflection plane in a crystalline sample explicitly.
 
@@ -19,6 +23,8 @@ As of NCrystal v2.0.0, inelastic scattering in NCrystal is implemented via _scat
 
 For more details and plots, refer to the [[Announcement-Release2.0.0]] page.
 
+We have yet to publish a detailed publication concerning all aspects of the inelastic models in NCrystal, but we have published details about our novel scattering kernel sampling method: https://doi.org/10.1016/j.jcp.2018.11.043 .
+
 ## Absorption
 
-NCrystal is mostly concerned with scattering of thermal neutrons, but for usage in e.g. McStas where it is not possible to provide just parts of the cross section, simple absorption cross sections are also available. This is implemented in terms of a _1/v_ model, which is fortunately rather accurate at thermal neutron energies.
+NCrystal is mostly concerned with _scattering_ of thermal neutrons, but for usage in e.g. McStas where it is not possible to provide just parts of the cross section, simple absorption cross sections are also available. This is implemented in terms of a _1/v_ model, which is fortunately rather accurate at thermal neutron energies.

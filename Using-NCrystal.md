@@ -81,7 +81,7 @@ Here are some examples of configuration strings and their results:
 
 ## Full list of available parameters
 
-The [NCrystal paper](https://doi.org/10.1016/j.cpc.2019.07.015 (released with NCrystal v1.0.0) describes the configuration strings in details, but a few variables were introduced/changed in connection with the NCrystal v2.0.0 release, as discussed briefly on [[Announcement-Release2.0.0]].
+The NCrystal framework paper (https://doi.org/10.1016/j.cpc.2019.07.015) describes the configuration strings in details, but a few variables were introduced/changed in connection with the NCrystal v2.0.0 release, as discussed briefly on [[Announcement-Release2.0.0]].
 
 The reference documentation, with a full list of available parameters and their meaning, is for now embedded in comments in the C++ header file [NCMatCfg.hh](https://github.com/mctools/ncrystal/blob/master/ncrystal_core/include/NCrystal/NCMatCfg.hh), to which users are referred for more information.
 
