@@ -20,6 +20,8 @@ Note that the first publication above concerns NCrystal v1.0.0. The NCrystal v2.
 
 [Announcement-Release2.7.0](Announcement-Release2.7.0/Announcement-Release2.7.0.md)
 
+this: [Announcement-Release2.7.0](https://github.com/mctools/ncrystal/wiki/Announcement-Release2.7.0)
+
 [[Announcement-Release2.7.0|Announcement-Release2.7.0]]
 
 <a name="footnote1" href="#footnote1">[1]</a>: *For details refer to the files [NOTICE](https://github.com/mctools/ncrystal/blob/master/NOTICE) and [LICENSE](https://github.com/mctools/ncrystal/blob/master/LICENSE).*
