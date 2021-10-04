@@ -1,6 +1,6 @@
 **NCrystal : a library for thermal neutron transport in crystals**
 
-NCrystal is a library and associated tools which enables calculations for Monte Carlo simulations of thermal neutrons in crystals and other materials, supporting a range of [[physics including both coherent, incoherent, elastic and inelastic scatterings|Included-physics]] in a [[wide range of materials|Data-library]], including powders, mosaic single crystals, layered single crystals and liquids.
+NCrystal is a library and associated tools which enables calculations for Monte Carlo simulations of thermal neutrons in crystals and other materials, supporting a range of [[physics including both coherent, incoherent, elastic and inelastic scatterings|Included-physics]] in a [[wide range of materials|Data-library]], including crystal powders, mosaic single crystals, layered single crystals, amorphous solids, and liquids.
 
 Written in C++, interfaces and infrastructure facilitate integration into existing simulation frameworks such as [Geant4](https://geant4.cern.ch/) or [McStas](http://mcstas.org/), as well as allowing direct usage from C++, C or Python code or via command-line tools. While the C++ library is designed with a high degree of flexibility in mind for developers, typical end-user configuration is deliberately kept simple and uniform across various applications and APIs. This allows tuning and validation of a particular crystal setup to be performed in one tool before it is then deployed in another, or it allows simulations in multiple frameworks to deploy the same materials.
 
