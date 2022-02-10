@@ -243,4 +243,3 @@ Reference documentation of all [[cfg-string |test2]] variables, generated with N
 > **Description:** Specific material sub-phases can be selected by assigning an index value to this pseudo-parameter. More precisely, the parameter picks out child phases in LOADED materials, not at the configuration level. This is an important distinction since a single entry at the cfg-level might actually result in multiple phases being loaded. As an example, one would typically expect that loading a file called "my_sans_sample.ncmat" would result in a multiphase material with two phases. Specifying "my_sans_sample.ncmat;phasechoice=0" would then pick out one of these phases, and "my_sans_sample.ncmat;phasechoice=1" the other. When multi-phase materials are defined recursively with some child-phases themselves being multi-phased, the phasechoice parameter can be specified more than once to navigate deeper into the sub-phase tree.  
 
 </details>
-
