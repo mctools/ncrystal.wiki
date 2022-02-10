@@ -1,6 +1,6 @@
 # NCrystal cfg-parameters reference documentation
 <!-- WARNING: PAGE AUTOMATICALLY GENERATED DO NOT EDIT DIRECTLY -->
-Reference documentation of all [[cfg-string |test2]] variables, generated with NCrystal release v3.0.0 (currently in development!).
+Reference documentation of all [[cfg-string |test2]] variables, generated with NCrystal release v3.0.0 (currently in development !).
 
 
 ## Base parameters (affecting material Info objects)
