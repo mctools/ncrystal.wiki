@@ -477,8 +477,8 @@ the unit. An example of this would be:
 
 ```
 @ATOMDB
-  Si    28.09u 0.41491fm 0.004b 0.171b
-  Si29  28.97649466525u 0.47fm 0.001b  0.101b
+  Si    28.09u 4.1491fm 0.004b 0.171b
+  Si29  28.97649466525u 4.7fm 0.001b  0.101b
   Rn222 222.018u -1.23fm 4.56b 7.89b
 ```
 
@@ -497,7 +497,7 @@ the @ATOMDB section:
 ```
 @ATOMDB
   nodefaults
-  Si29 28.97649466525u 0.47fm 0.001b  0.101b
+  Si29 28.97649466525u 4.7fm 0.001b  0.101b
 ```
 
 In this example, only `Si29` will be available for usage in the file. Concerning
@@ -607,7 +607,7 @@ effect. For instance:
 @ATOMDB
   B is 0.9 B10 0.1 B11  #<---- has no effect, B is not used in file
   Al is 0.99 Al 0.01 Cr #<---- has no effect, next line redefines Al.
-  Al 26.98u 0.3449fm 0.0082b 0.231b
+  Al 26.98u 3.449fm 0.0082b 0.231b
 ```
 
 It is syntactically OK to include lines which have no effect, but it is possible
