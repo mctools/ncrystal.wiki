@@ -1,6 +1,6 @@
 # NCrystal cfg-parameters reference documentation
 <!-- WARNING: PAGE AUTOMATICALLY GENERATED DO NOT EDIT DIRECTLY -->
-Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generated with NCrystal release v3.0.0 (currently in development!).
+Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generated with NCrystal release v2.9.91.
 
 
 ## Base parameters
@@ -30,15 +30,6 @@ Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generat
 > **Allowed input units:** Aa [default], nm, mm, cm, m  
 > **Default value:** inf  
 > **Description:** Crystal planes with d-spacing above this value will be ignored.  
-
-</details>
-
-<details>
-  <summary>expandhkl</summary>
-
-> **Type:** boolean  
-> **Default value:** 0  
-> **Description:** Set this parameter to enable full list of normals in HKL lists (mostly for debugging purposes).  
 
 </details>
 
@@ -86,7 +77,7 @@ Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generat
 
 > **Type:** string  
 > **Default value:** "auto"  
-> **Description:** Influence choice of inelastic scattering models. The default value of "auto" leaves the choice to the code, and values of "none", "0", "false", or "sterile", all disable inelastic scattering. The standard scatter plugin currently supports additional values: "external", "dyninfo", "vdosdebye", and "freegas", and internally the "auto" mode will simply select the first possible of those in the listed order (falling back to "none" when nothing is possible). Note that "external" is only supported by .nxs files, while .laz/.lau files always falls back to "none". The "dyninfo" mode will simply base modelling on whatever dynamic information is available for each element in the input data. The "vdosdebye" and "freegas" modes overrides this, and force those models for all elements if possible (thus "inelas=freegas;elas=0" can be used to force a pure free-gas scattering model). The "external" mode implies usage of an externally provided cross-section curve with an isotropic-elastic scattering model.  
+> **Description:** Influence choice of inelastic scattering models. The default value of "auto" leaves the choice to the code, and values of "none", "0", "false", or "sterile", all disable inelastic scattering. The standard scatter plugin currently supports additional values: "external", "dyninfo", "vdosdebye", and "freegas", and internally the "auto" mode will simply select the first possible of those in the listed order (falling back to "none" when nothing is possible). Note that "external" is only currently supported by .nxs files. The "dyninfo" mode will simply base modelling on whatever dynamic information is available for each element in the input data. The "vdosdebye" and "freegas" modes overrides this, and force those models for all elements if possible (thus "inelas=freegas;elas=0" can be used to force a pure free-gas scattering model). The "external" mode implies usage of an externally provided cross-section curve with an isotropic-elastic scattering model.  
 
 </details>
 
@@ -130,6 +121,14 @@ Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generat
 
 > **Type:** pseudo  
 > **Description:** This is simply an alias for the "coh_elas" parameter (although the name does not strictly make sense for non-crystalline solids).  
+
+</details>
+
+<details>
+  <summary>comp (pseudo parameter)</summary>
+
+> **Type:** pseudo  
+> **Description:** Convenience parameter which can be used to disable everything except  the specified components. Note that this crucially does not re-enable the listed components if they have already been disabled. Components are listed as a comma separated list, and recognised component names are: "elas", "incoh_elas", "coh_elas", "bragg", "inelas", and "sans".  
 
 </details>
 
