@@ -91,7 +91,7 @@ It is beyond the scope of the NCrystal developers to provide specific instructio
 
 * git
 * CMake (at least version 3.15.3 for plugin development)
-* C++/C compiler (preferably modern GCC or Clang, although NCrystal still works with gcc 4.8 for now).
+* C++/C compiler (preferably modern GCC or Clang).
 * Python3 (at least version 3.6). Should probably include numpy+matplotlib modules (if nothing else, try e.g. "python3 -mpip install numpy").
 * A bash shell in /bin/bash
 
