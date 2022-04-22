@@ -146,10 +146,10 @@ NCMAT v6
 
 Naturally, this type of syntax is not considered ideal in the long run, due to the copy-paste and usage of `@CUSTOM_xxx` sections. For now it is simply considered a technology-preview, to be replaced in a future release with a nicer and more permanent syntax. For reference, here is how the material looks after running `ncrystal_inspectfile` on it with no other flags:
 
-<img align="center" width="70%" src="01_diamond_in_water_xs.png" title="Diamond in water: ncrystal_inspectfile cross sections by physics type"/>
-<img align="center" width="70%" src="02_diamond_in_water_inspectfile_scatsample.png" title="Diamond in water: ncrystal_inspectfile sampled scatterings"/>
-<img align="center" width="70%" src="03_diamond_in_water_phases_breakdown.png" title="Diamond in water: ncrystal_inspectfile cross sections by phase"/>
-<img align="center" width="70%" src="04_sansspheres_qdist_ncrystalv3d0d0.png" title="Diamond in water: Q values sampled in hardsphere (r=100Å) SANS interactions at λ=6Å"/>
+<img align="center" width="70%" src="Announcement-Release3.0.0/01_diamond_in_water_xs.png" title="Diamond in water: ncrystal_inspectfile cross sections by physics type"/>
+<img align="center" width="70%" src="Announcement-Release3.0.0/02_diamond_in_water_inspectfile_scatsample.png" title="Diamond in water: ncrystal_inspectfile sampled scatterings"/>
+<img align="center" width="70%" src="Announcement-Release3.0.0/03_diamond_in_water_phases_breakdown.png" title="Diamond in water: ncrystal_inspectfile cross sections by phase"/>
+<img align="center" width="70%" src="Announcement-Release3.0.0/04_sansspheres_qdist_ncrystalv3d0d0.png" title="Diamond in water: Q values sampled in hardsphere (r=100Å) SANS interactions at λ=6Å"/>
 
 As part of the framework-level support for SANS physics, all Info objects (and dumps of Info objects) now provide scattering length densities, and a new boolean cfg-string parameter named `sans` has been introduced (default value: true), meaning that it is possible to toggle SANS physics in the same manner as inelastic physics, coherent-elastic physics or incoherent-elastic physics is already. Additionally, the `comp` parameter (see below) also treats SANS as a special component, and when plotting with `ncrystal_inspectfile`, separate cross-section curves will be shown for SANS when appropriate.
 
@@ -178,11 +178,11 @@ Adding such unstructured materials have been possible in NCrystal since quite a 
 
 Strictly speaking, of these examples only the argon-gas is modelled with an entirely appropriate model. But whether or not the modelling of these quick unstructured materials is precise enough for a given use-case, obviously depends on the material and context. For instance, merely looking at the total scattering cross section in a crystalline material like silver-bromide, might lead one to conclude that the modelling is highly inaccurate, especially at energies below the Bragg threshold (here compared to an NCMAT file which *does* include the material structure):
 
-<img align="center" width="70%" src="AgBr_models.png" title="AgBr models: scattering cross sections"/>
+<img align="center" width="70%" src="Announcement-Release3.0.0/AgBr_models.png" title="AgBr models: scattering cross sections"/>
 
 While that is obviously true, for use-cases where one can not ignore the absorption cross section, the three ways of modelling instead seems rather similar:
 
-<img align="center" width="70%" src="AgBr_models_withabsorption.png" title="AgBr models: scattering + absorption cross sections"/>
+<img align="center" width="70%" src="Announcement-Release3.0.0/AgBr_models_withabsorption.png" title="AgBr models: scattering + absorption cross sections"/>
 
 In general, at least concerning solids, the approximation of using these quickly specified unstructured materials to model interactions with thermal neutrons, will most likely work best for materials which are either non-crystalline or at least not dominated by coherent elastic scattering.
 
@@ -202,7 +202,7 @@ While it is obvious that the `freegas::` materials simply gets all individual at
 ```
 In these examples the Debye temperature values were increased from the default 300K, indicating more tightly bound atoms. To see the effect in action, we can for instance look at the silver-bromide scattering cross sections again, but this time also showing curves where the binding has been loosened, by providing more accurate values for the Debye temperatures:
 
-<img align="center" width="70%" src="AgBr_models_tunedDebyeTemps.png" title="AgBr models: scattering cross sections with tuned Debye temperatures"/>
+<img align="center" width="70%" src="Announcement-Release3.0.0/AgBr_models_tunedDebyeTemps.png" title="AgBr models: scattering cross sections with tuned Debye temperatures"/>
 
 For many more details about Debye temperatures and how NCrystal uses these to estimate inelastic interactions, refer to LINK::Announcement-Release2.0.0. For details about how amorphous solids are currently treated in NCrystal, refer to LINK::Announcement-Release2.7.0. Finally, for details concerning how the elastic contributions are implemented refer to the discussions concerning incoherent-elastic scattering in LINK::https://doi.org/10.1016/j.cpc.2021.108082 .
 
