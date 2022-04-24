@@ -21,6 +21,9 @@ As of NCrystal v2.0.0, the cross-sections and angular dependencies of incoherent
 
 NCrystal release v3.0.0 introduced framework support for SANS physics. Included in the v3.0.0 release is only a single actual SANS model (hardspheres), but it is the hope that more models will be added in a later release. More details about the current support can be found on the [[Announcement-Release3.0.0]] page.
 
+[[Announcement-Release3.0.0|Announcement-Release3.0.0]]
+[Announcement-Release3.0.0](Announcement-Release3.0.0)
+
 ## Inelastic scattering
 
 As of NCrystal v2.0.0, inelastic scattering in NCrystal is implemented via _scattering kernels_ in the context of the incoherent approximation [3]. Such scattering kernels can be either provided directly in the .ncmat files (typically converted from preexiting kernels in e.g. ENDF format), or the .ncmat files might instead just contain smaller 1D phonon Density Of States (DOS) curves in which case NCrystal will expand them to full-blown scattering kernels at initialisation time (the cost of this is typically just a few milliseconds). Finally, in the absence of any relevant input data, NCrystal will fall-back to using a Debye Model phonon DOS curve, which is then also expanded to a full-blown scattering kernel at runtime.
