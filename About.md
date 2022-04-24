@@ -1,5 +1,5 @@
 
-NCrystal is developed and maintained in close collaboration by Xiao Xiao Cai (formerly [DTU](http://www.dtu.dk/) and [ESS](https://www.europeanspallationsource.se/), now [CSNS](http://english.ihep.cas.cn/csns/)) and Thomas Kittelmann ([ESS](https://www.europeanspallationsource.se/)).
+NCrystal is developed and maintained in close collaboration by Xiao Xiao Cai (formerly [DTU](http://www.dtu.dk/) and [ESS](https://europeanspallationsource.se/), now [CSNS](http://english.ihep.cas.cn/csns/)) and Thomas Kittelmann ([ESS](https://europeanspallationsource.se/)).
 
 Supporting compilation with C++11 or later standards, the code has no third-party dependencies and is available under a highly liberal open source license ([Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0 )).<sup>[1](#footnote1)</sup>
 

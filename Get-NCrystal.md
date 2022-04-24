@@ -5,6 +5,6 @@ First step in installing NCrystal is to download the source distribution. Most u
 
 # Building the source and installing
 
-Please refer to the instructions in the [INSTALL](https://github.com/mctools/ncrystal/blob/master/INSTALL) file which comes with the source distribution. Note that most users will need [CMake](https://cmake.org/) installed (v3.10.0 or later), a C/C++ compiler with C++11 support, and Python (preferably v3.6+ or later, but v3.5 is still supported for now) in order to proceed.
+Please refer to the instructions in the [INSTALL](https://github.com/mctools/ncrystal/blob/master/INSTALL) file which comes with the source distribution. Note that most users will need [CMake](https://cmake.org/) installed (v3.10.0 or later), a C/C++ compiler with C++11 support, and Python (v3.6+ or later) in order to proceed.
 
 After installation, you are ready to [[use NCrystal|Using-NCrystal]]

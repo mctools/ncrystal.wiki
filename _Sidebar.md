@@ -2,6 +2,7 @@
 [[Get NCrystal |Get-NCrystal]]  
 [[Using NCrystal|Using-NCrystal]]  
 [[Data library|Data-library]]  
+[[Cfg string parameters|CfgRefDoc]]  
 [[Included physics|Included-physics]]  
 [[NCMAT format|NCMAT-format]]  
 [[Plugins (how to use)|Plugins]]  
@@ -10,5 +11,8 @@
 [[Release 2.1.0 announcement|Announcement-Release2.1.0]]  
 [[Release 2.5.0 announcement|Announcement-Release2.5.0]]  
 [[Release 2.7.0 announcement|Announcement-Release2.7.0]]  
+[[Release 3.0.0 announcement|Announcement-Release3.0.0]]  
 [[About]]  
 [[Contact]]  
+
+
