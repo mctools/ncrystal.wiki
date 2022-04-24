@@ -3,12 +3,12 @@ At its core, the NCrystal is a standalone library which, based on user-configura
 
 Intended to be as highly embeddable and widely useful as possible, NCrystal facilitates a variety of interfaces, so users might access its capabilities using whatever tool or interface is most suited for their needs:
 
-* From C, C++ or Python code (see examples: [C](https://github.com/mctools/ncrystal/blob/master/examples/ncrystal_example_c.c), [C++](https://github.com/mctools/ncrystal/blob/master/examples/ncrystal_example_cpp.cc), [Python](https://github.com/mctools/ncrystal/blob/master/examples/ncrystal_example_py)).
+* From C, C++ or Python code (see examples: [C](../blob/master/examples/ncrystal_example_c.c), [C++](../blob/master/examples/ncrystal_example_cpp.cc), [Python](../blob/master/examples/ncrystal_example_py)).
 * From the command-line using the `ncrystal_inspectfile` command. Run
   `ncrystal_inspectfile --help for more instructions.
 * From a simulation tool which already has NCrystal interfaces. Currently this
-  means [Geant4](https://geant4.cern.ch/) ([see example](https://github.com/mctools/ncrystal/blob/master/examples/ncrystal_example_g4sim.cc)) and [McStas](http://mcstas.org/) (see
-  instructions in [README](https://github.com/mctools/ncrystal/blob/master/README) file).
+  means [Geant4](https://geant4.cern.ch/) ([see example](../blob/master/examples/ncrystal_example_g4sim.cc)) and [McStas](http://mcstas.org/) (see
+  instructions in [README](../blob/master/README) file).
 
 A very important feature is that NCrystal provides a uniform string-based configuration syntax (see below), shared by all of the above interfaces. That means that it is possible to investigate a material configuration from within any of the above options, before then proceeding to use it in another. For instance, it is possible to use standard NCrystal command line tools to quickly inspect and tune a material configuration before using the resulting material in a more complicated setup (perhaps inside Geant4 or McStas). Or, one might investigate a setup interactively with Python
 
@@ -64,5 +64,5 @@ Here are some examples of configuration strings and their results:
 
 The reference documentation for the parameters in the latest release is available at [[CfgRefDoc]], with a full list of available parameters and their meaning.
 
-For more background, the NCrystal framework paper (https://doi.org/10.1016/j.cpc.2019.07.015) describes the idea of configuration strings in details, but a few variables were introduced/changed in connection with the NCrystal v2.0.0 and v3.0.0 releases, as discussed briefly on [[Announcement-Release2.0.0]] and [[Announcement-Release3.0.0]].
+For more background, the NCrystal framework paper (https://doi.org/10.1016/j.cpc.2019.07.015) describes the idea of configuration strings in details, but a few variables were introduced/changed in connection with the NCrystal v2.0.0 and v3.0.0 releases, as discussed briefly on [[Announcement-Release2.0.0]] and [Announcement-Release3.0.0](Announcement-Release3.0.0).
 

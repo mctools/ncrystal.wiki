@@ -19,10 +19,8 @@ As of NCrystal v2.0.0, the cross-sections and angular dependencies of incoherent
 
 ## Small Angle Neutron Scattering (SANS)
 
-NCrystal release v3.0.0 introduced framework support for SANS physics. Included in the v3.0.0 release is only a single actual SANS model (hardspheres), but it is the hope that more models will be added in a later release. More details about the current support can be found on the [[Announcement-Release3.0.0]] page.
+NCrystal release v3.0.0 introduced framework support for SANS physics. Included in the v3.0.0 release is only a single actual SANS model (hardspheres), but it is the hope that more models will be added in a later release. More details about the current support can be found on the [Announcement-Release3.0.0](Announcement-Release3.0.0) page.
 
-[[Announcement-Release3.0.0|Announcement-Release3.0.0]]
-[Announcement-Release3.0.0](Announcement-Release3.0.0)
 
 ## Inelastic scattering
 
@@ -34,7 +32,7 @@ We have yet to publish a detailed publication concerning all aspects of the inel
 
 ## Multiphase or enriched materials.
 
-Starting with NCrystal v3.0.0, it is straight forward to set up multiphase materials in NCrystal. For details, see the [[Announcement-Release3.0.0]] page. Additionally, it has since release v2.1.0 been possible to modify the exact atomic definitions by specifying isotopic composition or overriding atomic scattering lengths and cross sections. For details, see the  [[Announcement-Release2.1.0]] page.
+Starting with NCrystal v3.0.0, it is straight forward to set up multiphase materials in NCrystal. For details, see the [Announcement-Release3.0.0](Announcement-Release3.0.0) page. Additionally, it has since release v2.1.0 been possible to modify the exact atomic definitions by specifying isotopic composition or overriding atomic scattering lengths and cross sections. For details, see the  [[Announcement-Release2.1.0]] page.
 
 ## Absorption
 

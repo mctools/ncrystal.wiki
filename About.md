@@ -17,4 +17,4 @@ For work benefitting from our inelastic physics, we furthermore request that you
 
 This work was supported in part by the European Union’s Horizon 2020 research and innovation programme under grant agreement No 676548 (the BrightnESS project) and 951782 (the HighNESS project).
 
-<a name="footnote1" href="#footnote1">[1]</a>: *For details refer to the files [NOTICE](https://github.com/mctools/ncrystal/blob/master/NOTICE) and [LICENSE](https://github.com/mctools/ncrystal/blob/master/LICENSE).*
+<a name="footnote1" href="#footnote1">[1]</a>: *For details refer to the files [NOTICE](../blob/master/NOTICE) and [LICENSE](../blob/master/LICENSE).*
