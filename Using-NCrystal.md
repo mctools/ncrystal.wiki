@@ -7,7 +7,7 @@ Intended to be as highly embeddable and widely useful as possible, NCrystal faci
 * From the command-line using the `ncrystal_inspectfile` command. Run
   `ncrystal_inspectfile --help for more instructions.
 * From a simulation tool which already has NCrystal interfaces. Currently this
-  means [Geant4](https://geant4.cern.ch/) ([see example](../blob/master/examples/ncrystal_example_g4sim.cc)) and [McStas](http://mcstas.org/) (see
+  means [Geant4](https://geant4.web.cern.ch/) ([see example](../blob/master/examples/ncrystal_example_g4sim.cc)) and [McStas](http://mcstas.org/) (see
   instructions in [README](../blob/master/README) file).
 
 A very important feature is that NCrystal provides a uniform string-based configuration syntax (see below), shared by all of the above interfaces. That means that it is possible to investigate a material configuration from within any of the above options, before then proceeding to use it in another. For instance, it is possible to use standard NCrystal command line tools to quickly inspect and tune a material configuration before using the resulting material in a more complicated setup (perhaps inside Geant4 or McStas). Or, one might investigate a setup interactively with Python
@@ -48,7 +48,7 @@ Here are some examples of configuration strings and their results:
 
     Also polycrystalline aluminium, but now with a temperature of -100C=173.15K, here specified in three different ways (note that the default unit is kelvin).
 
-* `"Ni_sg225.ncmat;temp=50C,density=0.45x"`
+* `"Ni_sg225.ncmat;temp=50C;density=0.45x"`
 
     Loosely (45%) packed powdered nickel at 50C.
 
