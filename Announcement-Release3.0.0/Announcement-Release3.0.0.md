@@ -53,7 +53,7 @@ The rest of this page will go through the details behind the above highlights.
 
 ## 2 Multiphase materials
 
-Multiphase materials are now supported in NCrystal for the first time. They can be defined either in [[CfgStrings] or [[NCMAT|NCMAT-format]] data, as a composition of other materials. This makes it straight-forward to model many new kinds of materials wherever NCrystal is used. For instance, the capability might be used to describe a multiphased alloy, a crystalline powder suspended in a liquid solution, an imperfectly packed material with void areas, a material with density fluctuations, and so on. It even supports recursive composition, which for instance could be used to model grains of a multiphase material suspended in a fluid. As will be discussed below, the multiphase support also serves as the foundation upon which SANS physics can be supported.
+Multiphase materials are now supported in NCrystal for the first time. They can be defined either in [[CfgStrings]] or [[NCMAT|NCMAT-format]] data, as a composition of other materials. This makes it straight-forward to model many new kinds of materials wherever NCrystal is used. For instance, the capability might be used to describe a multiphased alloy, a crystalline powder suspended in a liquid solution, an imperfectly packed material with void areas, a material with density fluctuations, and so on. It even supports recursive composition, which for instance could be used to model grains of a multiphase material suspended in a fluid. As will be discussed below, the multiphase support also serves as the foundation upon which SANS physics can be supported.
 
 ### 2.1 Multiphase materials defined via cfg-strings
 
@@ -148,10 +148,16 @@ Naturally, this type of syntax is not considered ideal in the long run, due to t
 
 <img align="center" width="70%" src="Announcement-Release3.0.0/01_diamond_in_water_xs.png" title="Diamond in water: ncrystal_inspectfile cross sections by physics type"/>
 <img align="center" width="70%" src="Announcement-Release3.0.0/02_diamond_in_water_inspectfile_scatsample.png" title="Diamond in water: ncrystal_inspectfile sampled scatterings"/>
+
+In the last of these plots above, the SANS contribution is the points clustered in the forward (scattering angle around 0) direction. Adding the `--phases` flag to the `ncrystal_inspectfile` command, instead gives the cross section plot:
+
 <img align="center" width="70%" src="Announcement-Release3.0.0/03_diamond_in_water_phases_breakdown.png" title="Diamond in water: ncrystal_inspectfile cross sections by phase"/>
+
+Finally, here is a plot (made by using NCrystal from Python, not directly `ncrystal_inspectfile`) of the sampled Q-values (for just the SANS component):
+
 <img align="center" width="70%" src="Announcement-Release3.0.0/04_sansspheres_qdist_ncrystalv3d0d0.png" title="Diamond in water: Q values sampled in hardsphere (r=100Å) SANS interactions at λ=6Å"/>
 
-As part of the framework-level support for SANS physics, all Info objects (and dumps of Info objects) now provide scattering length densities, and a new boolean cfg-string parameter named `sans` has been introduced (default value: true), meaning that it is possible to toggle SANS physics in the same manner as inelastic physics, coherent-elastic physics or incoherent-elastic physics is already. Additionally, the `comp` parameter (see below) also treats SANS as a special component, and when plotting with `ncrystal_inspectfile`, separate cross-section curves will be shown for SANS when appropriate.
+As part of the framework-level support for SANS physics, all Info objects (and dumps of Info objects) now provide scattering length densities, and a new boolean cfg-string parameter named `sans` has been introduced (default value: true), meaning that it is possible to toggle SANS physics in the same manner as inelastic physics, coherent-elastic physics or incoherent-elastic physics is already. Additionally, the `comp` parameter (see below) also treats SANS as a special component, and when plotting with `ncrystal_inspectfile`, separate cross section curves will be shown for SANS when appropriate.
 
 ## 4 Density overrides
 
