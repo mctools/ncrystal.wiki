@@ -1,4 +1,4 @@
-**NCrystal : a library for thermal neutron transport in crystals**
+**NCrystal : a library for thermal neutron transport in crystals and other materials**
 
 NCrystal is a library and associated tools which enables calculations for Monte Carlo simulations of thermal neutrons in crystals and other materials, supporting a range of [[physics including both coherent, incoherent, elastic and inelastic scatterings|Included-physics]] in a [[wide range of materials|Data-library]], including crystal powders, mosaic single crystals, layered single crystals, amorphous solids, and liquids. Multiphase materials or isotopically enriched material are supported as well, and the framework furthermore supports phase-contrast (SANS) physics.
 
