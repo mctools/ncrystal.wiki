@@ -26,9 +26,10 @@ State of matter: Liquid
 Dynamic info for H (66.6667%):
    type: S(alpha,beta)
    egrid: auto -> 4.02 eV
-   alpha-grid   : 1.00145e-05 -> 1579.65 (222 points)
-   beta-grid    : -395.252 -> 395.252 (633 points)
-   S(alpha,beta): 140526 points, S_max = 505278
+NCrystal WARNING: Discarding 52 edges of provided kernel data due to missing S values.
+   alpha-grid   : 1.00145e-05 -> 517.559 (189 points)
+   beta-grid    : -158.097 -> 158.097 (595 points)
+   S(alpha,beta): 112455 points, S_max = 505278
 Dynamic info for O (33.3333%):
    type: freegas
 ----------------------------------------------------------------------------------------------------

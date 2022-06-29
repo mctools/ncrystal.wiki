@@ -26,13 +26,15 @@ State of matter: Liquid
 Dynamic info for D (66.6667%):
    type: S(alpha,beta)
    egrid: auto -> 3.7 eV
-   alpha-grid   : 2.0367e-06 -> 3140.71 (396 points)
-   beta-grid    : -396.092 -> 396.092 (791 points)
-   S(alpha,beta): 313236 points, S_max = 845300
+NCrystal WARNING: Discarding 204 edges of provided kernel data due to missing S values.
+   alpha-grid   : 2.0367e-06 -> 872.585 (308 points)
+   beta-grid    : -164.097 -> 164.097 (559 points)
+   S(alpha,beta): 172172 points, S_max = 845300
 Dynamic info for O (33.3333%):
    type: S(alpha,beta)
    egrid: auto -> 10 eV
+NCrystal WARNING: Discarding 120 edges of provided kernel data due to missing S values.
    alpha-grid   : 1.0109e-06 -> 1558.86 (396 points)
-   beta-grid    : -396.092 -> 396.092 (791 points)
-   S(alpha,beta): 313236 points, S_max = 25811.7
+   beta-grid    : -155.997 -> 155.997 (551 points)
+   S(alpha,beta): 218196 points, S_max = 25811.7
 ----------------------------------------------------------------------------------------------------
