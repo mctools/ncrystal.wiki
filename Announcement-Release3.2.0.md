@@ -1,19 +1,19 @@
 # NCrystal v3.2.0 : Easy gas mixtures!
 
-Although NCrystal supports a free-gas model for neutron scattering, it has until now not really been convenient to set up complicated multi-component gas mixtures in NCrystal: the user would have to perform tedious calculations of final atomic compositions and densities themselves, taking into account issues such as temperature, pressure, molar/mass-fractions of constituent molecules.
+Although NCrystal supports a free-gas model for neutron scattering, it has until now not really been convenient to set up complicated multi-component gas mixtures in NCrystal: users would have to perform tedious calculations of final atomic compositions and densities themselves, taking into account issues such as temperature, pressure, molar/mass-fractions of constituent molecules.
 
 The [NCrystal v3.2.0 release](https://github.com/mctools/ncrystal/releases/tag/v3.2.0) makes this a lot easier, allowing the user to simply decribe a gas mixture in the cfg-string. Based on the ideal gas model and Dalton's law of partial pressures (for multi-component gasses), NCrystal will then calculate resulting density and atomic composition and set up a material accordingly.
 
 The following cfg-string examples with comments should hopefully make it obvious how to use these new features:
 
-* `"gasmix::CO2"` : Single component CO₂ gas at P=1atm and T=20C
-* `"gasmix::He/10bar"` : single component CO₂ gas at P=10bar and T=20C
+* `"gasmix::CO2"` : Single component CO₂ gas at P=1atm and T=20℃.
+* `"gasmix::He/10bar"` : single component CO₂ gas at P=10bar and T=20℃.
 * `"gasmix::0.7xCO2+0.3xAr/1.5atm/250K"` : 70-30 CO₂-Ar mix by molecular molar fractions (at P=1.5atm, T=250K). Notice that for technical reasons `*` is not allowed in such strings, so a lower-case `x` is used as multiplication symbol in components like `0.7xCO2`. Also note that under the ideal gas model, molar fractions and volume fractions are the same thing.
 * `"gasmix::0.72xCO2+0.28xAr/massfractions/1.5atm/250K"` : similar mix specified with molecular mass fractions
-* `"gasmix::0.7xCO2+0.3xAr/0.001relhumidity"` : 70-30 CO₂-Ar mix with 0.1% relative humidity (at P=1atm, T=20C). The specification of relative humidity results in an H₂O component being added to the mix, where water's saturated vapour pressure curve is internally based on formulas from [doi:10.1175/JAMC-D-17-0334.1](https://doi.org/10.1175/JAMC-D-17-0334.1) which should at the very least be precise for -100C..200C.
-* `"gasmix::BF3/2atm/25C/B_is_0.95_B10_0.05_B11"` :Enriched BF3 gas (at P=1atm, T=25C). The syntax of the enrichment follows the usual format of the @ATOMDB section in NCMAT data (for details see [[NCMAT-format]]), but using underscores to delimit words.
-* `"gasmix::air"` : shorthand for air (at P=1atm, T=20C). This is approximately ~78.1% N₂, ~20.9% O₂, and ~0.9%Ar, but the smaller contributions from CO₂, Ne, He, CH₄, Kr, H₂, and Xe are also accounted for.
-* `"gasmix::air/-10C/0.8atm/0.30relhumidity"` : air with 30% relative humidity (at P=-0.8atm, T=-10C)
+* `"gasmix::0.7xCO2+0.3xAr/0.001relhumidity"` : 70-30 CO₂-Ar mix with 0.1% relative humidity (at P=1atm, T=20℃). The specification of relative humidity results in an H₂O component being added to the mix, where water's saturated vapour pressure curve is internally based on formulas from [doi:10.1175/JAMC-D-17-0334.1](https://doi.org/10.1175/JAMC-D-17-0334.1) which should at the very least be precise for -100℃..200℃.
+* `"gasmix::BF3/2atm/25C/B_is_0.95_B10_0.05_B11"` :Enriched BF3 gas (at P=1atm, T=25℃). The syntax of the enrichment follows the usual format of the @ATOMDB section in NCMAT data (for details see [[NCMAT-format]]), but using underscores to delimit words.
+* `"gasmix::air"` : shorthand for air (at P=1atm, T=20℃). This is approximately ~78.1% N₂, ~20.9% O₂, and ~0.9%Ar, but the smaller contributions from CO₂, Ne, He, CH₄, Kr, H₂, and Xe are also accounted for.
+* `"gasmix::air/-10C/0.8atm/0.30relhumidity"` : air with 30% relative humidity (at P=-0.8atm, T=-10℃)
 
 At presently, the physics of the resulting material is simply modelled as a free gas of individual atoms, although it is not inconceivable that this could be further improved in the future.
 
