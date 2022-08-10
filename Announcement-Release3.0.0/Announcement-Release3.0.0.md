@@ -206,9 +206,9 @@ In addition to the atomic composition and density, it is also possible to change
     "freegas::He/0.17kgm3/He_is_He3"
     "solid::B4C/2.52gcm3/B_is_0.95_B10_0.05_B11"
 ```
-The syntax of the atomic specifications (`He_is_He3`, etc.) follow the usual format of the @ATOMDB section in NCMAT data (for details see [[NCMAT-format]]), but using underscores to delimit words.
+The syntax of the atomic specifications (`He_is_He3`, etc.) follows the usual format of the @ATOMDB section in NCMAT data (for details see [[NCMAT-format]]), but using underscores to delimit words.
 
-While it is obvious that the `freegas::` materials simply gets all individual atoms modelled with a free gas model, the model for the bound atoms in `solid::` materials is somewhat more elaborate, but really just reuses the machinery introduced between NCrystal v2.0.0 and NCrystal v2.7.0 for modelling scattering in amorphous solid materials. Specifically, the materials are simply defined as amorphous solid materials with phonon densities provided by the simple Debye model. By default a Debye temperature of 300K is used for all materials, but in cases where this value is deemed inappropriate, it is easy to change it for either all or specific atoms using the following syntax:
+While it is obvious that the `freegas::` materials simply get all individual atoms modelled with a free gas model, the model for the bound atoms in `solid::` materials is somewhat more elaborate, but really just reuses the machinery introduced between NCrystal v2.0.0 and NCrystal v2.7.0 for modelling scattering in amorphous solid materials. Specifically, the materials are simply defined as amorphous solid materials with phonon densities provided by the simple Debye model. By default a Debye temperature of 300K is used for all materials, but in cases where this value is deemed inappropriate, it is easy to change it for either all or specific atoms using the following syntax:
 
 ```
     "solid::Al2O3/4gcm3"
