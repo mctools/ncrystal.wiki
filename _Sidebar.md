@@ -13,6 +13,7 @@
 [[Release 2.7.0 announcement|Announcement-Release2.7.0]]  
 [[Release 3.0.0 announcement|Announcement-Release3.0.0]]  
 [[Release 3.1.0 announcement|Announcement-Release3.1.0]]  
+[[Release 3.2.0 announcement|Announcement-Release3.2.0]]  
 [[About]]  
 [[Contact]]  
 
