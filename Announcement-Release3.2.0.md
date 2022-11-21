@@ -15,7 +15,7 @@ The following cfg-string examples with comments should hopefully make it obvious
 * `"gasmix::air"` : shorthand for air (at P=1atm, T=20℃). This is approximately ~78.1% N₂, ~20.9% O₂, and ~0.9%Ar, but the smaller contributions from CO₂, Ne, He, CH₄, Kr, H₂, and Xe are also accounted for.
 * `"gasmix::air/-10C/0.8atm/0.30relhumidity"` : air with 30% relative humidity (at P=-0.8atm, T=-10℃)
 
-At presently, the physics of the resulting material is simply modelled as a free gas of individual atoms, although it is not inconceivable that this could be further improved in the future.
+At present, the physics of the resulting material is simply modelled as a free gas of individual atoms, although it is not inconceivable that this could be further improved in the future.
 
 At a technical level, the above features are implemented as an NCrystal TextData factory. In other words, a small dedicated plugin named `gasmix` parses and analyses the request and produces corresponding NCMAT data which is then passed on to the rest of NCrystal. To see the intermediate NCMAT data, use the `--extract` flag of `ncrystal_inspectfile`:
 
