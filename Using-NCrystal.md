@@ -50,11 +50,23 @@ Here are some examples of configuration strings and their results:
 
 * `"Ni_sg225.ncmat;temp=50C;density=0.45x"`
 
-    Loosely (45%) packed powdered nickel at 50C.
+    Loosely (45%) packed powdered nickel at 50C, or nickel where for
+
+* `"Polyethylene_CH2.ncmat;density=0.95gcm3"`
+
+    Polyethylene with a tuned density value (the default would be 0.92g/cm^3).
+
+* `"gasmix::0.72xCO2+0.28xAr/massfractions/3bar/250K"`
+
+    An Ar-CO2 gas mixture. If `/massfractions` had not been explicitly requested, molar (=volume) fractions would have been assumed.
+
+* `"gasmix::air/-10C/0.8atm/0.30relhumidity"`
+
+    Another gas mixture, using the shorthand `air` for standard air. The `/0.30relhumidity` is used to water to reflect a 30% relative humidity.
 
 * `"Ge_sg227.ncmat;mos=20.0arcmin;dir1=@crys_hkl:5,1,1@lab:0,0,1;dir2=@crys_hkl:0,-1,1@lab:0,1,0"`
 
-   Single crystalline mosaic Germanium, which might be used in monochromators or analysers in a neutron instrument. The configuration of single crystals necessarily gets slightly more complicated, due to the need to specify the orientation of the crystal. This is done here by specifying that the normal of the (h,k,l)=(5,1,1) plane should point along the z-axis in the laboratory system, and the normal of the (h,k,l)=(0,-1,1) plane should point along the y-axis. By default, it results in an error if the angle between the specified directions in the crystal frame and the specified laboratory frame are not essentially identical. For simplicity, it is possible to increase this tolerance, when one is only interested in exact alignment of the primary direction (e.g. when one is only concerned with the primary reflection plane of a monochromator): specifying `dirtol=180deg` will relax the condition on the secondary direction maximally.
+    Single crystalline mosaic Germanium, which might be used in monochromators or analysers in a neutron instrument. The configuration of single crystals necessarily gets slightly more complicated, due to the need to specify the orientation of the crystal. This is done here by specifying that the normal of the (h,k,l)=(5,1,1) plane should point along the z-axis in the laboratory system, and the normal of the (h,k,l)=(0,-1,1) plane should point along the y-axis. By default, it results in an error if the angle between the specified directions in the crystal frame and the specified laboratory frame are not essentially identical. For simplicity, it is possible to increase this tolerance, when one is only interested in exact alignment of the primary direction (e.g. when one is only concerned with the primary reflection plane of a monochromator): specifying `dirtol=180deg` will relax the condition on the secondary direction maximally.
 
 * `"Al2O3_sg167_Corundum.ncmat;bragg=0"`
 
