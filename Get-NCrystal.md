@@ -22,3 +22,7 @@ First step in installing NCrystal is to download the source distribution. Most u
 Please refer to the instructions in the [INSTALL](../blob/master/INSTALL) file which comes with the source distribution. Note that most users will need [CMake](https://cmake.org/) installed (v3.10.0 or later), a C/C++ compiler with C++11 support, and Python (v3.6+ or later) in order to proceed.
 
 After installation, you are ready to [[use NCrystal|Using-NCrystal]]
+
+# 3. Get it along with some other software.
+
+Some users will get NCrystal available along with their other software. Most notably, the McStas releases on non-Windows platform often include an NCrystal installation in the `$MCSTAS/share/NCrystal` directory. To enable it, source the `setup.sh` script found therein. I.e. type `. $MCSTAS/share/NCrystal/setup.sh` in a terminal.
