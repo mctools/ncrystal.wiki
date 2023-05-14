@@ -36,7 +36,7 @@ Alternatively you can do the test from Python code as well:
 import NCrystal as NC
 NC.test()
 ```
-If any of the preceeding testcommands the test fails, it might be that your installation of NCrystal needs to be activated, which can often be done by sourcing the `setup.sh` script found among the installed files in order to use it (you can put a line like `. /somewhere/myncrystal/setup.sh` in your `.bashrc` or other similar file to have this done always. You can then try to run the test above again.
+If any of the preceeding tests fail, it might be that your installation of NCrystal needs to be activated, which can often be done by sourcing the `setup.sh` script found among the installed files in order to use it (you can put a line like `. /somewhere/myncrystal/setup.sh` in your `.bashrc` or other similar file to have this done always). You can then try to run the test above again.
 
 Note that, once activated, you can get a summary of the paths etc. of your NCrystal installation by running:
 ```
@@ -50,15 +50,17 @@ You can also run `nctool --browse` to see a list of available files (and you sho
 
 # Uniform material configuration syntax
 
-An NCrystal configuration string specifying a given material, usually has the form:
+An NCrystal configuration string ("cfg-string" or "cfgstr" for short) specifying a given material, usually has the form:
 
 ```C
 "<DataFileName>;opt1=val1;opt2=val2;...;optn=valn"
 ```
 
-First and foremost one must provide the name of a data-file in a supported format (always [.ncmat](NCMAT-format), .laz, and .lau, and optionally also .nxs with the appropriate plugin), which contains information about the material. After that comes a list of options pertaining to the particular configuration in which material is to be used. This could for instance be the material temperature, or (for single crystals) orientation and mosaicity.
+First and foremost one must provide the name of a data-file in a supported format (mainly [.ncmat](NCMAT-format), but also .laz, and .lau, and optionally also .nxs with the appropriate plugin), which contains information about the material. After that comes a list of options pertaining to the particular configuration in which the material is to be used. This could for instance be the material temperature, or (for single crystals) orientation and mosaicity.
 
 To pick a data file, most users will probably want to start by visiting the NCrystal [[data library|Data-library]], which contains a large number of data files written and validated by the NCrystal developers, and includes plots and printouts of relevant information, validation against experimental data, etc. Once a file has been chosen, it can either be downloaded, or (given that the file is most likely already included with your NCrystal installation), just its name noted.
+
+Note that cfg-strings defining multiphase materials have a slightly different syntax, as shown in an example below.
 
 ## Examples of configuration strings
 
@@ -66,7 +68,7 @@ Here are some examples of configuration strings and their results:
 
 * `"Al_sg225.ncmat"`
 
-    Polycrystalline aluminium at default temperature of room temperature (20C=293.15K), with a (hopefully) sensible tradeoff between precision and CPU/memory requirements. The file `Al_sg225.ncmat` will be found if it resides in the current working directory, if it is in a directory pointed at with the environment variable `NCRYSTAL_DATADIR`, or if it was installed with NCrystal (like files from the [[data library|Data-library]] are by default).
+    Polycrystalline (powdered) aluminium at default temperature of room temperature (20C = 293.15K). The file `Al_sg225.ncmat` will be found if it resides in the current working directory, if it is in a directory pointed at with the environment variable `NCRYSTAL_DATA_PATH`, or if it was installed with NCrystal (like files from the [[data library|Data-library]] are by default, although they might not reside as physical files on the system).
 
 * `"/some/path/Al_sg225.ncmat"`
 
@@ -78,7 +80,7 @@ Here are some examples of configuration strings and their results:
 
 * `"Ni_sg225.ncmat;temp=50C;density=0.45x"`
 
-    Loosely (45%) packed powdered nickel at 50C, or nickel where for
+    Loosely (45%) packed powdered nickel at 50C)
 
 * `"Polyethylene_CH2.ncmat;density=0.95gcm3"`
 
@@ -90,7 +92,7 @@ Here are some examples of configuration strings and their results:
 
 * `"gasmix::air/-10C/0.8atm/0.30relhumidity"`
 
-    Another gas mixture, using the shorthand `air` for standard air. The `/0.30relhumidity` is used to water to reflect a 30% relative humidity.
+    Another gas mixture, using the shorthand `air` for standard air. The `/0.30relhumidity` is used to embed a bit of water (H and O atoms), reflecting a 30% relative humidity.
 
 * `"Ge_sg227.ncmat;mos=20.0arcmin;dir1=@crys_hkl:5,1,1@lab:0,0,1;dir2=@crys_hkl:0,-1,1@lab:0,1,0"`
 
