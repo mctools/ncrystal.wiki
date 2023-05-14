@@ -32,7 +32,7 @@ Examples:
 So when configuring NCrystal with CMake, one might specify this like:
 
 ```
-cmake <other options here> -DBUILTIN_PLUGIN_LIST="jchadwick:CoolStuff::develop;/some/where/ncplugin-FunnyStuff;jchadwick:AmazingStuff"
+cmake <other options here> -DNCRYSTAL_BUILTIN_PLUGINS="jchadwick:CoolStuff::develop;/some/where/ncplugin-FunnyStuff;jchadwick:AmazingStuff"
 ```
 
 ## Which plugins are available?

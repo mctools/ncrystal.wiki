@@ -1,24 +1,50 @@
 
-At its core, the NCrystal is a standalone library which, based on user-configuration choices and appropriate [[data files|Data-library]] (see below), can provide information and modelling relevant to thermal neutron transport through crystals and other materials. For instance, this means that NCrystal provides interaction cross sections as well as the capability to generate randomised scatterings, for example in the form of appropriately selected energy transfers or scattering angles/output directions.
+At its core, NCrystal is a standalone library which, based on user-configuration choices and appropriate [[data files|Data-library]] (see below), can provide information and modelling relevant to thermal neutron transport through crystals and other materials. This means that NCrystal provides both interaction cross sections and the capability to sample the final states arising from scattering events.
 
 Intended to be as highly embeddable and widely useful as possible, NCrystal facilitates a variety of interfaces, so users might access its capabilities using whatever tool or interface is most suited for their needs:
 
-* From C, C++ or Python code (see examples: [C](../blob/master/examples/ncrystal_example_c.c), [C++](../blob/master/examples/ncrystal_example_cpp.cc), [Python](../blob/master/examples/ncrystal_example_py)).
-* From the command-line using the `ncrystal_inspectfile` command. Run
-  `ncrystal_inspectfile --help for more instructions.
-* From a simulation tool which already has NCrystal interfaces. Currently this
-  means [Geant4](https://geant4.web.cern.ch/) ([see example](../blob/master/examples/ncrystal_example_g4sim.cc)) and [McStas](http://mcstas.org/) (see
-  instructions in [README](../blob/master/README) file).
+* From Python code:
+  * See [Python](../blob/master/examples/ncrystal_example_py)) example, and refer to example Jupyter notebooks at https://github.com/mctools/ncrystal-notebooks
+* From C++ code:
+  * See [C++ example](../blob/master/examples/ncrystal_example_cpp.cc)
+* From C code:
+* From the command-line using the `nctool` command.
+  * Run `nctool --help` for more instructions.
+  * A bunch of other command-line tools exist as well, all called something like `ncrystal_xxx`.
+* From a simulation tool which already has NCrystal interfaces. This includes for instance
+  * [OpenMC](https://docs.openmc.org/)
+    Refer to OpenMC instructions in the [README](../blob/master/README).
+  * [McStas](http://mcstas.org/)
+    Refer to McStas instructions in the [README](../blob/master/README) file.
+  * [Geant4](https://geant4.web.cern.ch/)
+    Refer to Geant4 instructions in the [README](../blob/master/README) file and checkout [an example](../blob/master/examples/ncrystal_example_g4sim.cc).
 
-A very important feature is that NCrystal provides a uniform string-based configuration syntax (see below), shared by all of the above interfaces. That means that it is possible to investigate a material configuration from within any of the above options, before then proceeding to use it in another. For instance, it is possible to use standard NCrystal command line tools to quickly inspect and tune a material configuration before using the resulting material in a more complicated setup (perhaps inside Geant4 or McStas). Or, one might investigate a setup interactively with Python
+A very important feature is that NCrystal provides a uniform string-based configuration syntax (see below), shared by all of the above interfaces. That means it is possible to investigate a material configuration in any of the contexts outlined above, before then proceeding to use it in another. For instance, it is possible to use standard NCrystal command line tools to quickly inspect and tune a material configuration before using the resulting material in a more complicated setup (perhaps inside an application such as OpenMC, Geant4, or McStas). Or, one might investigate a setup interactively with Python.
+
+Additionally, NCrystal contains an ever expanding Python API with various NCrystal-related utilities. For examples of how to use this API, several Jupyter-Lab notebooks available are available [in this repo](https://github.com/mctools/ncrystal-notebooks).
 
 # Setting up
 
-Assuming you (or someone else) have already [[installed NCrystal|Get-NCrystal]], you should source the `setup.sh` script found among the installed files in order to use it (you might put a line like `. /somewhere/myncrystal/setup.sh` in your `.bashrc` file to have this done always. You can then run the following command in order to verify the validity of your installation:
+To start with, verify that NCrystal was found and is working correctly by running the command (NOTE: `nctool` used to be called `ncrystal_inspectfile` and that later name is for now still a valid alias for `nctool`):
+```
+nctool --test
+```
+Alternatively you can do the test from Python code as well:
+```
+import NCrystal as NC
+NC.test()
+```
+If any of the preceeding testcommands the test fails, it might be that your installation of NCrystal needs to be activated, which can often be done by sourcing the `setup.sh` script found among the installed files in order to use it (you can put a line like `. /somewhere/myncrystal/setup.sh` in your `.bashrc` or other similar file to have this done always. You can then try to run the test above again.
 
- ```ncrystal_inspectfile --test```
-
-For something a bit more visual, you can also try to run `ncrystal_inspectfile Al_sg225.ncmat` to visualise cross-sections and scatterings of polycrystalline aluminium. You can also run `ncrystal_inspectfile --browse` to see a list of available files (and checkout the [[Data-library]]).
+Note that, once activated, you can get a summary of the paths etc. of your NCrystal installation by running:
+```
+ncrystal-config -s
+```
+For something a bit more visual, you can also try to visualise cross-sections and scatterings of polycrystalline (or, powdered) aluminium:
+```
+nctool Al_sg225.ncmat
+```
+You can also run `nctool --browse` to see a list of available files (and you should checkout the [[Data-library]] if you haven't done so already).
 
 # Uniform material configuration syntax
 

@@ -4,7 +4,7 @@ Although NCrystal supports a free-gas model for neutron scattering, it has until
 
 The [NCrystal v3.2.0 release](https://github.com/mctools/ncrystal/releases/tag/v3.2.0) makes this a lot easier, allowing the user to simply decribe a gas mixture in the cfg-string. Based on the ideal gas model and Dalton's law of partial pressures (for multi-component gasses), NCrystal will then calculate resulting density and atomic composition and set up a material accordingly.
 
-The following cfg-string examples with comments should hopefully make it obvious how to use these new features:
+The following cfg-string examples with comments should hopefully make it obvious how to use these new features. But note that unless `massfractions` are explicitly requested, by-molar (same as by-volume) fractions are assumed:
 
 * `"gasmix::CO2"` : Single component CO₂ gas at P=1atm and T=20℃.
 * `"gasmix::He/10bar"` : single component CO₂ gas at P=10bar and T=20℃.
@@ -17,7 +17,7 @@ The following cfg-string examples with comments should hopefully make it obvious
 
 At present, the physics of the resulting material is simply modelled as a free gas of individual atoms, although it is not inconceivable that this could be further improved in the future.
 
-At a technical level, the above features are implemented as an NCrystal TextData factory. In other words, a small dedicated plugin named `gasmix` parses and analyses the request and produces corresponding NCMAT data which is then passed on to the rest of NCrystal. To see the intermediate NCMAT data, use the `--extract` flag of `ncrystal_inspectfile`:
+At a technical level, the above features are implemented as an NCrystal TextData factory. In other words, a small dedicated plugin named `gasmix` parses and analyses the request and produces corresponding NCMAT data which is then passed on to the rest of NCrystal. To see the intermediate NCMAT data, you can print it in Python like `print(NC.createTextData("gasmix:CO2").rawData)`, or you can use the `--extract` flag of `ncrystal_inspectfile`:
 
 ```
 $> ncrystal_inspectfile --extract "gasmix::0.35xAr+0.5xCO2+0.15xCF4/2bar"

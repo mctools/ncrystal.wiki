@@ -5,8 +5,9 @@ _This page last updated with NCrystal release v3.5.80 (the historical NCrystal-v
 
 If you do not find a given material below you can [request help creating such a file](https://github.com/mctools/ncrystal/issues/new?assignees=&labels=data+library&template=request-for-new-material.md&title=Request+for+new+material+%3A+%3C%3CMATERIALNAMEHERE%3E%3E).
 
-You might also find some additional (both validated and unvalidated/incomplete) materials in the [ncrystal-extra](https://github.com/mctools/ncrystal-extra/) repository.
+Note that for gas-mixtures, you can simply use a cfg-string like `"gasmix::0.72xCO2+0.28xAr/massfractions/3bar/250K"` or `"gasmix::air/-10C/0.8atm/0.30relhumidity"`, and the relevant material will be generated on-the-fly. See [[this page|Announcement-Release3.2.0]] for more examples and syntax.
 
+You might also find some additional (both validated and unvalidated/incomplete) materials in the [ncrystal-extra](https://github.com/mctools/ncrystal-extra/) repository.
 
 | Data file<br/>(.ncmat) | Properties  |  Plots & validation |
 | --- | --- | --- |
