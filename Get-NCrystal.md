@@ -1,5 +1,5 @@
 
-There are various manners in which one might acquire NCrystal. We mention a few here.
+There are various manners in which one might acquire NCrystal. We mention a few on this page. No matter how you get it, proceed to the After installation, you are ready to [[Using-NCrystal]] page afterwards.
 
 # 1. Install via conda
 
@@ -20,8 +20,6 @@ First step in installing NCrystal is to download the source distribution. Most u
 ## 2.2 Building the source and installing
 
 Please refer to the instructions in the [INSTALL](../blob/master/INSTALL) file which comes with the source distribution. Note that most users will need [CMake](https://cmake.org/) installed (v3.10.0 or later), a C/C++ compiler with C++11 support, and Python (v3.6+ or later) in order to proceed.
-
-After installation, you are ready to [[use NCrystal|Using-NCrystal]]
 
 # 3. Get it along with some other software.
 
