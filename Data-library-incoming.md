@@ -9,6 +9,8 @@ Note that for gas-mixtures, you can simply use a cfg-string like `"gasmix::0.72x
 
 You might also find some additional (both validated and unvalidated/incomplete) materials in the [ncrystal-extra](https://github.com/mctools/ncrystal-extra/) repository.
 
+**Note: Some of the images at the bottom of this page are currently not displaying correctly. This will be fixed in the near future.**
+
 | Data file<br/>(.ncmat) | Properties  |  Plots & validation |
 | --- | --- | --- |
 | [AcrylicGlass_C5O2H8](./datalib_incoming/AcrylicGlass_C5O2H8.ncmat) | State: Solid (amorphous)<br/>&rho; = 1.18 g/cm&sup3;<br/>&rho;<sub>n</sub> = 0.1065 atoms/Å&sup3;<br/><br/>Inelastic models:<br/>&nbsp;&nbsp;53.3% H: [VDOS](./datalib_incoming/AcrylicGlass_C5O2H8.ncmat.VDOS_H.pdf)<br/>&nbsp;&nbsp;33.3% C: Debye model<br/>&nbsp;&nbsp;13.3% O: Debye model<br/><br/>[Full info dump](./datalib_incoming/AcrylicGlass_C5O2H8.ncmat.inspect_dump.txt) | <a href="./datalib_incoming/AcrylicGlass_C5O2H8.ncmat.inspect.pdf"><img style="width:100%" src="./datalib_incoming/AcrylicGlass_C5O2H8.ncmat.inspect-page1.png" title="Output of running &quot;nctool -a --pdf&quot; on AcrylicGlass_C5O2H8.ncmat"/></a><br/> |
