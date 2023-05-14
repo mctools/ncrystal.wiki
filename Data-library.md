@@ -9,6 +9,7 @@ Note that for gas-mixtures, you can simply use a cfg-string like `"gasmix::0.72x
 
 You might also find some additional (both validated and unvalidated/incomplete) materials in the [ncrystal-extra](https://github.com/mctools/ncrystal-extra/) repository.
 
+**Note: Some of the images at the bottom of this page are currently not displaying correctly. This will be fixed in the near future.**
 
 | Data file<br/>(.ncmat) | Properties  |  Plots & validation |
 | --- | --- | --- |
