@@ -2,7 +2,7 @@
 
 NCrystal release v2.2.0 (December 2020) introduces support for plugins. This is mainly intended to provide a mechanism with which one can extend the existing NCrystal features, for instance by introducing new or alternative physics models, or adding support for new file formats.
 
-The wiki page [[PluginsDevelopment]] contains information for people who would like to develop new plugins. Each plugin will be developed in a separate git repository and have a unique name. To enable a given plugin there are two approaches, dynamic and static, as explained in the following sections. For debugging purposes, the command `ncrystal_inspectfile --plugins` can be used to print a list of enabled plugins.
+The wiki page [[PluginsDevelopment]] contains information for people who would like to develop new plugins. Each plugin will be developed in a separate git repository and have a unique name. To enable a given plugin there are two approaches, dynamic and static, as explained in the following sections. For debugging purposes, the command `nctool --plugins` can be used to print a list of enabled plugins (NOTE: the `nctool` command  was formerly known as `ncrystal_inspectfile`).
 
 ## Dynamic plugins
 
