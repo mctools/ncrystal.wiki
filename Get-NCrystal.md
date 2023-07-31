@@ -22,10 +22,10 @@ python3 -mpip install ncrystal
 Again, this should give you a fully-functional NCrystal release. The one exception is that the NCrystal CMake files are not automatically found by downstream CMake-based projects. To make it work, one must add the path returned by the command `ncrystal-config --show cmakedir` to the `CMAKE_PREFIX_PATH` environment variable, or alternatively embed this logic inside the downstream CMake files. This can for instance, be done by replacing a simple `find_package(NCrystal REQUIRED)` statement with the following slightly more elaborate code which cause CMake to query the `ncrystal-config` command for the appropriate `NCrystal_DIR` setting:
 
 ```
-  execute_process( COMMAND ncrystal-config --show cmakedir
-                   OUTPUT_VARIABLE NCrystal_DIR
-                   OUTPUT_STRIP_TRAILING_WHITESPACE )
-  find_package(NCrystal REQUIRED)
+execute_process( COMMAND ncrystal-config --show cmakedir
+                 OUTPUT_VARIABLE NCrystal_DIR
+                 OUTPUT_STRIP_TRAILING_WHITESPACE )
+find_package(NCrystal REQUIRED)
 ```
 
 # 2. Install from source
