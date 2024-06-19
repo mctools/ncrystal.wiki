@@ -223,7 +223,7 @@ the *sab* field are ordered as indicated here:
 
 ```
   sab    S(a1,b1) S(a2,b1) S(a3,b1) ... S(aA,b1)
-         S(a1,b2) S(a2,b2) S(a3,b3) ... S(aA,b2)
+         S(a1,b2) S(a2,b2) S(a3,b2) ... S(aA,b2)
          ...
          S(a1,bB) S(a2,bB) S(a3,bB) ... S(aA,bB)
 ```
