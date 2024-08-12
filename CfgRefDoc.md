@@ -1,6 +1,6 @@
 # NCrystal cfg-parameters reference documentation
 <!-- WARNING: PAGE AUTOMATICALLY GENERATED DO NOT EDIT DIRECTLY -->
-Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generated with NCrystal release v3.1.0.
+Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generated with NCrystal release v3.9.0.
 
 
 ## Base parameters
@@ -9,7 +9,7 @@ Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generat
 
 > **Type:** string  
 > **Default value:** ""  
-> **Description:** Modify atomic definitions if supported (in practice this is unlikely to be supported by anything except NCMAT data). The string must follow a syntax identical to that used in @ATOMDB sections of NCMAT file (cf. https://github.com/mctools/ncrystal/wiki/NCMAT-format), with a few exceptions explained here: First of all, semicolons (':') are interpreted as whitespace characters, which might occasionally be useful (e.g. on the command line). Next, '@' characters play the role of line separators. Finally, when used with an NCMAT file that already includes an internal @ATOMDB section, the effect will essentially be to combine the two sections by appending the atomdb lines from this cfg parameter to the lines already present in the input data. The exception is the case where the cfg parameter contains an initial line with the single word "nodefaults" the effect of which will always be the same as if it was placed on the very first line in the @ATOMDB section (i.e. NCrystal's internal database of elements and isotopes will be ignored).  
+> **Description:** Modify atomic definitions if supported (in practice this is unlikely to be supported by anything except NCMAT data). The string must follow a syntax identical to that used in @ATOMDB sections of NCMAT file (cf. https://github.com/mctools/ncrystal/wiki/NCMAT-format), with a few exceptions explained here: First of all, colons (':') are interpreted as whitespace characters, which might occasionally be useful (e.g. on the command line). Next, '@' characters play the role of line separators. Finally, when used with an NCMAT file that already includes an internal @ATOMDB section, the effect will essentially be to combine the two sections by appending the atomdb lines from this cfg parameter to the lines already present in the input data. The exception is the case where the cfg parameter contains an initial line with the single word "nodefaults" the effect of which will always be the same as if it was placed on the very first line in the @ATOMDB section (i.e. NCrystal's internal database of elements and isotopes will be ignored).  
 
 </details>
 
@@ -68,7 +68,7 @@ Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generat
 
 > **Type:** boolean  
 > **Default value:** 1  
-> **Description:** If enabled, incoherent elastic scatteringcomponents will be included for solid materials.  
+> **Description:** If enabled, incoherent elastic scattering components will be included for solid materials.  
 
 </details>
 
