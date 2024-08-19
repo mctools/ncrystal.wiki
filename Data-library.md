@@ -1,3 +1,9 @@
+<style>
+.ncdatalibtable table th:first-of-type { width: 33% }
+.ncdatalibtable table th:nth-of-type(2) { width: 34% }
+.ncdatalibtable table th:nth-of-type(3) { width: 33% }
+</style>
+
 _This page last updated with NCrystal release v3.9.2.
 
 *NB: Please also check [here](https://github.com/mctools/ncrystal/tree/master/data) for the actual version-controlled data files.*
