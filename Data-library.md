@@ -1,10 +1,4 @@
-<style>
-.ncdatalibtable table th:first-of-type { width: 33% }
-.ncdatalibtable table th:nth-of-type(2) { width: 34% }
-.ncdatalibtable table th:nth-of-type(3) { width: 33% }
-</style>
-
-_This page last updated with NCrystal release v3.9.2.
+_This page last updated with NCrystal release v3.9.2_
 
 *NB: Please also check [here](https://github.com/mctools/ncrystal/tree/master/data) for the actual version-controlled data files.*
 
@@ -17,7 +11,7 @@ You might also find some additional (both validated and unvalidated/incomplete) 
 You can also consult the "cookbook" of dgcode, which provides many recipes for NCrystal materials: https://mctools.github.io/simplebuild-dgcode/matcookbook.html
 
 
-| Data file<br/>(.ncmat) | Properties  |  Plots & validation |
+| Data file<br/>(.ncmat) | <div style="width:33%"><div style="width:290px">property</div>Properties<//div> |  <div style="width:290px">Plots & validation</div> |
 | --- | --- | --- |
 | [AcrylicGlass_C5O2H8](./datalib/AcrylicGlass_C5O2H8.ncmat) | State: Solid (amorphous)<br/>&rho; = 1.18 g/cm&sup3;<br/>&rho;<sub>n</sub> = 0.1065 atoms/Å&sup3;<br/><br/>Inelastic models:<br/>&nbsp;&nbsp;53.3% H: [VDOS](./datalib/AcrylicGlass_C5O2H8.ncmat.VDOS_H.pdf)<br/>&nbsp;&nbsp;33.3% C: Debye model<br/>&nbsp;&nbsp;13.3% O: Debye model<br/><br/>[Full info dump](./datalib/AcrylicGlass_C5O2H8.ncmat.inspect_dump.txt) | <a href="./datalib/AcrylicGlass_C5O2H8.ncmat.inspect.pdf"><img style="width:100%" src="./datalib/AcrylicGlass_C5O2H8.ncmat.inspect-page1.png" title="Output of running &quot;nctool -a --pdf&quot; on AcrylicGlass_C5O2H8.ncmat"/></a><br/> |
 | [AgBr_sg225_SilverBromide](./datalib/AgBr_sg225_SilverBromide.ncmat) | State: Solid (crystalline)<br/>Structure: F&nbsp;m&nbsp;-3&nbsp;m&nbsp;(225)<br/>&rho; = 6.477 g/cm&sup3;<br/>&rho;<sub>n</sub> = 0.04155 atoms/Å&sup3;<br/><br/>Inelastic models:<br/>&nbsp;&nbsp;50% Br: [VDOS](./datalib/AgBr_sg225_SilverBromide.ncmat.VDOS_Br.pdf)<br/>&nbsp;&nbsp;50% Ag: [VDOS](./datalib/AgBr_sg225_SilverBromide.ncmat.VDOS_Ag.pdf)<br/><br/>[Full info dump](./datalib/AgBr_sg225_SilverBromide.ncmat.inspect_dump.txt) | <a href="./datalib/AgBr_sg225_SilverBromide.ncmat.inspect.pdf"><img style="width:100%" src="./datalib/AgBr_sg225_SilverBromide.ncmat.inspect-page1.png" title="Output of running &quot;nctool -a --pdf&quot; on AgBr_sg225_SilverBromide.ncmat"/></a><br/><a href="./datalib/AgBr_sg225_SilverBromide.ncmat.onlinedbval.pdf"><img style="width:100%" src="./datalib/AgBr_sg225_SilverBromide.ncmat.onlinedbval.png" title="Verify crystal structure against with online DBs"/></a><br/> |
