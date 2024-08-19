@@ -1,3 +1,9 @@
+<style>
+.ncdatalibtable table th:first-of-type { width: 33% }
+.ncdatalibtable table th:nth-of-type(2) { width: 34% }
+.ncdatalibtable table th:nth-of-type(3) { width: 33% }
+</style>
+
 _This page last updated with NCrystal release v3.9.2_
 
 *NB: Please also check [here](https://github.com/mctools/ncrystal/tree/master/data) for the actual version-controlled data files.*
@@ -10,7 +16,9 @@ You might also find some additional (both validated and unvalidated/incomplete) 
 
 You can also consult the "cookbook" of dgcode, which provides many recipes for NCrystal materials: https://mctools.github.io/simplebuild-dgcode/matcookbook.html
 
-| <div style="width:33%">Data file<br/>(.ncmat)</div> | <div style="width:34%">Properties</div> |  <div style="width:34%">Plots & validation</div> |
+<DIV CLASS="ncdatalibtable">
+
+| Data file<br/>(.ncmat) | Properties |  Plots & validation |
 | --- | --- | --- |
 | [AcrylicGlass_C5O2H8](./datalib/AcrylicGlass_C5O2H8.ncmat) | State: Solid (amorphous)<br/>&rho; = 1.18 g/cm&sup3;<br/>&rho;<sub>n</sub> = 0.1065 atoms/Å&sup3;<br/><br/>Inelastic models:<br/>&nbsp;&nbsp;53.3% H: [VDOS](./datalib/AcrylicGlass_C5O2H8.ncmat.VDOS_H.pdf)<br/>&nbsp;&nbsp;33.3% C: Debye model<br/>&nbsp;&nbsp;13.3% O: Debye model<br/><br/>[Full info dump](./datalib/AcrylicGlass_C5O2H8.ncmat.inspect_dump.txt) | <a href="./datalib/AcrylicGlass_C5O2H8.ncmat.inspect.pdf"><img style="width:100%" src="./datalib/AcrylicGlass_C5O2H8.ncmat.inspect-page1.png" title="Output of running &quot;nctool -a --pdf&quot; on AcrylicGlass_C5O2H8.ncmat"/></a><br/> |
 | [AgBr_sg225_SilverBromide](./datalib/AgBr_sg225_SilverBromide.ncmat) | State: Solid (crystalline)<br/>Structure: F&nbsp;m&nbsp;-3&nbsp;m&nbsp;(225)<br/>&rho; = 6.477 g/cm&sup3;<br/>&rho;<sub>n</sub> = 0.04155 atoms/Å&sup3;<br/><br/>Inelastic models:<br/>&nbsp;&nbsp;50% Br: [VDOS](./datalib/AgBr_sg225_SilverBromide.ncmat.VDOS_Br.pdf)<br/>&nbsp;&nbsp;50% Ag: [VDOS](./datalib/AgBr_sg225_SilverBromide.ncmat.VDOS_Ag.pdf)<br/><br/>[Full info dump](./datalib/AgBr_sg225_SilverBromide.ncmat.inspect_dump.txt) | <a href="./datalib/AgBr_sg225_SilverBromide.ncmat.inspect.pdf"><img style="width:100%" src="./datalib/AgBr_sg225_SilverBromide.ncmat.inspect-page1.png" title="Output of running &quot;nctool -a --pdf&quot; on AgBr_sg225_SilverBromide.ncmat"/></a><br/><a href="./datalib/AgBr_sg225_SilverBromide.ncmat.onlinedbval.pdf"><img style="width:100%" src="./datalib/AgBr_sg225_SilverBromide.ncmat.onlinedbval.png" title="Verify crystal structure against with online DBs"/></a><br/> |
@@ -144,3 +152,5 @@ You can also consult the "cookbook" of dgcode, which provides many recipes for N
 | [ZrO2_sg14_Zirconia](./datalib/ZrO2_sg14_Zirconia.ncmat)<br/><sub> Note: file contains embedded configuration "dcutoff=0.2"</sub> | State: Solid (crystalline)<br/>Structure: P&nbsp;21/c&nbsp;(14)<br/>&rho; = 5.82 g/cm&sup3;<br/>&rho;<sub>n</sub> = 0.08534 atoms/Å&sup3;<br/><br/>Inelastic models:<br/>&nbsp;&nbsp;66.7% O: [VDOS](./datalib/ZrO2_sg14_Zirconia.ncmat.VDOS_O.pdf)<br/>&nbsp;&nbsp;33.3% Zr: [VDOS](./datalib/ZrO2_sg14_Zirconia.ncmat.VDOS_Zr.pdf)<br/><br/>[Full info dump](./datalib/ZrO2_sg14_Zirconia.ncmat.inspect_dump.txt) | <a href="./datalib/ZrO2_sg14_Zirconia.ncmat.inspect.pdf"><img style="width:100%" src="./datalib/ZrO2_sg14_Zirconia.ncmat.inspect-page1.png" title="Output of running &quot;nctool -a --pdf&quot; on ZrO2_sg14_Zirconia.ncmat"/></a><br/><a href="./datalib/ZrO2_sg14_Zirconia.ncmat.onlinedbval.pdf"><img style="width:100%" src="./datalib/ZrO2_sg14_Zirconia.ncmat.onlinedbval.png" title="Verify crystal structure against with online DBs"/></a><br/> |
 | [Zr_sg194](./datalib/Zr_sg194.ncmat) | State: Solid (crystalline)<br/>Structure: P&nbsp;63/m&nbsp;m&nbsp;c&nbsp;(194)<br/>&rho; = 6.506 g/cm&sup3;<br/>&rho;<sub>n</sub> = 0.04295 atoms/Å&sup3;<br/><br/>Inelastic models:<br/>&nbsp;&nbsp;100% Zr: [VDOS](./datalib/Zr_sg194.ncmat.VDOS_Zr.pdf)<br/><br/>[Full info dump](./datalib/Zr_sg194.ncmat.inspect_dump.txt) | <a href="./datalib/Zr_sg194.ncmat.inspect.pdf"><img style="width:100%" src="./datalib/Zr_sg194.ncmat.inspect-page1.png" title="Output of running &quot;nctool -a --pdf&quot; on Zr_sg194.ncmat"/></a><br/><a href="./datalib/Zr_sg194.ncmat.onlinedbval.pdf"><img style="width:100%" src="./datalib/Zr_sg194.ncmat.onlinedbval.png" title="Verify crystal structure against with online DBs"/></a><br/><a href="./datalib/Zr_sg194_datacmp.pdf"><img style="width:100%" src="./datalib/Zr_sg194_datacmp.png" title="Validation against EXFOR 30468008"/></a><br/> |
 | [void](./datalib/void.ncmat) | State: Unknown<br/>&rho; = 1e-200 g/cm&sup3;<br/>&rho;<sub>n</sub> = 5.974e-201 atoms/Å&sup3;<br/><br/>Inelastic models:<br/>&nbsp;&nbsp;100% H: Sterile<br/><br/>[Full info dump](./datalib/void.ncmat.inspect_dump.txt) | <a href="./datalib/void.ncmat.inspect.pdf"><img style="width:100%" src="./datalib/void.ncmat.inspect-page1.png" title="Output of running &quot;nctool -a --pdf&quot; on void.ncmat"/></a><br/> |
+
+</DIV>
