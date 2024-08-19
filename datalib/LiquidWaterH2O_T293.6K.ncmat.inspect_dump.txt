@@ -1,7 +1,8 @@
+NCrystal WARNING: Discarding 52 edges of provided kernel data due to missing S values.
 ----------------------------------------------------------------------------------------------------
 ------------------------------------   NCrystal Material Info   ------------------------------------
 ----------------------------------------------------------------------------------------------------
-Data source: /home/tkittel/work/tk_dgcode/install/data/NCData/LiquidWaterH2O_T293.6K.ncmat
+Data source: stdlib::LiquidWaterH2O_T293.6K.ncmat
 ----------------------------------------------------------------------------------------------------
 Density : 0.9982 g/cm3, 0.100104 atoms/Aa^3
 ----------------------------------------------------------------------------------------------------
@@ -26,7 +27,6 @@ State of matter: Liquid
 Dynamic info for H (66.6667%):
    type: S(alpha,beta)
    egrid: auto -> 4.02 eV
-NCrystal WARNING: Discarding 52 edges of provided kernel data due to missing S values.
    alpha-grid   : 1.00145e-05 -> 517.559 (189 points)
    beta-grid    : -158.097 -> 158.097 (595 points)
    S(alpha,beta): 112455 points, S_max = 505278
