@@ -7,7 +7,7 @@ The [NCrystal v3.2.0 release](https://github.com/mctools/ncrystal/releases/tag/v
 The following cfg-string examples with comments should hopefully make it obvious how to use these new features. But note that unless `massfractions` are explicitly requested, by-molar (same as by-volume) fractions are assumed:
 
 * `"gasmix::CO2"` : Single component CO₂ gas at P=1atm and T=20℃.
-* `"gasmix::He/10bar"` : single component CO₂ gas at P=10bar and T=20℃.
+* `"gasmix::He/10bar"` : single component He gas at P=10bar and T=20℃.
 * `"gasmix::0.7xCO2+0.3xAr/1.5atm/250K"` : 70-30 CO₂-Ar mix by molecular molar fractions (at P=1.5atm, T=250K). Notice that for technical reasons `*` is not allowed in such strings, so a lower-case `x` is used as multiplication symbol in components like `0.7xCO2`. Also note that under the ideal gas model, molar fractions and volume fractions are the same thing.
 * `"gasmix::0.72xCO2+0.28xAr/massfractions/1.5atm/250K"` : similar mix specified with molecular mass fractions
 * `"gasmix::0.7xCO2+0.3xAr/0.001relhumidity"` : 70-30 CO₂-Ar mix with 0.1% relative humidity (at P=1atm, T=20℃). The specification of relative humidity results in an H₂O component being added to the mix, where water's saturated vapour pressure curve is internally based on formulas from [doi:10.1175/JAMC-D-17-0334.1](https://doi.org/10.1175/JAMC-D-17-0334.1) which should at the very least be precise for -100℃-200℃.

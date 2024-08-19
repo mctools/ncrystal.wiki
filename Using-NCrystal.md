@@ -104,7 +104,7 @@ Here are some examples of configuration strings and their results:
 
 * `"phases<0.1*PbS_sg225_LeadSulfide.ncmat&0.9*Epoxy_Araldite506_C18H20O3.ncmat>;temp=296K"`
 
-    This defines a multi-phase material, using the syntax `"phases<FRAC1*CFG1&..&FRACN*CFGN>[;COMMONCFG]"`. Note that the indicated fractions are assumed to by volume fractions, and must sum to 1.
+    This defines a multi-phase material, using the syntax `"phases<FRAC1*CFG1&..&FRACN*CFGN>[;COMMONCFG]"`. Note that the indicated fractions are assumed to be volume fractions, and must sum to 1.
 
 ## Full list of available parameters
 
