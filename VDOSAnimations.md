@@ -6,4 +6,4 @@ When NCrystal v2.0.0 was released, we made a few animations of how the different
 * [Aluminium](vdosanim/vdosanim_Al.webm)
 * [Polyethylene](vdosanim/vdosanim_PE.webm) ([zoomed](vdosanim/vdosanim_PE_zoom.webm))
 * [Graphite](vdosanim/vdosanim_graphite.webm)
-* [Aluminium](vdosanim/vdosanim_Al.webm)
+* [Vanadium](vdosanim/vdosanim_V.webm)
