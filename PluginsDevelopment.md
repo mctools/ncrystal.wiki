@@ -1,98 +1,92 @@
 # Plugins: Developer instructions
 
-Before proceeding, please read the [[Plugins]] page about how one can enable plugins (this is fast), and
-read the [customphysics.cc](../blob/master/examples/ncrystal_example_customphysics.cc) example carefully (this takes a bit longer).
-The `customphysics.cc` example is important, since it contains all the elements needed to extend and modify the neutron scattering physics produced by NCrystal, including custom Scatter classes and factories. However, it does so with everything hardcoded within a single C++ file, and does not answer the question of how one can enable the physics in another context (e.g. when running McStas or Geant4) or how to share the customisations with other users (including the NCrystal developers). Hence the need for a dedicated plugin mechanism and workflow which will be described on this page.
+The [NCrystal source repository](https://github.com/mctools/ncrystal) contains two example plugins, which can serve as skeletons for how one is expected to create a given plugin. Notice that the development of plugins is a somewhat advanced feature, and it is assumed that all plugin developers have at least a basic familiarity with NCrystal, Python, and optionally C++ (C++ might not be needed if your plugin is merely serving up new NCMAT data files).
 
-As described on the [[Plugins]] page, NCrystal plugins can either be compiled separately from NCrystal itself, loaded dynamically at runtime, or they can be compiled directly into the main NCrystal library. In order for all of this to work easily, there is a bit of boilerplate CMake, C++ and C-code which has to be written in a very specific manner. It is additionally likely that the required boiler-plate code could change slightly in the future. For that reason, it is best to develop plugins by using the [ncplugin-template](https://github.com/mctools/ncplugin-template) repository as a starting point, and preferably by using the GitHub [fork](https://guides.github.com/activities/forking/) mechanism. That way, NCrystal developers can easily keep track of available plugins and provide fixes as pull-requests to the plugin developers, in case future changes to core NCrystal code would otherwise make the plugins stop working. Of course, it is highly recommended to [get in touch](https://github.com/mctools/ncrystal/wiki/Contact) with the NCrystal developers before starting your plugin, so we are aware of the plugin you are developing and can provide feedback, etc.
+Of course, it is highly recommended to [get in touch](https://github.com/mctools/ncrystal/wiki/Contact) with the NCrystal developers before getting too far on developing your plugin, so we are aware of the plugin you are developing and can provide feedback, etc.
 
-It is assumed that all plugin developers have at least a basic familiarity with NCrystal, C++, and build systems. Additionally, it is an advantage to be comfortable with CMake, Python, and the command line on either Linux or OSX. If you think you lack the necessary skills, it might obviously be best if you have a colleague or supervisor nearby who can help you get started and provide guidance when/if you get stuck on something.
+No matter what kind of plugin you want to provide, you must first pick a name for your plugin! For consistency, try to pick a name which is unique, clear, and concise, and consists only of characters in the english alphabet (a-z, both upper and lower cased characters allowed). Prefer CamelCasing. Example names of hypothetical (not actual) plugins could be `CohInelasESS` (coherent-inelastic models developed at ESS), `SANSJC` (small angle neutron scattering models, developed by James Chadwick), `LoadHKLFmtXYZ` (.hkl file format support, developed at XYZ institute), `ESSLowTData` (a plugin providing NCMAT files with special low-temperature materials for ESS). The name of your plugin can of course be changed later, but it is easier to simply pick a proper name to begin with.
 
-## First step: Picking a plugin name, forking the ncplugin-template library, first commit.
+Another important thing to do at this initial stage is to verify whether or not the license described in the 
+[LICENSE](../blob/main/examples/plugin/LICENSE) file used in the examples below, namely the Apache 2.0 license, is indeed the license under which your plugin code is intended to be distributed. If possible, we recommend that you stick with this license, because then it will be straight-forward to integrate all or some of your contribution into the core NCrystal repository at any point in the future if deemed useful. A good reason for wanting to change the license could for instance be that the plugin is planned to be developed using code copied from existing projects under different license terms. If that is the case, make sure you update the `LICENSE` file in your repository accordingly (usually you can of course still keep any newly written code under the Apache 2.0 license, just make sure it is clear which files are under a separate license).
 
-Pick a name for your plugin! For consistency, try to pick a name which is unique, clear, and concise, and consists only of characters in the english alphabet (a-z, both upper and lower cased characters allowed). Prefer CamelCasing. Example names of hypothetical (not actual) plugins could be `CohInelasESS` (coherent-inelastic models developed at ESS), `SANSJC` (small angle neutron scattering models, developed by James Chadwick), `LoadHKLFmtXYZ` (.hkl file format support, developed at XYZ institute). The name of your plugin can of course be changed later, but it is easier to simply pick a proper name to begin with.
+Of course, you should also make sure that the `README.md` file in your repository is updated appropriately, ensuring at a minimum that it describes what is provided by the plugin, with references for any physics equations, data sources, etc.
 
-Once you picked a good name, you can go ahead and fork the [ncplugin-template](https://github.com/mctools/ncplugin-template) repository. The name of your forked repository should be `ncplugin-<yourpluginname>`, e.g. `ncplugin-CohInelasESS` or `ncplugin-SANSJC`.
+## Case 1: A plugin providing extra NCMAT files.
 
-The first thing you should do *immediately* after forking (and cloning) the plugin template is that you should edit two files in the repo: `ncplugin_name.txt` and `README.md`. The `ncplugin_name.txt` should contain your chosen plugin name, and the contents of the `README.md` file should be completely replaced with text like the following (of course replace `CohInelasESS` with the name of your plugin and feel free to already from the beginning add a bit more info than the minimum below about what the plugin will provide):
+In the case where a plugin is merely intended to provide some extra static NCMAT files, writing and using the plugin is particularly easy - one must simply use the layout from [the example DummyDataPlugin](../tree/main/examples/plugin_dataonly), and then dump the relevant NCMAT files into the data directory (instead of the example `dummy.ncmat` file which is already there). Of course, one should decide on a suitable plugin name and replace `DummyDataPlugin` with the chosen name, both in the names of directories and inside the `pyproject.toml`.
 
-```markdown
-# The CohInelasESS plugin for NCrystal
+As a real example, take the actual plugin named `WaterData` (defined [here in sub-directory of the ncrystal-extra repository](https://github.com/mctools/ncrystal-extra/tree/master/pypkgs/ncrystal-plugin-WaterData)). It contains several NCMAT files for light and heavy water at different temperatures, that were deemed too large to reside in the standard data library of NCrystal. Let us see what happens if we install the plugin via pip. For this particular plugin, it is published on [PyPI](https://pypi.org/project/ncrystal-plugin-WaterData/), and we can simply install it with:
 
-This repository contains code for the NCrystal plugin named `CohInelasESS`.
+```
+pip install ncrystal-plugins-WaterData
+```
+If the plugin had not been published on PyPI, we could have installed it directly from the online Git repository:
+```
+pip install "git+https://github.com/mctools/ncrystal-extra#subdirectory=pypkgs/ncrystal-plugin-WaterData"
+```
+Note that the `#subdirectory=...` part is needed only because the plugin in this case is not located at the root of the repository.
 
-It is currently under development and not ready for general usage.
+No matter which of the two commands above was used, we should now have the `ncrystal-plugins-WaterData` package installed (verify with `pip list`), and ncrystal will automatically notice and activate it.
+
+Assuming we have also installed NCrystal itself, we can verify that the plugin is picked up correctly by running `nctool --plugins` which should give several lines of output, including a line for the `WaterData` plugin:
+
+```
+==> WaterData (dynamic from /some/where/../site-packages/ncrystal_plugin_WaterData/data)
+```
+If we also run `nctool --browse` we can see the data files provided by the plugin:
+
+```
+==> 32 files from "plugins" (/some/where/../site-packages/ncrystal_plugin_WaterData/data, priority=OnlyOnExplicitRequest):
+    plugins::WaterData/LiquidHeavyWaterD2O_T283.6K.ncmat
+    plugins::WaterData/LiquidHeavyWaterD2O_T293.6K.ncmat
+    <snip>
+    plugins::WaterData/LiquidWaterH2O_T600.0K.ncmat
+    plugins::WaterData/LiquidWaterH2O_T623.6K.ncmat
 ```
 
-You should immediately go ahead and commit and push the changes you made to `ncplugin_name.txt` and `README.md` to your repo, because until you do so the repo contents will be a bit confusing to everyone else. Later, when your plugin has actually seen real development, you should go back and edit the `README.md` file again, removing the `It is currently under development...` text, and instead adding a small presentation of what the plugin provides, the current state of the plugin development, and any other relevant information.
+Which means that the new data files are now available for usage in NCrystal cfg-strings, but one must not forget the `plugins::WaterData/` part of the filenames.
 
-Next, you should change the description of the repo at GitHub (otherwise it will keep describing itself as an example repo). So navigate to your repo at GitHub and click the small settings ("gear") icon next to where it says "About" on the right side of the main page, and fill in something more appropriate such as "Repository containing the CohInelasESS plugin for NCrystal".
+## Case 2: A plugin providing new algorithms
 
-A final important thing to do at this initial stage is to verify whether or not the license described in the `LICENSE` file, namely the Apache 2.0 license, is indeed the license under which your plugin code is intended to be distributed. If at all possible, we **strongly** recommend that you stick with this license, because then it will be straight-forward to integrate all or some of your code into the core NCrystal repository at any point in the future. A good reason for wanting to change the license could for instance be that the plugin is planned to be developed using code copied from existing projects under different license terms. If that is the case, make sure you update the `LICENSE` file in your repository accordingly (usually you can of course still keep any newly written code under the Apache 2.0 license, just make sure it is clear which files are under a separate license).
+A plugin can also provide new fundamental capabilities to NCrystal, including for instance the addition of new scattering physics, or the support for new input data formats. In these cases, however, the plugin must be written in C++, and compiled into a binary (shared library) in order to work. This is obviously a bit more advanced, and before going down that route one might wish to carefully peruse the [customphysics.cc](../blob/master/examples/ncrystal_example_customphysics.cc) example carefully, which is a small C++ application in which the C++ API is used directly to modify the physics. If you don' know C++, you should probably expect to first get at least a basic grasp of that language, or have colleague nearby who is ready to help out!
 
-# Next steps : the actual plugin development
+To get started, one should then go and look at 
+[the example DummyPlugin](../tree/main/examples/plugin) which is intended to serve as a skeleton and example of how one can modify the scattering physics of a material, and how one most likely will have to add a new custom data section to NCMAT files in order to handle this. So the recommended way to start a new plugin is to first to pick a unique CamelCased name of your plugin (here we will assume you chose `MyPluginName`), then clone the ncrystal repository, and copy the contents below the [examples/plugin](../tree/main/examples/plugin) folder to the root of your own new git repository (don't forget to give your repository a suitable name like perhaps `ncplugin-MyPluginName` or `ncrystal-plugin-MyPluginName`). Then edit the [ncplugin_name.txt](../blob/main/examples/plugin/ncplugin_name.txt) file and replace `DummyPlugin` with `MyPluginName`. You also need to edit the [pyproject.toml](../blob/main/examples/plugin/pyproject.toml) to replace `DummyPlugin` with `MyPluginName`.
 
-The plugin itself consists of C++ code in the `<reporoot>/src/` and `<reporoot>/include/` directories. File extensions should be .hh for header files and .cc for source files. Source (.cc) files should go in the `<reporoot>/src/` directory, while header (.hh) files can reside in both of the two directories. However, only header files in the `<reporoot>/include/` directory will be available for the testing/validation code in the `<reporoot>/testcode/` sub directory (the layout of the `testcode/` subdirectory will be discussed in the next section below).
-
-No matter the purpose of the plugin being developed, all C++ files in the plugin should include the header file `#include "NCrystal/NCPluginBoilerplate.hh"` which among other things defines the namespace macro `NCPluginNamespace` (and alias `NCP::`), into which all code should be encapsulated in order to avoid clashes between different plugins (it also includes NCrystal/NCrystal.hh and sets up the namespace alias `NC=NCrystal`). The file `<reporoot>/src/NCPluginBoilerplate.cc` is special. It provides implementation of certain boilerplate functions (by defining `NCPLUGIN_BOILERPLATE_CC` at the top of the file), and it provides an implementation of the function `void NCP::registerPlugin()`, in which the plugin must execute whatever code is needed to activate itself (usually this means registering a factory with NCrystal).
-
-To make it easy to get started, the template repository contains a silly example in which a plugin replaces the incoherent-elastic scattering physics of NCrystal with a dummy model. The model, implemented in the files `NCPhysicsModel.hh` and `NCPhysicsModel.cc`, can be activated by a custom section in NCMAT data. A factory implementation in `NCPluginFactory.cc` takes care of wrapping this physics model with the appropriate NCrystal interface class (a specialisation of the `NCrystal::ScatterIsotropic` class), and of combining the new physics model with existing physics models in NCrystal which are not replaced by the plugin. The factory is registered with NCrystal in the `void NCP::registerPlugin()` function.
-
-In principle, that is all it takes: Modify `NCPluginFactory.cc` code to change the logic of how to combine your new physics model with existing models in NCrystal, and modify `NCPhysicsModel.hh/.cc` to implement *your* model instead of the dummy one. Of course, do not let the `NCPhysicsModel.hh/.cc` become huge and unmaintainable - if your model is complicated, you should probably break it down and add new helper classes and utilities in additional files in `<reporoot>/src/` and `<reporoot>/include/`.
-
-If you decide you wish to provide any NCMAT files to users of your plugin, you can create the directory `<reporoot>/data` and put them there. To avoid clashes with files from different plugins, their name should start with `ncplugin-<yourpluginname>_`. Thus, if you have an .ncmat file describing a supermaterial and your plugin name is `SANSJC`, your file might be named `ncplugin-SANSJC_supermaterial.ncmat`. It might be worthwhile to note that the `nctool` command (formerly known as `ncrystal_inspectfile`) has `--plugins`, `--browse` and `--extract` options, which might come in handy when debugging availability of a plugin and its files.
-
-In addition to these files which are directly needed for the plugin itself, development of a new physics model is in practice likely to additionally involve a lot of scripts and code used to debug, benchmark, test, and validate the performance. Possible infrastructure for doing so is provided and discussed in the next section.
-
-# The testcode/ sub directory.
-
-The `<reporoot>/testcode/` directory contains example infrastructure which can be used to facilitate debugging, benchmarking, validation, and testing of the new plugin. In principle the files in this sub directory are not part of the plugin itself, and developers are free to reorganise the contents of the `testcode/` subdirectory (or even remove it completely, but then the `add_subdirectory(testcode)` line should also be removed from the `<reporoot>/CMakeLists.txt` file).
-
-The `testcode/` directory contains a CMake sub-project which adds:
-
-* A compiled C++ library (in the `testcode/src` and `testcode/include` directories) with additional common testing utilities. It also exports a few dedicated symbols in the `NCForPython.cc` file, which will be used to build Python hooks (see next item).
-* A python module (in the `testcode/python` subdirecotry) which contain common testing utilities. Specifically it also provides a python class `MyPhysicsModel` which provides access to the physics model developed in the plugin. It does so by accessing the C-functions defined in the `NCForPython.cc` file via the python ctypes module (to keep the bindings light-weight, feel free to use e.g. pybind11 instead for this connection if you wish and know how to).
-* C++ applications in `testcode/app_xxx` directories. Each directory must contain at least a `main.cc` file, and after build+install, the command will be available to run via the name `ncplugin_xxx`.
-* Python scripts in `testcode/scripts`. A script named yyy will be available to run via the name `ncplugin_yyy` after build+install.
-* Data files (e.g. .ncmat files) in the `testcode/data` sub directory. After build+install, these are accessible to NCrystal by prefixing `ncplugin/` to their names (e.g. load them via NCrystal in python: `info = NCrystal.createInfo("ncplugin/custom.ncmat")`).
-
-The `testcode/utils` directory contains some convenience scripts which can be used to quickly build+install both plugin and testing code while developing. People wishing to deal with NCrystal installation and CMake invocations themselves can simply ignore those, otherwise read the next section.
-
-## testcode/utils convenience scripts.
-
-First of all the `testcode/utils/installncrystal.x` script can be used to fetch and build NCrystal itself. Most users should simply invoke it with no arguments, which will try to install the latest NCrystal code from GitHub:
+At this point you can already try to build and install the plugin. So assuming you are in a Python virtual environment with `ncrystal` installed, and your current working directory is the folder where you have the `ncplugin_name.txt` and other files, then you can (re)build and (re)install your plugin by simply doing:
 ```
-$> ./testcode/utils/installncrystal.x
+pip install .
 ```
-To uninstall at any point, simply remove the `testcode/utils/cache` directory (which is obviously in `.gitignore`). To install other versions of NCrystal, consult the instructions via:
+Verify that the plugin is there and providing a single data file with `nctool --plugins` and `nctool --browse`. Then you can verify that the plugin works by running:
 ```
-$> ./testcode/utils/installncrystal.x --help
+ncrystal-pluginmanager --test MyPluginName
 ```
-Now, having installed NCrystal, you want to get started working. So source the `bootstrap.sh` script like this (and do this again whenever you open a new terminal and want to start working on your plugin):
-```
-$> . ./testcode/utils/bootstrap.sh
-```
-As described, this gives you a command `ncpluginbuild`. Simply run it to (re)build your plugin and testing code:
-```
-$> ncpluginbuild
-```
-If all goes well, you can now start running your scripts and applications (ncpluginbuild should have printed a list for you of which commands you now have available):
+What this actually does is:
+1. It runs the test function defined in [./src/NCTestPlugin.cc](../blob/main/examples/plugin/src/NCTestPlugin.cc), which is supposed to exercise the plugin functionality a bit, verify that all works as expected, or throw an exception if it does not.
+2. It verifies that all the NCMAT files provided by the plugin can be loaded (e.g. used in `createInfo`, `createScatter`, etc.).
 
-Whenever you modify C++ code or add/remove python or data files, you must run the `ncpluginbuild` command once again. Python and data files are installed via symlinks, so you do not need to rerun `ncpluginbuild` if all you did was to edit such files.
+We can also try to inspect the single NCMAT file provided by this plugin, namely `plugins::MyPluginName/somefile.ncmat`:
 
-You can read a bit more about the `ncpluginbuild` command by typing:
 ```
-$> ncpluginbuild --help
+nctool "plugins::MyPluginName/somefile.ncmat"
 ```
 
-# Prerequisites
+Giving a plot like (yeah, it is pretty nonsensical physics-wise at this point):
 
-It is beyond the scope of the NCrystal developers to provide specific instructions for how to prepare your system. It should include a self-consistent setup of:
+![nctool plugins::MyPluginName/somefile.ncmat](/home/tkittel/work/repos/ncrystal.wiki/nctool_MyPluginName.png)
 
-* git
-* CMake (at least version 3.15.3 for plugin development)
-* C++/C compiler (preferably modern GCC or Clang).
-* Python3 (at least version 3.6). Should probably include numpy+matplotlib modules (if nothing else, try e.g. "python3 -mpip install numpy").
-* A bash shell in /bin/bash
 
-On most newer Linux distributions, the above requirements are easily satisfied by installing appropriate system packages (CentOS7 is a bit dated, so usage here will require tricks such as using software collections, etc.). On OSX, HomeBrew should be able to provide an appropriate environment.
+Now it is finally time to start working on the capabilities of the plugin!
+
+### Case 2 continue:the actual plugin development
+
+For case 2, the actual features of the plugin itself is NCMAT data files provided in the [data](../tree/main/examples/plugin/data) subdirectory of the plugin directory, and C++ code in the  [src](../tree/main/examples/plugin/src) subdirectory.
+
+There are several C++ files in the [src](../tree/main/examples/plugin/src) directory, but to develop a plugin for neutron scattering physics, only a few of those should be normally edited. It is actually recommended to leave the other files and most of the boiler plate code in the edited files intact, since that will make it easier to update the plugin in the case some of the required boiler plate in the future will have to be updated.
+
+To make it easy to get started, the example DummyPlugin contains a silly example in which a plugin replaces the incoherent-elastic scattering physics of NCrystal with a dummy model. The model, implemented in the files `NCPhysicsModel.hh` and `NCPhysicsModel.cc`, can be activated by a custom section in NCMAT data. A factory implementation in `NCPluginFactory.cc` takes care of wrapping this physics model with the appropriate NCrystal interface class (a specialisation of the `NCrystal::ScatterIsotropic` class), and of combining the new physics model with existing physics models in NCrystal which are not replaced by the plugin. The factory is registered with NCrystal in the `void NCP::registerPlugin()` function.
+
+In principle, that is all it takes: Modify `NCPluginFactory.cc` code to change the logic of how to combine your new physics model with existing models in NCrystal, and modify `NCPhysicsModel.hh/.cc` to implement *your* model instead of the dummy one. Of course, do not let the `NCPhysicsModel.hh/.cc` become huge and unmaintainable - if your model is complicated, you should probably break it down and add new helper classes and utilities in additional C++ files with helper functions and classes, and whatever is required by the plugin in question.
+
+One additional modification is required though, and that is to modify the `NCTestPlugin.cc` code, which contains the function which is called when the plugin is tested via `ncrystal-pluginmanager --test MyPluginName`. It should of course be updated so that it exercises the features and data files related to the actual plugin being developed, and should in particular verify that the plugin is actually loaded, replaces exactly the scattering physics it is meant to replace (and nothing else), and that it has expected effects on scattering cross sections and scattering outcomes.
+
