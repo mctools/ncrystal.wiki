@@ -1,4 +1,3 @@
-
 At its core, NCrystal is a standalone library which, based on user-configuration choices and appropriate [[data files|Data-library]] (see below), can provide information and modelling relevant to thermal neutron transport through crystals and other materials. This means that NCrystal provides both interaction cross sections and the capability to sample the final states arising from scattering events.
 
 Intended to be as highly embeddable and widely useful as possible, NCrystal facilitates a variety of interfaces, so users might access its capabilities using whatever tool or interface is most suited for their needs:
@@ -27,7 +26,7 @@ Additionally, NCrystal contains an ever expanding Python API with various NCryst
 
 # Setting up
 
-To start with, verify that NCrystal was found and is working correctly by running the command (NOTE: `nctool` used to be called `ncrystal_inspectfile` and that later name is for now still a valid alias for `nctool`):
+To start with, verify that NCrystal was found and is working correctly by running the command:
 ```
 nctool --test
 ```
@@ -36,18 +35,17 @@ Alternatively you can do the test from Python code as well:
 import NCrystal as NC
 NC.test()
 ```
-If any of the preceeding tests fail, it might be that your installation of NCrystal needs to be activated, which can often be done by sourcing the `setup.sh` script found among the installed files in order to use it (you can put a line like `. /somewhere/myncrystal/setup.sh` in your `.bashrc` or other similar file to have this done always). You can then try to run the test above again.
 
-Note that, once activated, you can get a summary of the paths etc. of your NCrystal installation by running:
-```
-ncrystal-config -s
-```
 For something a bit more visual, you can also try to visualise cross-sections and scatterings of polycrystalline (or, powdered) aluminium:
 ```
 nctool Al_sg225.ncmat
 ```
 You can also run `nctool --browse` to see a list of available files (and you should checkout the [[Data-library]] if you haven't done so already).
 
+If you need to debug something, you can get a summary of the paths etc. of your NCrystal installation by running:
+```
+ncrystal-config -s
+```
 # Uniform material configuration syntax
 
 An NCrystal configuration string ("cfg-string" or "cfgstr" for short) specifying a given material, usually has the form:
