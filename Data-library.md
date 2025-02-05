@@ -6,7 +6,7 @@ If you do not find a given material below you can [request help creating such a 
 
 Note that for gas-mixtures, you can simply use a cfg-string like `"gasmix::0.72xCO2+0.28xAr/massfractions/3bar/250K"` or `"gasmix::air/-10C/0.8atm/0.30relhumidity"`, and the relevant material will be generated on-the-fly. See [[this page|Announcement-Release3.2.0]] for more examples and syntax.
 
-You might also find some additional (both validated and unvalidated/incomplete) materials in the [ncrystal-extra](https://github.com/mctools/ncrystal-extra/) repository.
+Note that starting with NCrystal 4.0.0, you can get extra files from light or heavy water at different temperatures by `pip install ncrystal-plugin-WaterData`, and UO2 files at different temperatures by `pip install ncrystal-plugin-UraniumOxideData`. Use `nctool --browse` to see the actual file names provided by the plugins.
 
 You can also consult the "cookbook" of dgcode, which provides many recipes for NCrystal materials: https://mctools.github.io/simplebuild-dgcode/matcookbook.html
 
