@@ -19,7 +19,7 @@ NCrystal is also available on PyPI, so it can be installed via the command:
 pip install ncrystal
 ```
 
-Some features might require additional dependencies. If you install via `pip install "ncrystal[all]"`, you should get them all (refer to [this file](https://github.com/mctools/ncrystal/blob/main/README.md) for more details).
+Some features might require additional dependencies. If you install via `pip install "ncrystal[all]"`, you should get them all (refer to [this file](https://github.com/mctools/ncrystal/blob/HEAD/ncrystal_metapkg/pyproject.toml) for more details).
 
 
 # 3. Installing from source
