@@ -3,10 +3,11 @@ At its core, NCrystal is a standalone library which, based on user-configuration
 Intended to be as highly embeddable and widely useful as possible, NCrystal facilitates a variety of interfaces, so users might access its capabilities using whatever tool or interface is most suited for their needs:
 
 * From Python code:
-  * See a simplistic [Python](../blob/master/examples/ncrystal_example_py) example, or refer to more in-depth tutorials in the Jupyter notebooks at https://github.com/mctools/ncrystal-notebooks
+  * See a simplistic [Python](../blob/HEAD/examples/ncrystal_example_py) example, or refer to more in-depth tutorials in the Jupyter notebooks at https://github.com/mctools/ncrystal-notebooks
 * From C++ code:
-  * See [C++ example](../blob/master/examples/ncrystal_example_cpp.cc)
+  * See [C++ example](../blob/HEAD/examples/ncrystal_example_cpp.cc)
 * From C code:
+  * See [C example](../blob/HEAD/examples/ncrystal_example_c.cc)
 * From the command-line using the `nctool` command.
   * Run `nctool --help` for more instructions.
   * The `ncrystal-config` command provides information about the NCrystal installation.
@@ -14,11 +15,11 @@ Intended to be as highly embeddable and widely useful as possible, NCrystal faci
   * NOTE: that `nctool` used to be called `ncrystal_inspectfile` (and that later name is for now still a valid alias for `nctool`).
 * From a simulation tool which already has NCrystal interfaces. This includes for instance
   * [OpenMC](https://docs.openmc.org/):
-    Refer to OpenMC instructions in the [README](../blob/master/README) file.
+    Refer to OpenMC instructions in the [README](../blob/HEAD/README) file.
   * [McStas](http://mcstas.org/):
-    Refer to McStas instructions in the [README](../blob/master/README) file.
+    Refer to McStas instructions in the [README](../blob/HEAD/README) file.
   * [Geant4](https://geant4.web.cern.ch/):
-    Refer to Geant4 instructions in the [README](../blob/master/README) file and checkout [an example](../blob/master/examples/ncrystal_example_g4sim.cc).
+    Refer to Geant4 instructions in the [README](../blob/HEAD/README) file and checkout [an example](../blob/HEAD/examples/ncrystal_example_g4sim.cc).
 
 A very important feature is that NCrystal provides a uniform string-based configuration syntax (see below), shared by all of the above interfaces. That means it is possible to investigate a material configuration in any of the contexts outlined above, before then proceeding to use it in another. For instance, it is possible to use standard NCrystal command line tools to quickly inspect and tune a material configuration before using the resulting material in a more complicated setup (perhaps inside an application such as OpenMC, Geant4, or McStas). Or, one might investigate a setup interactively with Python.
 
