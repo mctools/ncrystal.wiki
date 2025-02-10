@@ -19,7 +19,7 @@ Intended to be as highly embeddable and widely useful as possible, NCrystal faci
   * [McStas](http://mcstas.org/):
     Refer to McStas instructions in the [README](../blob/HEAD/README) file.
   * [Geant4](https://geant4.web.cern.ch/):
-    Refer to Geant4 instructions in the [README](../blob/HEAD/README) file and checkout [an example](../blob/HEAD/examples/ncrystal_example_g4sim.cc).
+    Refer to Geant4 instructions in the [README](../blob/HEAD/README) file.
 
 A very important feature is that NCrystal provides a uniform string-based configuration syntax (see below), shared by all of the above interfaces. That means it is possible to investigate a material configuration in any of the contexts outlined above, before then proceeding to use it in another. For instance, it is possible to use standard NCrystal command line tools to quickly inspect and tune a material configuration before using the resulting material in a more complicated setup (perhaps inside an application such as OpenMC, Geant4, or McStas). Or, one might investigate a setup interactively with Python.
 
