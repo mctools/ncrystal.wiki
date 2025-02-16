@@ -53,12 +53,12 @@ A plugin providing texture models. Warning: The data files from this plugin will
 
 A (silly) example from the NCrystal source repository, serving as a template for other plugins. This example shows how to create a plugin which only provides a static set of NCMAT files.
 
-* **Install with:** `pip install "git+https://github.com/mctools/ncrystal@tk_volatile#subdirectory=examples/plugin_dataonly"`
-* **Source URL:** [https://github.com/mctools/ncrystal/tree/tk_volatile/examples/plugin_dataonly](https://github.com/mctools/ncrystal/tree/tk_volatile/examples/plugin_dataonly)
+* **Install with:** `pip install "git+https://github.com/mctools/ncrystal#subdirectory=examples/plugin_dataonly"`
+* **Source URL:** [https://github.com/mctools/ncrystal/tree/HEAD/examples/plugin_dataonly](https://github.com/mctools/ncrystal/tree/HEAD/examples/plugin_dataonly)
 
 ## DummyPlugin
 
 A (silly) example from the NCrystal source repository, serving as a template for other plugins. This example shows how to create a plugin which actually modifies scattering physics.
 
-* **Install with:** `pip install "git+https://github.com/mctools/ncrystal@tk_volatile#subdirectory=examples/plugin"`
-* **Source URL:** [https://github.com/mctools/ncrystal/tree/tk_volatile/examples/plugin](https://github.com/mctools/ncrystal/tree/tk_volatile/examples/plugin)
+* **Install with:** `pip install "git+https://github.com/mctools/ncrystal#subdirectory=examples/plugin"`
+* **Source URL:** [https://github.com/mctools/ncrystal/tree/HEAD/examples/plugin](https://github.com/mctools/ncrystal/tree/HEAD/examples/plugin)
