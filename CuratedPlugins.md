@@ -27,6 +27,20 @@ Extra NCMAT data files for light and heavy water, covering a wider range of temp
 * **PyPI URL:** [https://pypi.org/project/ncrystal-plugin-WaterData](https://pypi.org/project/ncrystal-plugin-WaterData)
 * **Source URL:** [https://github.com/mctools/ncrystal-extra/tree/HEAD/pypkgs/ncrystal-plugin-WaterData](https://github.com/mctools/ncrystal-extra/tree/HEAD/pypkgs/ncrystal-plugin-WaterData)
 
+## BzScope
+
+A plugin providing coherent inelastic kernels for isotropic materials, thus foregoing the incoherent approximation. The actual upstream location of this plugin is https://code.ihep.ac.cn/cinema-developers/ncplugin-bzscope but the plugin at that location has yet to be migrated to NCrystal4.
+
+* **Install with:** `pip install "git+https://github.com/tkittel/ncplugin-bzscope"`
+* **Source URL:** [https://github.com/tkittel/ncplugin-bzscope](https://github.com/tkittel/ncplugin-bzscope)
+
+## CrysText
+
+A plugin providing texture models. Note that this plugin has som known numerical issues and is slow for shorter wavelengths.
+
+* **Install with:** `pip install "git+https://github.com/highness-eu/ncplugin-CrysText"`
+* **Source URL:** [https://github.com/highness-eu/ncplugin-CrysText](https://github.com/highness-eu/ncplugin-CrysText)
+
 ## SANSND
 
 Small Angles Neutron Scattering for NanoDiamonds.
@@ -40,14 +54,6 @@ NCrystal plugin for loading .nxs files. Also includes a small database of .nxs f
 
 * **Install with:** `pip install "git+https://github.com/mctools/ncplugin_nxslib"`
 * **Source URL:** [https://github.com/mctools/ncplugin_nxslib](https://github.com/mctools/ncplugin_nxslib)
-
-## CrysText
-
-A plugin providing texture models. Warning: The data files from this plugin will currently fail to load as isotropic materials, needing `dir1`, `dir2` and `mos` parameters. Additionally there are some known numerical issues.
-
-* **WARNING:** `ncrystal-pluginmanager --test CrysText` is currently failing for this plugin
-* **Install with:** `pip install "git+https://github.com/highness-eu/ncplugin-CrysText"`
-* **Source URL:** [https://github.com/highness-eu/ncplugin-CrysText](https://github.com/highness-eu/ncplugin-CrysText)
 
 ## DummyDataPlugin
 
