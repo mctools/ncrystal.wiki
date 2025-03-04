@@ -36,7 +36,7 @@ A plugin providing coherent inelastic kernels for isotropic materials, thus fore
 
 ## CrysText
 
-A plugin providing texture models. Note that this plugin has som known numerical issues and is slow for shorter wavelengths.
+A plugin providing texture models. Note that this plugin has some known numerical issues and is slow for shorter wavelengths.
 
 * **Install with:** `pip install "git+https://github.com/highness-eu/ncplugin-CrysText"`
 * **Source URL:** [https://github.com/highness-eu/ncplugin-CrysText](https://github.com/highness-eu/ncplugin-CrysText)
