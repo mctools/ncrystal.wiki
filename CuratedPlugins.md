@@ -43,7 +43,7 @@ A plugin providing texture models. Note that this plugin has some known numerica
 
 ## SANSND
 
-Small Angles Neutron Scattering for NanoDiamonds.
+A plugin to provide small angle neutron scattering for nanodiamonds.  Models and benchmarking are described in N. Rizzi, et al. (DOI:10.1080/00295639.2023.2196926).
 
 * **Install with:** `pip install "git+https://github.com/highness-eu/ncplugin-SANSND"`
 * **Source URL:** [https://github.com/highness-eu/ncplugin-SANSND](https://github.com/highness-eu/ncplugin-SANSND)
