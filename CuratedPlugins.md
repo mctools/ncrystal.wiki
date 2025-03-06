@@ -21,7 +21,7 @@ Extra NCMAT data files for Uranium Oxide (UO2), with phonon densities optimised 
 
 ## WaterData
 
-Extra NCMAT data files for light and heavy water, covering a wider range of temperatures compared to what is found in the NCrystal standard library.  The data files were based on ENDF/B-VIII.0 CAB scattering kernels by J.I. Márquez Damián, et. al. (DOI:10.1016/j.anucene.2013.11.014).
+Extra NCMAT data files for light and heavy water, covering a wider range of temperatures compared to what is found in the NCrystal standard library.  The data files were based on ENDF/B-VIII.0 CAB scattering kernels by J.I. Márquez Damián, et. al. (https://doi.org/10.1016/j.anucene.2013.11.014).
 
 * **Install with:** `pip install ncrystal-plugin-WaterData`
 * **PyPI URL:** [https://pypi.org/project/ncrystal-plugin-WaterData](https://pypi.org/project/ncrystal-plugin-WaterData)
@@ -43,7 +43,7 @@ A plugin providing texture models. Note that this plugin has some known numerica
 
 ## SANSND
 
-A plugin to provide small angle neutron scattering for nanodiamonds.  Models and benchmarking are described in N. Rizzi, et al. (DOI:10.1080/00295639.2023.2196926).
+A plugin to provide small angle neutron scattering for nanodiamonds.  Models and benchmarking are described in N. Rizzi, et al. (https://doi.org/10.1080/00295639.2023.2196926).
 
 * **Install with:** `pip install "git+https://github.com/highness-eu/ncplugin-SANSND"`
 * **Source URL:** [https://github.com/highness-eu/ncplugin-SANSND](https://github.com/highness-eu/ncplugin-SANSND)
