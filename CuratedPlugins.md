@@ -34,12 +34,26 @@ A plugin providing coherent inelastic kernels for isotropic materials, thus fore
 * **Install with:** `pip install "git+https://github.com/tkittel/ncplugin-bzscope"`
 * **Source URL:** [https://github.com/tkittel/ncplugin-bzscope](https://github.com/tkittel/ncplugin-bzscope)
 
+## CrysExtn
+
+A plugin providing extinction models for polycrystalline matherials. Both Sabine's and Becker and Coppens' (BC) extinction models are implemented.
+
+* **Install with:** `pip install "git+https://github.com/XuShuqi7/ncplugin-CrysExtn"`
+* **Source URL:** [https://github.com/XuShuqi7/ncplugin-CrysExtn](https://github.com/XuShuqi7/ncplugin-CrysExtn)
+
 ## CrysText
 
 A plugin providing texture models. Note that this plugin has some known numerical issues and is slow for shorter wavelengths.
 
 * **Install with:** `pip install "git+https://github.com/highness-eu/ncplugin-CrysText"`
 * **Source URL:** [https://github.com/highness-eu/ncplugin-CrysText](https://github.com/highness-eu/ncplugin-CrysText)
+
+## MagScat
+
+A plugin providing paramagnetic scattering in O2-clathrates, based on formulas by O. Zimmer (https://doi.org/10.1103/PhysRevC.93.035503).
+
+* **Install with:** `pip install "git+https://github.com/highness-eu/ncplugin-MagScat"`
+* **Source URL:** [https://github.com/highness-eu/ncplugin-MagScat](https://github.com/highness-eu/ncplugin-MagScat)
 
 ## SANSND
 
