@@ -11,6 +11,14 @@ For how to use plugins in general, consult the [[Plugins]] page.
 
 
 
+## GraphiticData
+
+NCMAT data files for graphite oxides and fullerite (C60).
+
+* **Install with:** `pip install ncrystal-plugin-GraphiticData`
+* **PyPI URL:** [https://pypi.org/project/ncrystal-plugin-GraphiticData](https://pypi.org/project/ncrystal-plugin-GraphiticData)
+* **Source URL:** [https://github.com/highness-eu/ncmat-graphitic](https://github.com/highness-eu/ncmat-graphitic)
+
 ## UraniumOxideData
 
 Extra NCMAT data files for Uranium Oxide (UO2), with phonon densities optimised for various temperatures.  Phonon density curves in the files are taken from: G. Noguere, et al., 2020 (https://doi.org/10.1103/PhysRevB.102.134312).
@@ -33,6 +41,13 @@ A plugin providing coherent inelastic kernels for isotropic materials, thus fore
 
 * **Install with:** `pip install "git+https://github.com/tkittel/ncplugin-bzscope"`
 * **Source URL:** [https://github.com/tkittel/ncplugin-bzscope](https://github.com/tkittel/ncplugin-bzscope)
+
+## ClathrateHydrateData
+
+NCMAT data files of various clathrate hydrates, including paramagnetic effects of scattering on enclathrated O2 via the MagScat plugin.
+
+* **Install with:** `pip install "git+https://github.com/highness-eu/ncmat-clathrates"`
+* **Source URL:** [https://github.com/highness-eu/ncmat-clathrates](https://github.com/highness-eu/ncmat-clathrates)
 
 ## CrysExtn
 
