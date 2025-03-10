@@ -37,10 +37,10 @@ Extra NCMAT data files for light and heavy water, covering a wider range of temp
 
 ## BzScope
 
-A plugin providing coherent inelastic kernels for isotropic materials, thus foregoing the incoherent approximation. The actual upstream location of this plugin is https://code.ihep.ac.cn/cinema-developers/ncplugin-bzscope but the plugin at that location has yet to be migrated to NCrystal4.
+A plugin allowing coherent inelastic kernels for isotropic materials, thus foregoing the incoherent approximation. The actual upstream location of this plugin is https://code.ihep.ac.cn/cinema-developers/ncplugin-bzscope but we also keep a mirror at the provided GitHub location in order to reduce network latency issues.
 
-* **Install with:** `pip install "git+https://github.com/tkittel/ncplugin-bzscope"`
-* **Source URL:** [https://github.com/tkittel/ncplugin-bzscope](https://github.com/tkittel/ncplugin-bzscope)
+* **Install with:** `pip install "git+https://github.com/mctools/ncrystal-plugin-BzScope"`
+* **Source URL:** [https://github.com/mctools/ncrystal-plugin-BzScope](https://github.com/mctools/ncrystal-plugin-BzScope)
 
 ## ClathrateHydrateData
 
