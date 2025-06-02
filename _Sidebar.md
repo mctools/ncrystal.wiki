@@ -5,6 +5,7 @@
 [[Cfg string parameters|CfgRefDoc]]  
 [[Included physics|Included-physics]]  
 [[NCMAT format|NCMAT-format]]  
+[[ncmat2endf|ncmat2endf]]  
 [[Plugins (how to use)|Plugins]]  
 [[Plugins (curated list)|CuratedPlugins]]  
 [[Plugins (how to develop)|PluginsDevelopment]]  
