@@ -129,9 +129,9 @@ Both the CLI and the Python API contains several advanced options, that should i
 * Options for the maximum neutron energy to be covered by the kernels. This defaults to 5.0eV, which is also the default implied by NCrystal's `vdoslux=3` setting (the default). It might occasionally have to be lowered for very cold materials.
 * Option for the minimum $S$-values to be stored in the scattering kernels. Values below this value (default 1e-100) will be stored as a pure 0.0 instead. This value-clipping is needed to avoid issues with subsequent processing in e.g. NJOY.
 
-## Additional examples
+## Jupyter notebook examples
 
-*Link to ncrystal-notebooks*
+A Jupyter notebook showing ncmat2endf in action is available in the [ncrystal-notebooks](https://github.com/mctools/ncrystal-notebooks) repository (search for "endf" on the page). It can be viewed online, executed locally, or in the cloud. Please consult instructions at [ncrystal-notebooks](https://github.com/mctools/ncrystal-notebooks).
 
 # References
 
