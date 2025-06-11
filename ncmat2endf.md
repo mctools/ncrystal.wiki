@@ -129,7 +129,7 @@ Both the CLI and the Python API contains several advanced options, that should i
 
 ## Jupyter notebook examples
 
-A Jupyter notebook showing ncmat2endf in action is available in the [ncrystal-notebooks](https://github.com/mctools/ncrystal-notebooks) repository (search for "endf" on the page). It can be viewed online, executed locally, or in the cloud. Please consult instructions at [ncrystal-notebooks](https://github.com/mctools/ncrystal-notebooks).
+A Jupyter notebook showing ncmat2endf in action is available in the [ncrystal-notebooks](https://github.com/mctools/ncrystal-notebooks) repository (search for "Exporting materials as ENDF files" on the page). It can be viewed online, executed locally, or in the cloud. Please consult instructions at [ncrystal-notebooks](https://github.com/mctools/ncrystal-notebooks).
 
 # References
 
