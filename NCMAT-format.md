@@ -1,5 +1,5 @@
 
-*NB: Please also check [here](https://github.com/mctools/ncrystal/blob/master/docs/ncmat_doc.md) for updates to this file.*
+*NB: Please also check [here](https://github.com/mctools/ncrystal/blob/HEAD/docs/ncmat_doc.md) for updates to this file.*
 
 Description of the NCMAT format
 ===============================

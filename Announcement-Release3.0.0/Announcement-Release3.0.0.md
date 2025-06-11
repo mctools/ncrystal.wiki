@@ -46,7 +46,7 @@ As will be discussed in more details in dedicated sections below, new features i
    * Make NCrystal work with both the McStas v2.7 and McStas v3.0 branches.
    * Add `ncrystal_ncmat2hkl` cmd-line utility for converting NCMAT files to the `.laz` and `.lau` files needed by the McStas `PowderN` and `Single_crystal` components (note that this only includes Bragg diffraction, not inelastic/incoherent/SANS/multiphase physics for which direct NCrystal usage in the `NCrystal_sample` component or McStas-Union system is needed).
    * Utilities for better/easier integration between NCrystal and the McStas-Union system for complex geometries.
- * Remove the few optional files which were not copyrighted by the NCrystal developers, ensuring that **the entire NCrystal release now has a single well-defined [LICENSE](../blob/master/LICENSE)**. The removed files were used to support the semi-obsolete .nxs file format, and will still be available as a separately distributed plugin if really needed.
+ * Remove the few optional files which were not copyrighted by the NCrystal developers, ensuring that **the entire NCrystal release now has a single well-defined [LICENSE](../blob/HEAD/LICENSE)**. The removed files were used to support the semi-obsolete .nxs file format, and will still be available as a separately distributed plugin if really needed.
  * Stop supporting Python 3.5. Oldest supported Python version is now Python 3.6.
 
 The rest of this page will go through the details behind the above highlights.
@@ -608,7 +608,7 @@ AT (0,0,0) ABSOLUTE
 
 ## 8 Clean license for entire NCrystal release + move .nxs support to external plugin
 
-As it is believed that the the legacy file `.nxs` file format associated with [nxslib](http://dx.doi.org/10.1107/S0021889812016056) at the same time brings license complications and also has very little users in NCrystal, it was decided to remove the support for loading this file format from the main NCrystal release. The benefit of this is that this removes the few optional files which were not copyrighted by the NCrystal developers, ensuring that the entire NCrystal release now has a single well-defined license, namely the [Apache 2.0 license](../blob/master/LICENSE).
+As it is believed that the the legacy file `.nxs` file format associated with [nxslib](http://dx.doi.org/10.1107/S0021889812016056) at the same time brings license complications and also has very little users in NCrystal, it was decided to remove the support for loading this file format from the main NCrystal release. The benefit of this is that this removes the few optional files which were not copyrighted by the NCrystal developers, ensuring that the entire NCrystal release now has a single well-defined license, namely the [Apache 2.0 license](../blob/HEAD/LICENSE).
 
 
 For anyone actually still needing to load .nxs files with NCrystal, the functionality has now been moved to an external plugin, residing in a separate [repository](https://github.com/mctools/ncplugin_nxslib). To enable it, one can for instance set the following CMake flag when configuring NCrystal:
