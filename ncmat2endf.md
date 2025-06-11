@@ -1,6 +1,4 @@
 
-*WARNING: This page concerns an upcoming feature for NCrystal 4.2.0 and is under construction*
-
 Starting with release 4.2.0, NCrystal ships with an `ncmat2endf` utility [[1]](#references) for automatic export of NCrystal models into the [ENDF-6 format](https://www.nndc.bnl.gov/endfdocs/ENDF-102-2023.pdf). This ENDF (Evaluated Nuclear Data File) format is the traditional data format used in the Nuclear Data community, and `ncmat2endf` thus exists as a service to users of any nuclear radiation transport codes that do not currently have a direct integration with NCrystal, but who nonetheless wishes to take advantage of the material composition tools and larger data library of NCrystal.
 
 A few caveats are important to mention before proceeding:
