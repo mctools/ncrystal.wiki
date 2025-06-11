@@ -131,7 +131,7 @@ Both the CLI and the Python API contains several advanced options, that should i
 
 ## Additional examples
 
-*Link to ncrystal-notebooks*
+[ENDF export example](https://github.com/mctools/ncrystal-notebooks/blob/main/notebooks/ncrystal2_advanced_05_export_ENDF.ipynb) in the [NCrystal notebooks repository](https://github.com/mctools/ncrystal-notebooks)
 
 # References
 
