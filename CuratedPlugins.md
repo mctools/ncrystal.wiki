@@ -58,10 +58,17 @@ A plugin providing extinction models for polycrystalline matherials. Both Sabine
 
 ## CrysText
 
-A plugin providing texture models. Note that this plugin has some known numerical issues and is slow for shorter wavelengths.
+A plugin providing texture models. Note that this plugin is slow for shorter wavelengths.
 
 * **Install with:** `pip install "git+https://github.com/highness-eu/ncplugin-CrysText"`
 * **Source URL:** [https://github.com/highness-eu/ncplugin-CrysText](https://github.com/highness-eu/ncplugin-CrysText)
+
+## LiquidHeliumData
+
+A plugin providing super critical helium near 1K, based on https://doi.org/10.1016/j.nima.2023.168284 (for details refer to comments on https://github.com/mctools/ncrystal/issues/279 and https://github.com/dddijulio/ncrystal-plugin-LiquidHelium).
+
+* **Install with:** `pip install "git+https://github.com/dddijulio/ncrystal-plugin-LiquidHelium"`
+* **Source URL:** [https://github.com/dddijulio/ncrystal-plugin-LiquidHelium](https://github.com/dddijulio/ncrystal-plugin-LiquidHelium)
 
 ## MagScat
 
