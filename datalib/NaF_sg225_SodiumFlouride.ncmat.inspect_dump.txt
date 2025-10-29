@@ -45,12 +45,12 @@ Atomic coordinates:
 ----------------------------------------------------------------------------------------------------
 Dynamic info for F (50%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2185 points
-   VDOS E_max: 43.0119 meV
+   VDOS Source: 2008 points
+   VDOS E_max: 43.0131 meV
 Dynamic info for Na (50%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2185 points
-   VDOS E_max: 43.0119 meV
+   VDOS Source: 2008 points
+   VDOS E_max: 43.0131 meV
 ----------------------------------------------------------------------------------------------------
 HKL info type: SymEqvGroup
 ----------------------------------------------------------------------------------------------------

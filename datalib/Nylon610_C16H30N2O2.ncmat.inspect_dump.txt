@@ -27,8 +27,8 @@ State of matter: Solid (amorphous)
 ----------------------------------------------------------------------------------------------------
 Dynamic info for H (60%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 3002 points
-   VDOS E_max: 436.617 meV
+   VDOS Source: 2042 points
+   VDOS E_max: 436.685 meV
 Dynamic info for C (32%):
    type: S(alpha,beta) [from VDOSDebye]
    VDOS E_max: 34.4693 meV

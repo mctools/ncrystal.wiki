@@ -44,12 +44,12 @@ Dynamic info for O (57.1429%):
    VDOS E_max: 98.0132 meV
 Dynamic info for Mg (14.2857%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2368 points
-   VDOS E_max: 98.0321 meV
+   VDOS Source: 2030 points
+   VDOS E_max: 98.038 meV
 Dynamic info for Al (28.5714%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2368 points
-   VDOS E_max: 98.0321 meV
+   VDOS Source: 2030 points
+   VDOS E_max: 98.038 meV
 ----------------------------------------------------------------------------------------------------
 HKL info type: SymEqvGroup
 ----------------------------------------------------------------------------------------------------

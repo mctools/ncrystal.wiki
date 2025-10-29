@@ -31,9 +31,9 @@ Unit cell volume [Aa^3] : 290.266
 Atoms / unit cell       : 28
 ----------------------------------------------------------------------------------------------------
 Atoms in unit cell (total 28):
-     16 O  atoms [T_Debye=743.611K, MSD=0.00563394Aa^2]
-     8 Mg atoms [T_Debye=581.153K, MSD=0.00574345Aa^2]
-     4 Si atoms [T_Debye=657.378K, MSD=0.00398316Aa^2]
+     16 O  atoms [T_Debye=743.613K, MSD=0.00563393Aa^2]
+     8 Mg atoms [T_Debye=581.154K, MSD=0.00574343Aa^2]
+     4 Si atoms [T_Debye=657.381K, MSD=0.00398313Aa^2]
 ----------------------------------------------------------------------------------------------------
 Atomic coordinates:
      O        0.0506          3/4       0.7204
@@ -67,16 +67,16 @@ Atomic coordinates:
 ----------------------------------------------------------------------------------------------------
 Dynamic info for O (57.1429%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 3032 points
-   VDOS E_max: 127.533 meV
+   VDOS Source: 2012 points
+   VDOS E_max: 127.552 meV
 Dynamic info for Mg (28.5714%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 3032 points
-   VDOS E_max: 127.533 meV
+   VDOS Source: 2012 points
+   VDOS E_max: 127.552 meV
 Dynamic info for Si (14.2857%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 3032 points
-   VDOS E_max: 127.533 meV
+   VDOS Source: 2012 points
+   VDOS E_max: 127.552 meV
 ----------------------------------------------------------------------------------------------------
 HKL info type: SymEqvGroup
 ----------------------------------------------------------------------------------------------------

@@ -45,8 +45,8 @@ Atomic coordinates:
 ----------------------------------------------------------------------------------------------------
 Dynamic info for C (50%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2076 points
-   VDOS E_max: 117.04 meV
+   VDOS Source: 2015 points
+   VDOS E_max: 117.041 meV
 Dynamic info for Si (50%):
    type: S(alpha,beta) [from VDOS]
    VDOS Source: 9995 points

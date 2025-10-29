@@ -30,7 +30,7 @@ Unit cell volume [Aa^3] : 175.588
 Atoms / unit cell       : 12
 ----------------------------------------------------------------------------------------------------
 Atoms in unit cell (total 12):
-     8 O  atoms [T_Debye=775.008K, MSD=0.00524728Aa^2]
+     8 O  atoms [T_Debye=775.009K, MSD=0.00524727Aa^2]
      4 Th atoms [T_Debye=245.63K, MSD=0.00310627Aa^2]
 ----------------------------------------------------------------------------------------------------
 Atomic coordinates:
@@ -49,12 +49,12 @@ Atomic coordinates:
 ----------------------------------------------------------------------------------------------------
 Dynamic info for O (66.6667%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2168 points
-   VDOS E_max: 77.0278 meV
+   VDOS Source: 2016 points
+   VDOS E_max: 77.0301 meV
 Dynamic info for Th (33.3333%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2162 points
-   VDOS E_max: 77.0286 meV
+   VDOS Source: 2027 points
+   VDOS E_max: 77.0307 meV
 ----------------------------------------------------------------------------------------------------
 HKL info type: SymEqvGroup
 ----------------------------------------------------------------------------------------------------

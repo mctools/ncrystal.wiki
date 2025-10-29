@@ -45,8 +45,8 @@ Atomic coordinates:
 ----------------------------------------------------------------------------------------------------
 Dynamic info for O (50%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2290 points
-   VDOS E_max: 61.0171 meV
+   VDOS Source: 2026 points
+   VDOS E_max: 61.0196 meV
 Dynamic info for Ca (50%):
    type: S(alpha,beta) [from VDOS]
    VDOS Source: 5847 points
@@ -61,10 +61,10 @@ HKL planes (d_lower = 0.1 Aa, d_upper = inf Aa):
   3   1   1    1.45049   24  0.00014666
   2   2   2    1.38874    8     19.0383
   4   0   0    1.20268    6     18.2759
-  3   3   1    1.10365   24 0.000492485
+  3   3   1    1.10365   24 0.000492484
   4   2   0    1.07571   24      17.544
   4   2   2   0.981984   24     16.8415
-  5   1   1   0.925823   24 0.000988895
-  3   3   3   0.925823    8 0.000988895
+  5   1   1   0.925823   24 0.000988893
+  3   3   3   0.925823    8 0.000988893
   (some planes left out for brevity, increase verbosity to show all)
 ----------------------------------------------------------------------------------------------------

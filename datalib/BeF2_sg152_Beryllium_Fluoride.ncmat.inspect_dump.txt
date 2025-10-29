@@ -46,12 +46,12 @@ Atomic coordinates:
 ----------------------------------------------------------------------------------------------------
 Dynamic info for Be (33.3333%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2621 points
-   VDOS E_max: 124.363 meV
+   VDOS Source: 2039 points
+   VDOS E_max: 124.376 meV
 Dynamic info for F (66.6667%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2621 points
-   VDOS E_max: 124.363 meV
+   VDOS Source: 2039 points
+   VDOS E_max: 124.376 meV
 ----------------------------------------------------------------------------------------------------
 HKL info type: SymEqvGroup
 ----------------------------------------------------------------------------------------------------

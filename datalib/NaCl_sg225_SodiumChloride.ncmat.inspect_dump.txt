@@ -45,8 +45,8 @@ Atomic coordinates:
 ----------------------------------------------------------------------------------------------------
 Dynamic info for Na (50%):
    type: S(alpha,beta) [from VDOS]
-   VDOS Source: 2884 points
-   VDOS E_max: 29.0663 meV
+   VDOS Source: 2098 points
+   VDOS E_max: 29.0693 meV
 Dynamic info for Cl (50%):
    type: S(alpha,beta) [from VDOS]
    VDOS Source: 4935 points
