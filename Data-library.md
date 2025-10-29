@@ -1,6 +1,6 @@
 _This page last updated with NCrystal release v3.9.2_
 
-*NB: Please also check [here](https://github.com/mctools/ncrystal/tree/master/data) for the actual version-controlled data files.*
+*NB: Please also check [here](https://github.com/mctools/ncrystal/tree/main/data) for the actual version-controlled data files.*
 
 If you do not find a given material below you can [request help creating such a file](https://github.com/mctools/ncrystal/issues/new?assignees=&labels=data+library&template=request-for-new-material.md&title=Request+for+new+material+%3A+%3C%3CMATERIALNAMEHERE%3E%3E).
 
