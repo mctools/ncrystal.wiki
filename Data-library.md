@@ -1,7 +1,6 @@
-_This page last updated with NCrystal release v4.2.10_
-
-This page contains a large static table with the materials provided by the NCrystal
-data library of NCMAT files. In addition to this static table, please consider:
+This page contains a large static table with the materials provided by the
+NCrystal data library of NCMAT files in release v4.2.10. In addition to this
+static table, please consider:
 
 * You can always ask NCrystal itself about which materials are available,
   for instance via the `nctool` command at the command-line. Example:
