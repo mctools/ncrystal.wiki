@@ -1,14 +1,31 @@
 _This page last updated with NCrystal release v4.2.10_
 
-*NB: Please also check [here](https://github.com/mctools/ncrystal/tree/main/data) for the actual version-controlled data files.*
+This page contains a large static table with the materials provided by the NCrystal
+data library of NCMAT files. In addition to this static table, please consider:
 
-If you do not find a given material below you can [request help creating such a file](https://github.com/mctools/ncrystal/issues/new?assignees=&labels=data+library&template=request-for-new-material.md&title=Request+for+new+material+%3A+%3C%3CMATERIALNAMEHERE%3E%3E).
-
-Note that for gas-mixtures, you can simply use a cfg-string like `"gasmix::0.72xCO2+0.28xAr/massfractions/3bar/250K"` or `"gasmix::air/-10C/0.8atm/0.30relhumidity"`, and the relevant material will be generated on-the-fly. See [[this page|Announcement-Release3.2.0]] for more examples and syntax.
-
-Note that starting with NCrystal 4.0.0, you can get extra files from light or heavy water at different temperatures by `pip install ncrystal-plugin-WaterData`, and UO2 files at different temperatures by `pip install ncrystal-plugin-UraniumOxideData`. Use `nctool --browse` to see the actual file names provided by the plugins.
-
-You can also consult the "cookbook" of dgcode, which provides many recipes for NCrystal materials: https://mctools.github.io/simplebuild-dgcode/matcookbook.html
+* You can always ask NCrystal itself about which materials are available,
+  for instance via the `nctool` command at the command-line. Example:
+  ```
+  #See all NCMAT files (including from plugins, gas mixtures, etc.)
+  $> nctool --browse
+  # Search for materials with bismuth:
+  $> nctool --browse | grep Bi
+  # Dump information about a given material to terminal:
+  $> nctool --dump Ge3Bi4O12_sg220_BismuthGermanate.ncmat
+  # Plot cross sections, etc. from the material:
+  $> nctool Ge3Bi4O12_sg220_BismuthGermanate.ncmat
+  # Feel free to modify parameters as desired:
+  $> nctool "Ge3Bi4O12_sg220_BismuthGermanate.ncmat;temp=100K"
+  ```
+* For more datafiles, you can install a plugin, and `nctool` will automatically be
+  aware of any new files afterwards. Please refer to [[CuratedPlugins]] for more
+  information.
+* Note that for gas-mixtures, you can simply use a cfg-string like `"gasmix::0.72xCO2+0.28xAr/massfractions/3bar/250K"` or `"gasmix::air/-10C/0.8atm/0.30relhumidity"`, and the relevant material will be generated on-the-fly. See [[this page|Announcement-Release3.2.0]] for more examples and syntax.
+* You can of course also use tools like `ncrystal_cif2ncmat` or `ncrystal_hfg2ncmat` to create new data files yourself. Refer also to Jupyter notebook examples dedicated to material
+  creation on
+  [ncrystal-notebooks](https://github.com/mctools/ncrystal-notebooks).
+* If you still do not find a given material below, or if you wish help creating one, you can [request help creating such a file](https://github.com/mctools/ncrystal/issues/new?assignees=&labels=data+library&template=request-for-new-material.md&title=Request+for+new+material+%3A+%3C%3CMATERIALNAMEHERE%3E%3E).
+* Finally, you can also consult the "cookbook" of dgcode, which provides many recipes for NCrystal materials: https://mctools.github.io/simplebuild-dgcode/matcookbook.html
 
 | Data file<br/>(.ncmat) | Properties |  Plots & validation |
 | --- | --- | --- |
