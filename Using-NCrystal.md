@@ -15,9 +15,9 @@ Intended to be as highly embeddable and widely useful as possible, NCrystal faci
   * NOTE: that `nctool` used to be called `ncrystal_inspectfile` (and that later name is for now still a valid alias for `nctool`).
 * From a simulation tool which already has NCrystal interfaces. This includes for instance
   * [OpenMC](https://docs.openmc.org/):
-    Refer to OpenMC instructions in the [README](../blob/HEAD/README) file.
+    Refer to OpenMC instructions in the [README](../blob/HEAD/README.md) file.
   * [McStas](http://mcstas.org/):
-    Refer to McStas instructions in the [README](../blob/HEAD/README) file.
+    Refer to McStas instructions in the [README](../blob/HEAD/README.md) file.
   * [Geant4](https://geant4.web.cern.ch/):
     Refer to Geant4 instructions in the [ncrystal-geant4](https://github.com/mctools/ncrystal-geant4) package.
 
