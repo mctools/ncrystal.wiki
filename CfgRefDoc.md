@@ -1,6 +1,6 @@
 # NCrystal cfg-parameters reference documentation
 <!-- WARNING: PAGE AUTOMATICALLY GENERATED DO NOT EDIT DIRECTLY -->
-Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generated with NCrystal release v3.9.0.
+Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generated with NCrystal release v4.2.12.
 
 
 ## Base parameters
@@ -17,7 +17,7 @@ Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generat
   <summary>dcutoff</summary>
 
 > **Type:** floating point number  
-> **Allowed input units:** Aa [default], nm, mm, cm, m  
+> **Allowed input units:** Aa [default], nm, mu, mm, cm, m  
 > **Default value:** 0  
 > **Description:** Crystal planes with d-spacing below this value will be ignored. The special value of 0 implies an automatic selection of this threshold. Note that for backwards compatibility -1 is treated as 0 (for now).  
 
@@ -27,7 +27,7 @@ Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generat
   <summary>dcutoffup</summary>
 
 > **Type:** floating point number  
-> **Allowed input units:** Aa [default], nm, mm, cm, m  
+> **Allowed input units:** Aa [default], nm, mu, mm, cm, m  
 > **Default value:** inf  
 > **Description:** Crystal planes with d-spacing above this value will be ignored.  
 
@@ -207,7 +207,7 @@ Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generat
   <summary>sccutoff</summary>
 
 > **Type:** floating point number  
-> **Allowed input units:** Aa [default], nm, mm, cm, m  
+> **Allowed input units:** Aa [default], nm, mu, mm, cm, m  
 > **Default value:** 0.4  
 > **Description:** Single-crystal modelling cutoff. Crystal planes with d-spacing below this value will be approximated as having infinite mosaicity (as in a powder). A value of 0 naturally disables this approximation entirely.  
 
