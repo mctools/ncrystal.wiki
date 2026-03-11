@@ -1,7 +1,7 @@
 # MiniMC engine cfg-strings
 <!-- WARNING: PAGE AUTOMATICALLY GENERATED DO NOT EDIT DIRECTLY -->
 
-Bla bla...
+Engine options control aspects of the simulation which arenot directly tied to source or geometry. Most importantly,this includes control of which quantities to tally and withwhat binning to do so. Most users are not really expected tochange anything else than this, but other parameters affectsaspects like how many threads to use for the simulation, orhow to account for multiple scatterings and absorption. Formore details refer to the specific parameters below.
 
 ## Parameter reference
 
