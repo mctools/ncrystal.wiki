@@ -7,7 +7,7 @@ This is intended as a light-weight alternative to using NCrystal in fully-fledge
 (TODO: Include an image or two, describe cfg-strings, scenario cfg, callbacks, high-level capabilities, simply examples, and links to example notebook).
 
 In order to launch a MiniMC simulation, four cfg-strings must be provided:
-* A cfg-string for the material. Refer to the "Uniform material configuration syntax" on the [[Using-NCrystal]] page, as well as [[the reference documentation|CfgRefDoc]].
+* A cfg-string for the material. Refer to "Uniform material configuration syntax" on the [[Using-NCrystal]] page, as well as [[the reference documentation|CfgRefDoc]].
 * [[srccfg|minimc_src]]
 * [[geom|minimc_geom]]
 * [[enginecfg|minimc_engine]]
