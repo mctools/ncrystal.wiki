@@ -9,7 +9,7 @@ Bla bla...
 <summary>absorption : Whether to include absorption effects.</summary>
 
 > **Default value:** "1"  
-> **Description:** Whether to include absorption effects. If set to 1 (the default) they will be included implicitly through attenuation of neutrons weights. If set to 0 it will be as if the absorption cross section was always 0 barn.  
+> **Description:** Whether to include absorption effects. If set to 1 (the default) they will be included implicitly through attenuation of neutrons weights. If set to 0, the absorption cross section will be artificially set to 0barn.  
 > **Example values:** "0", "1"  
 
 </details>
