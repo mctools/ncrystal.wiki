@@ -10,6 +10,5 @@ In order to launch a MiniMC simulation, four cfg-strings must be provided:
 * A cfg-string for the material. Refer to "Uniform material configuration syntax" on the [[Using-NCrystal]] page, as well as [[the reference documentation|CfgRefDoc]].
 * [[srccfg|minimc_src]]
 * [[geom|minimc_geom]]
-* [[enginecfg|minimc_engine]]
 
-Alternatively, to support quick interactive usage, one can select from more simple simulation scenarios by providing just a more simple "scenario cfg-string".
+Alternatively, to support quick interactive usage, one can select from more simple simulation scenarios by providing just a simple [[scenario string|minimc_scenario]].
