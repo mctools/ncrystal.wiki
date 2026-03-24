@@ -66,12 +66,12 @@ The available sources are:
     Parameters:
 
     * ekin, wl, and n : Explained above.
-    * x (default 0) : x coordinate of position [m].
-    * y (default 0) : y coordinate of position [m].
-    * z (default 0) : z coordinate of position [m].
-    * ux (default 0) : x coordinate of direction.
-    * uy (default 0) : y coordinate of direction.
-    * uz (default 1) : z coordinate of direction.
+    * x (default "0") : x coordinate of position [m].
+    * y (default "0") : y coordinate of position [m].
+    * z (default "0") : z coordinate of position [m].
+    * ux (default "0") : x coordinate of direction.
+    * uy (default "0") : y coordinate of direction.
+    * uz (default "1") : z coordinate of direction.
 
 * `"circular"`:
 
@@ -80,12 +80,12 @@ The available sources are:
     Parameters:
 
     * ekin, wl, and n : Explained above.
-    * x (default 0) : x coordinate of disk center [m].
-    * y (default 0) : y coordinate of disk center [m].
-    * z (default 0) : z coordinate of disk center [m].
-    * ux (default 0) : x coordinate of direction.
-    * uy (default 0) : y coordinate of direction.
-    * uz (default 1) : z coordinate of direction.
+    * x (default "0") : x coordinate of disk center [m].
+    * y (default "0") : y coordinate of disk center [m].
+    * z (default "0") : z coordinate of disk center [m].
+    * ux (default "0") : x coordinate of direction.
+    * uy (default "0") : y coordinate of direction.
+    * uz (default "1") : z coordinate of direction.
 
 * `"isotropic"`:
 
@@ -94,7 +94,7 @@ The available sources are:
     Parameters:
 
     * ekin, wl, and n : Explained above.
-    * x (default 0) : x coordinate of position [m].
-    * y (default 0) : y coordinate of position [m].
-    * z (default 0) : z coordinate of position [m].
-    * r (default 0) : Signed radius of sphere. Neutrons are always first placed on the point (x,y,z) and assigned an isotropically sampled direction. If r!=0, the position is then translated a distance of -r along that direction.
+    * x (default "0") : x coordinate of position [m].
+    * y (default "0") : y coordinate of position [m].
+    * z (default "0") : z coordinate of position [m].
+    * r (default "0") : Signed radius of sphere. Neutrons are always first placed on the point (x,y,z) and assigned an isotropically sampled direction. If r!=0, the position is then translated a distance of -r along that direction.

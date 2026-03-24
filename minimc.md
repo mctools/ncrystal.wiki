@@ -4,11 +4,11 @@ Effects of geometry and multiple scattering are normally included in simulations
 
 This is intended as a light-weight alternative to using NCrystal in fully-fledged applications, and can be used to investigate properties of neutrons scattered in a particular material, including the effects of geometry and multiple scattering.
 
-(TODO: Include an image or two, describe cfg-strings, scenario cfg, callbacks, high-level capabilities, simply examples, and links to example notebook).
+(TODO: Include an image or two, describe cfg-strings, scenario cfg, callbacks, high-level capabilities, simple examples, and links to example notebook, CLI, Py, ...).
 
-In order to launch a MiniMC simulation, four cfg-strings must be provided:
+In order to launch a MiniMC simulation, a few cfg-strings must be provided:
+
 * A cfg-string for the material. Refer to "Uniform material configuration syntax" on the [[Using-NCrystal]] page, as well as [[the reference documentation|CfgRefDoc]].
-* [[srccfg|minimc_src]]
-* [[geom|minimc_geom]]
+* Geometry and source configuration via [[geomcfg|minimc_geom]] and a [[srccfg|minimc_src]] string. Alternatively, to support quick interactive usage, one can provide just a simple [[scenario string|minimc_scenario]].
+* Optionally, an [[enginecfg|minimc_engine]] string for controlling various aspects like what quantities to tally, variance reduction strategies, or number of threads to use.
 
-Alternatively, to support quick interactive usage, one can select from more simple simulation scenarios by providing just a simple [[scenario string|minimc_scenario]].

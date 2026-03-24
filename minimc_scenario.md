@@ -25,7 +25,7 @@ In each example is also shown the actual underlying [[geomcfg|minimc_geom]] and 
           scenario=`"2Aa pencil on 2mm sphere"`
   What:   Pencil beam of 2Aa neutrons impinging centrally on a diameter=2mm sphere of 300K aluminium.
   Output: geomcfg=`"sphere;r=0.001"`
-          srccfg=`"constant;z=-0.00099999999999999;wl=2;n=1e6"`
+          srccfg=`"constant;z=-0.001;wl=2;n=1e6"`
 * Input:  material=`"Be_sg194.ncmat;temp=80K"`
           scenario=`"10meV on 2mm sphere"`
   What:   A zero-divergence beam of 10meV neutrons uniformly illuminating a diameter=2mm sphere of 80K beryllium.
