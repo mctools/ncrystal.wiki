@@ -13,7 +13,7 @@ Three MiniMC neutron source types are currently available, differing only in the
 
     1e6 neutrons are generated at (x,y,z)=(2m,0m,-0.1m) with direction (0,1,1) and wavelengths are sampled uniformly in the interval [0.001eV,0.1eV].
 
-* `"circular;wl=1.8;z=-0.1,r=0.1;n=1e8"`
+* `"circular;wl=1.8;z=-0.1;r=0.1;n=1e8"`
 
     1e8 neutrons are generated with a wavelength of 1.8Aa with direction (0,0,1) and with a position sampled uniformly on the disk with center (0m,0m,-0.1m) and normal (0,0,1).
 
@@ -39,7 +39,7 @@ Parameters "ekin" and "wl" are also common to all sources, and allow for a flexi
 
     Neutron energies are sampled from a log-normal distribution with mean 0.025eV and RMS 0.001eV.
 
-* `"ekin=thermal:77"`
+* `"ekin=thermal:77K"`
 
     Neutron energies are sampled from a thermal (Maxwell) distribution at 77K.
 

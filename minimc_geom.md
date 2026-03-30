@@ -3,9 +3,33 @@
 
 Four MiniMC simulation geometries are currently available, all representing a single convex volume centered around the origin and axis aligned where appropriate.
 
+## Geometry examples
+
+Here follows a few examples of how one can set the geometry using the geomcfg string parameter. Note that geometry length values are always to be specified in meters:
+
+* `"sphere;r=0.05"`
+
+    A sphere centered at (x,y,z)=(0,0,0) with a radius of 5cm.
+
+* `"cyl;r=0.001"`
+
+    An infinite cylinder around the y-axis with a radius of 1mm.
+
+* `"cyl;r=0.007;dy=0.03"`
+
+    A 6cm long cylinder around the y-axis with radius of 7mm. The cylinder endcaps are located at y=+-10cm.
+
+* `"slab;dz=0.1"`
+
+    An infinite slab bounded by planes at z=+-10cm.
+
+* `"box;dx=0.1;dy=0.2;dz=0.3"`
+
+    An axis-aligned box centered at (x,y,z)=(0,0,0) with the 8 corners located at (x,y,z)=(+-10cm,+-20cm,+-30cm).
+
 ## Specific geometries available
 
-The available geometries are:
+The full list of available geometries and their parameters:
 
 * `"sphere"`:
 
