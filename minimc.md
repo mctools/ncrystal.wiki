@@ -4,6 +4,10 @@ Effects of geometry and multiple scattering are normally included in simulations
 
 This is intended as a light-weight alternative to using NCrystal in fully-fledged applications, and can be used to investigate properties of neutrons scattered in a particular material, including the effects of geometry and multiple scattering.
 
+<img align="center" width="70%" src="minimc_example.png"
+     title="Example showing the usage of the NCrystal MiniMC in a Jupyter notebook"/>
+
+
 (TODO: Include an image or two, describe cfg-strings, scenario cfg, callbacks, high-level capabilities, simple examples, and links to example notebook, CLI, Py, ...).
 
 In order to launch a MiniMC simulation, a few cfg-strings must be provided:
