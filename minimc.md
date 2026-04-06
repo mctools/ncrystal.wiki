@@ -9,6 +9,17 @@ Here is an example of how to use the MiniMC in a Jupyter notebook:
 <img align="center" width="70%" src="minimc_example.png"
      title="Example showing the usage of the NCrystal MiniMC in a Jupyter notebook"/>
 
+
+A few noteworthy features:
+
+* Shapes available: box, sphere, cylinder, infinite slab, infinite cylinder.
+* Sources geometries available: pencil beam, circular beam, isotropic.
+* Source energy distributions available (in ekin or wavelength): Fixed, log-normal, uniform range, thermal (Maxwell).
+* Pre-defined tally histograms: energy, q, wavelength, scatter angle, energy loss, scattering order, ...
+* Flexible tallying via user (Numpy) code supported.
+* JSON persistification supported.
+* Focus on speed, typically filling tally histograms at above >10MHz. Relies on highly vectorized code and multithreading.
+
 We have a complete notebook with examples available in the [ncrystal-notebooks](https://github.com/mctools/ncrystal-notebooks), which is currently the best general source of documentation available (just search for "MiniMC" on the [ncrystal-notebooks](https://github.com/mctools/ncrystal-notebooks) page). Additionally, the MiniMC is also available from the command-line via the `ncrystal_minimc` command, as is also described in the notebook. You can also just run `ncrystal_minimc --help` to get more instructions..
 
 In order to launch a MiniMC simulation, a few cfg-strings must be provided:
