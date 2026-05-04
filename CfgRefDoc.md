@@ -1,6 +1,6 @@
 # NCrystal cfg-parameters reference documentation
 <!-- WARNING: PAGE AUTOMATICALLY GENERATED DO NOT EDIT DIRECTLY -->
-Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generated with NCrystal release v4.2.12.
+Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generated with NCrystal release v4.4.0.
 
 
 ## Base parameters
@@ -39,6 +39,15 @@ Reference documentation of all [[cfg-string |Using-NCrystal]] variables, generat
 > **Type:** string  
 > **Default value:** ""  
 > **Description:** This parameter can be used by experts to bypass the usual factory selection logic for material Info objects. A factory can be selected by providing its name, or excluded by prefixing the name with "!". Multiple entries must be separated by an "@" sign (obviously at most one non-excluded entry can appear).  
+
+</details>
+
+<details>
+  <summary>strain</summary>
+
+> **Type:** floating point number  
+> **Default value:** 0  
+> **Description:** Isotropic strain for a uniform expansion or contraction of crystal lattice vectors. If nonzero, crystal unit cell dimensions will be scaled with a factor of (1+strain), while keeping angles and relative atomic positions fixed. NOTE: This parameter requires NCrystal 4.4.0 or later.  
 
 </details>
 
