@@ -70,6 +70,13 @@ A plugin providing super critical helium near 1K, based on https://doi.org/10.10
 * **Install with:** `pip install "git+https://github.com/dddijulio/ncrystal-plugin-LiquidHelium"`
 * **Source URL:** [https://github.com/dddijulio/ncrystal-plugin-LiquidHelium](https://github.com/dddijulio/ncrystal-plugin-LiquidHelium)
 
+## Liquids
+
+A preliminary plugin providing on-the-fly modelling of liquids. This was presented at ICANS XXV (13-17 April 2026) https://indico.ess.eu/event/3811/contributions/24554/ and proceedings with more details have been submitted.
+
+* **Install with:** `pip install "git+https://github.com/dddijulio/ncrystal-plugin-Liquids"`
+* **Source URL:** [https://github.com/dddijulio/ncrystal-plugin-Liquids](https://github.com/dddijulio/ncrystal-plugin-Liquids)
+
 ## MagScat
 
 A plugin providing paramagnetic scattering in O2-clathrates, based on formulas by O. Zimmer (https://doi.org/10.1103/PhysRevC.93.035503).
